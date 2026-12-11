@@ -1,0 +1,1434 @@
+{
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "totalFrames": 2506,
+  "totalDurationSec": 41.767,
+  "voice": "elevenlabs:3XGVM0BScQbNxcC3uOPZ:eleven_v4:no",
+  "bgmFile": "audio/tax/bgm-editorial.wav",
+  "scenes": [
+    {
+      "id": "tax-1-hook",
+      "index": 0,
+      "sceneNumber": 1,
+      "title": "Hook — Én feil dato = 440 000 kr i skatt",
+      "startFrame": 0,
+      "durationFrames": 295,
+      "endFrame": 295,
+      "voFile": "audio/tax/vo/scene-1.wav",
+      "voLeadInFrames": 5,
+      "voStartFrame": 5,
+      "voDurationSec": 4.794,
+      "voDurationFrames": 288,
+      "text": "En feil dato når du selger boligen kan koste deg fire hundre og førti tusen kroner i skatt.",
+      "words": [
+        {
+          "word": "En",
+          "spoken": "En",
+          "startMs": 0.0,
+          "endMs": 121.1,
+          "localStartFrame": 5,
+          "localEndFrame": 12,
+          "startFrame": 5,
+          "endFrame": 12
+        },
+        {
+          "word": "feil",
+          "spoken": "feil",
+          "startMs": 242.1,
+          "endMs": 423.7,
+          "localStartFrame": 20,
+          "localEndFrame": 30,
+          "startFrame": 20,
+          "endFrame": 30
+        },
+        {
+          "word": "dato",
+          "spoken": "dato",
+          "startMs": 484.2,
+          "endMs": 786.9,
+          "localStartFrame": 34,
+          "localEndFrame": 52,
+          "startFrame": 34,
+          "endFrame": 52
+        },
+        {
+          "word": "når",
+          "spoken": "når",
+          "startMs": 847.5,
+          "endMs": 908.0,
+          "localStartFrame": 56,
+          "localEndFrame": 60,
+          "startFrame": 56,
+          "endFrame": 60
+        },
+        {
+          "word": "du",
+          "spoken": "du",
+          "startMs": 968.6,
+          "endMs": 1029.1,
+          "localStartFrame": 63,
+          "localEndFrame": 67,
+          "startFrame": 63,
+          "endFrame": 67
+        },
+        {
+          "word": "selger",
+          "spoken": "selger",
+          "startMs": 1089.6,
+          "endMs": 1271.2,
+          "localStartFrame": 70,
+          "localEndFrame": 81,
+          "startFrame": 70,
+          "endFrame": 81
+        },
+        {
+          "word": "boligen",
+          "spoken": "boligen",
+          "startMs": 1331.7,
+          "endMs": 1634.4,
+          "localStartFrame": 85,
+          "localEndFrame": 103,
+          "startFrame": 85,
+          "endFrame": 103
+        },
+        {
+          "word": "kan",
+          "spoken": "kan",
+          "startMs": 1755.4,
+          "endMs": 1876.5,
+          "localStartFrame": 110,
+          "localEndFrame": 118,
+          "startFrame": 110,
+          "endFrame": 118
+        },
+        {
+          "word": "koste",
+          "spoken": "koste",
+          "startMs": 1906.8,
+          "endMs": 2118.6,
+          "localStartFrame": 119,
+          "localEndFrame": 132,
+          "startFrame": 119,
+          "endFrame": 132
+        },
+        {
+          "word": "deg",
+          "spoken": "deg",
+          "startMs": 2209.4,
+          "endMs": 2300.3,
+          "localStartFrame": 138,
+          "localEndFrame": 143,
+          "startFrame": 138,
+          "endFrame": 143
+        },
+        {
+          "word": "440 000 kr",
+          "spoken": "fire hundre og førti tusen kroner",
+          "startMs": 2421.3,
+          "endMs": 4116.2,
+          "localStartFrame": 150,
+          "localEndFrame": 252,
+          "startFrame": 150,
+          "endFrame": 252
+        },
+        {
+          "word": "i",
+          "spoken": "i",
+          "startMs": 4237.3,
+          "endMs": 4267.5,
+          "localStartFrame": 259,
+          "localEndFrame": 263,
+          "startFrame": 259,
+          "endFrame": 263
+        },
+        {
+          "word": "skatt.",
+          "spoken": "skatt.",
+          "startMs": 4297.8,
+          "endMs": 4842.6,
+          "localStartFrame": 263,
+          "localEndFrame": 296,
+          "startFrame": 263,
+          "endFrame": 296
+        }
+      ]
+    },
+    {
+      "id": "tax-2-rule",
+      "index": 1,
+      "sceneNumber": 2,
+      "title": "Regelen — 12 mnd. eiertid og 12 av 24 mnd. botid",
+      "startFrame": 295,
+      "durationFrames": 353,
+      "endFrame": 648,
+      "voFile": "audio/tax/vo/scene-2.wav",
+      "voLeadInFrames": 4,
+      "voStartFrame": 299,
+      "voDurationSec": 5.779,
+      "voDurationFrames": 347,
+      "text": "For å selge skattefritt må du ha eid boligen i over tolv måneder, og bodd der tolv av de siste tjuefire månedene.",
+      "words": [
+        {
+          "word": "For",
+          "spoken": "For",
+          "startMs": 0.0,
+          "endMs": 121.1,
+          "localStartFrame": 4,
+          "localEndFrame": 11,
+          "startFrame": 299,
+          "endFrame": 306
+        },
+        {
+          "word": "å",
+          "spoken": "å",
+          "startMs": 181.6,
+          "endMs": 242.1,
+          "localStartFrame": 15,
+          "localEndFrame": 19,
+          "startFrame": 310,
+          "endFrame": 314
+        },
+        {
+          "word": "selge",
+          "spoken": "selge",
+          "startMs": 302.6,
+          "endMs": 484.2,
+          "localStartFrame": 22,
+          "localEndFrame": 33,
+          "startFrame": 317,
+          "endFrame": 328
+        },
+        {
+          "word": "skattefritt",
+          "spoken": "skattefritt",
+          "startMs": 544.8,
+          "endMs": 1029.1,
+          "localStartFrame": 37,
+          "localEndFrame": 66,
+          "startFrame": 332,
+          "endFrame": 361
+        },
+        {
+          "word": "må",
+          "spoken": "må",
+          "startMs": 1150.1,
+          "endMs": 1210.7,
+          "localStartFrame": 73,
+          "localEndFrame": 77,
+          "startFrame": 368,
+          "endFrame": 372
+        },
+        {
+          "word": "du",
+          "spoken": "du",
+          "startMs": 1240.9,
+          "endMs": 1271.2,
+          "localStartFrame": 78,
+          "localEndFrame": 82,
+          "startFrame": 373,
+          "endFrame": 377
+        },
+        {
+          "word": "ha",
+          "spoken": "ha",
+          "startMs": 1331.7,
+          "endMs": 1452.8,
+          "localStartFrame": 84,
+          "localEndFrame": 91,
+          "startFrame": 379,
+          "endFrame": 386
+        },
+        {
+          "word": "eid",
+          "spoken": "eid",
+          "startMs": 1543.6,
+          "endMs": 1634.4,
+          "localStartFrame": 97,
+          "localEndFrame": 102,
+          "startFrame": 392,
+          "endFrame": 397
+        },
+        {
+          "word": "boligen",
+          "spoken": "boligen",
+          "startMs": 1694.9,
+          "endMs": 2058.1,
+          "localStartFrame": 106,
+          "localEndFrame": 127,
+          "startFrame": 401,
+          "endFrame": 422
+        },
+        {
+          "word": "i",
+          "spoken": "i",
+          "startMs": 2118.6,
+          "endMs": 2239.7,
+          "localStartFrame": 131,
+          "localEndFrame": 138,
+          "startFrame": 426,
+          "endFrame": 433
+        },
+        {
+          "word": "over",
+          "spoken": "over",
+          "startMs": 2360.8,
+          "endMs": 2481.9,
+          "localStartFrame": 146,
+          "localEndFrame": 153,
+          "startFrame": 441,
+          "endFrame": 448
+        },
+        {
+          "word": "12 mnd.,",
+          "spoken": "tolv måneder,",
+          "startMs": 2542.4,
+          "endMs": 3268.7,
+          "localStartFrame": 157,
+          "localEndFrame": 200,
+          "startFrame": 452,
+          "endFrame": 495
+        },
+        {
+          "word": "og",
+          "spoken": "og",
+          "startMs": 3329.3,
+          "endMs": 3389.8,
+          "localStartFrame": 204,
+          "localEndFrame": 208,
+          "startFrame": 499,
+          "endFrame": 503
+        },
+        {
+          "word": "bodd",
+          "spoken": "bodd",
+          "startMs": 3450.3,
+          "endMs": 3631.9,
+          "localStartFrame": 211,
+          "localEndFrame": 222,
+          "startFrame": 506,
+          "endFrame": 517
+        },
+        {
+          "word": "der",
+          "spoken": "der",
+          "startMs": 3722.8,
+          "endMs": 3813.6,
+          "localStartFrame": 227,
+          "localEndFrame": 233,
+          "startFrame": 522,
+          "endFrame": 528
+        },
+        {
+          "word": "12 av 24 mnd..",
+          "spoken": "tolv av de siste tjuefire månedene.",
+          "startMs": 3934.7,
+          "endMs": 5811.1,
+          "localStartFrame": 240,
+          "localEndFrame": 353,
+          "startFrame": 535,
+          "endFrame": 648
+        }
+      ]
+    },
+    {
+      "id": "tax-3-trap",
+      "index": 2,
+      "sceneNumber": 3,
+      "title": "Fellen — Budaksept, ikke overtakelse",
+      "startFrame": 648,
+      "durationFrames": 397,
+      "endFrame": 1045,
+      "voFile": "audio/tax/vo/scene-3.wav",
+      "voLeadInFrames": 4,
+      "voStartFrame": 652,
+      "voDurationSec": 6.505,
+      "voDurationFrames": 391,
+      "text": "Men her går mange i fellen. Skatteetaten teller ikke fra overtakelsen, men bakover fra dagen du aksepterer budet.",
+      "words": [
+        {
+          "word": "Men",
+          "spoken": "Men",
+          "startMs": 0.0,
+          "endMs": 181.6,
+          "localStartFrame": 4,
+          "localEndFrame": 15,
+          "startFrame": 652,
+          "endFrame": 663
+        },
+        {
+          "word": "her",
+          "spoken": "her",
+          "startMs": 302.6,
+          "endMs": 484.2,
+          "localStartFrame": 22,
+          "localEndFrame": 33,
+          "startFrame": 670,
+          "endFrame": 681
+        },
+        {
+          "word": "går",
+          "spoken": "går",
+          "startMs": 544.8,
+          "endMs": 665.8,
+          "localStartFrame": 37,
+          "localEndFrame": 44,
+          "startFrame": 685,
+          "endFrame": 692
+        },
+        {
+          "word": "mange",
+          "spoken": "mange",
+          "startMs": 726.4,
+          "endMs": 1029.1,
+          "localStartFrame": 48,
+          "localEndFrame": 66,
+          "startFrame": 696,
+          "endFrame": 714
+        },
+        {
+          "word": "i",
+          "spoken": "i",
+          "startMs": 1089.6,
+          "endMs": 1119.8,
+          "localStartFrame": 69,
+          "localEndFrame": 73,
+          "startFrame": 717,
+          "endFrame": 721
+        },
+        {
+          "word": "fellen.",
+          "spoken": "fellen.",
+          "startMs": 1150.1,
+          "endMs": 1634.4,
+          "localStartFrame": 73,
+          "localEndFrame": 102,
+          "startFrame": 721,
+          "endFrame": 750
+        },
+        {
+          "word": "Skatteetaten",
+          "spoken": "Skatteetaten",
+          "startMs": 1816.0,
+          "endMs": 2360.8,
+          "localStartFrame": 113,
+          "localEndFrame": 146,
+          "startFrame": 761,
+          "endFrame": 794
+        },
+        {
+          "word": "teller",
+          "spoken": "teller",
+          "startMs": 2421.3,
+          "endMs": 2663.5,
+          "localStartFrame": 149,
+          "localEndFrame": 164,
+          "startFrame": 797,
+          "endFrame": 812
+        },
+        {
+          "word": "ikke",
+          "spoken": "ikke",
+          "startMs": 2724.0,
+          "endMs": 2966.1,
+          "localStartFrame": 167,
+          "localEndFrame": 182,
+          "startFrame": 815,
+          "endFrame": 830
+        },
+        {
+          "word": "fra",
+          "spoken": "fra",
+          "startMs": 3026.6,
+          "endMs": 3208.2,
+          "localStartFrame": 186,
+          "localEndFrame": 196,
+          "startFrame": 834,
+          "endFrame": 844
+        },
+        {
+          "word": "overtakelsen,",
+          "spoken": "overtakelsen,",
+          "startMs": 3329.3,
+          "endMs": 4055.7,
+          "localStartFrame": 204,
+          "localEndFrame": 247,
+          "startFrame": 852,
+          "endFrame": 895
+        },
+        {
+          "word": "men",
+          "spoken": "men",
+          "startMs": 4116.2,
+          "endMs": 4237.3,
+          "localStartFrame": 251,
+          "localEndFrame": 258,
+          "startFrame": 899,
+          "endFrame": 906
+        },
+        {
+          "word": "bakover",
+          "spoken": "bakover",
+          "startMs": 4358.4,
+          "endMs": 4782.1,
+          "localStartFrame": 266,
+          "localEndFrame": 291,
+          "startFrame": 914,
+          "endFrame": 939
+        },
+        {
+          "word": "fra",
+          "spoken": "fra",
+          "startMs": 4903.1,
+          "endMs": 5024.2,
+          "localStartFrame": 298,
+          "localEndFrame": 305,
+          "startFrame": 946,
+          "endFrame": 953
+        },
+        {
+          "word": "dagen",
+          "spoken": "dagen",
+          "startMs": 5054.5,
+          "endMs": 5266.4,
+          "localStartFrame": 307,
+          "localEndFrame": 320,
+          "startFrame": 955,
+          "endFrame": 968
+        },
+        {
+          "word": "du",
+          "spoken": "du",
+          "startMs": 5326.9,
+          "endMs": 5387.4,
+          "localStartFrame": 324,
+          "localEndFrame": 328,
+          "startFrame": 972,
+          "endFrame": 976
+        },
+        {
+          "word": "aksepterer",
+          "spoken": "aksepterer",
+          "startMs": 5448.0,
+          "endMs": 5932.2,
+          "localStartFrame": 331,
+          "localEndFrame": 360,
+          "startFrame": 979,
+          "endFrame": 1008
+        },
+        {
+          "word": "budet.",
+          "spoken": "budet.",
+          "startMs": 6053.3,
+          "endMs": 6537.5,
+          "localStartFrame": 367,
+          "localEndFrame": 396,
+          "startFrame": 1015,
+          "endFrame": 1044
+        }
+      ]
+    },
+    {
+      "id": "tax-4-math",
+      "index": 3,
+      "sceneNumber": 4,
+      "title": "Regnestykket — 440 000 kr vs 0 kr",
+      "startFrame": 1045,
+      "durationFrames": 396,
+      "endFrame": 1441,
+      "voFile": "audio/tax/vo/scene-4.wav",
+      "voLeadInFrames": 4,
+      "voStartFrame": 1049,
+      "voDurationSec": 6.49,
+      "voDurationFrames": 390,
+      "text": "Selger du bare to uker for tidlig på to millioner i gevinst, ryker tjueto prosent rett i skatt, i stedet for null kroner.",
+      "words": [
+        {
+          "word": "Selger",
+          "spoken": "Selger",
+          "startMs": 0.0,
+          "endMs": 242.1,
+          "localStartFrame": 4,
+          "localEndFrame": 19,
+          "startFrame": 1049,
+          "endFrame": 1064
+        },
+        {
+          "word": "du",
+          "spoken": "du",
+          "startMs": 302.6,
+          "endMs": 363.2,
+          "localStartFrame": 22,
+          "localEndFrame": 26,
+          "startFrame": 1067,
+          "endFrame": 1071
+        },
+        {
+          "word": "bare",
+          "spoken": "bare",
+          "startMs": 454.0,
+          "endMs": 544.8,
+          "localStartFrame": 31,
+          "localEndFrame": 37,
+          "startFrame": 1076,
+          "endFrame": 1082
+        },
+        {
+          "word": "2 uker",
+          "spoken": "to uker",
+          "startMs": 665.8,
+          "endMs": 1150.1,
+          "localStartFrame": 44,
+          "localEndFrame": 73,
+          "startFrame": 1089,
+          "endFrame": 1118
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "startMs": 1210.7,
+          "endMs": 1271.2,
+          "localStartFrame": 77,
+          "localEndFrame": 81,
+          "startFrame": 1122,
+          "endFrame": 1126
+        },
+        {
+          "word": "tidlig",
+          "spoken": "tidlig",
+          "startMs": 1331.7,
+          "endMs": 1573.8,
+          "localStartFrame": 84,
+          "localEndFrame": 98,
+          "startFrame": 1129,
+          "endFrame": 1143
+        },
+        {
+          "word": "på",
+          "spoken": "på",
+          "startMs": 1634.4,
+          "endMs": 1816.0,
+          "localStartFrame": 102,
+          "localEndFrame": 113,
+          "startFrame": 1147,
+          "endFrame": 1158
+        },
+        {
+          "word": "2 mill. kr",
+          "spoken": "to millioner",
+          "startMs": 1906.8,
+          "endMs": 2421.3,
+          "localStartFrame": 118,
+          "localEndFrame": 149,
+          "startFrame": 1163,
+          "endFrame": 1194
+        },
+        {
+          "word": "i",
+          "spoken": "i",
+          "startMs": 2481.9,
+          "endMs": 2512.1,
+          "localStartFrame": 153,
+          "localEndFrame": 157,
+          "startFrame": 1198,
+          "endFrame": 1202
+        },
+        {
+          "word": "gevinst,",
+          "spoken": "gevinst,",
+          "startMs": 2542.4,
+          "endMs": 3087.2,
+          "localStartFrame": 157,
+          "localEndFrame": 189,
+          "startFrame": 1202,
+          "endFrame": 1234
+        },
+        {
+          "word": "ryker",
+          "spoken": "ryker",
+          "startMs": 3147.7,
+          "endMs": 3389.8,
+          "localStartFrame": 193,
+          "localEndFrame": 207,
+          "startFrame": 1238,
+          "endFrame": 1252
+        },
+        {
+          "word": "22 %",
+          "spoken": "tjueto prosent",
+          "startMs": 3420.1,
+          "endMs": 4237.3,
+          "localStartFrame": 209,
+          "localEndFrame": 258,
+          "startFrame": 1254,
+          "endFrame": 1303
+        },
+        {
+          "word": "rett",
+          "spoken": "rett",
+          "startMs": 4358.4,
+          "endMs": 4539.9,
+          "localStartFrame": 266,
+          "localEndFrame": 276,
+          "startFrame": 1311,
+          "endFrame": 1321
+        },
+        {
+          "word": "i",
+          "spoken": "i",
+          "startMs": 4600.5,
+          "endMs": 4661.0,
+          "localStartFrame": 280,
+          "localEndFrame": 284,
+          "startFrame": 1325,
+          "endFrame": 1329
+        },
+        {
+          "word": "skatt,",
+          "spoken": "skatt,",
+          "startMs": 4691.3,
+          "endMs": 5145.3,
+          "localStartFrame": 285,
+          "localEndFrame": 313,
+          "startFrame": 1330,
+          "endFrame": 1358
+        },
+        {
+          "word": "i",
+          "spoken": "i",
+          "startMs": 5175.5,
+          "endMs": 5205.8,
+          "localStartFrame": 315,
+          "localEndFrame": 319,
+          "startFrame": 1360,
+          "endFrame": 1364
+        },
+        {
+          "word": "stedet",
+          "spoken": "stedet",
+          "startMs": 5266.4,
+          "endMs": 5448.0,
+          "localStartFrame": 320,
+          "localEndFrame": 331,
+          "startFrame": 1365,
+          "endFrame": 1376
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "startMs": 5508.5,
+          "endMs": 5629.6,
+          "localStartFrame": 335,
+          "localEndFrame": 342,
+          "startFrame": 1380,
+          "endFrame": 1387
+        },
+        {
+          "word": "0 kr.",
+          "spoken": "null kroner.",
+          "startMs": 5811.1,
+          "endMs": 6537.5,
+          "localStartFrame": 353,
+          "localEndFrame": 396,
+          "startFrame": 1398,
+          "endFrame": 1441
+        }
+      ]
+    },
+    {
+      "id": "tax-5-cabin",
+      "index": 4,
+      "sceneNumber": 5,
+      "title": "Hyttefellen — 5 år eie og 5 av 8 år bruk",
+      "startFrame": 1441,
+      "durationFrames": 330,
+      "endFrame": 1771,
+      "voFile": "audio/tax/vo/scene-5.wav",
+      "voLeadInFrames": 4,
+      "voStartFrame": 1445,
+      "voDurationSec": 5.397,
+      "voDurationFrames": 324,
+      "text": "På hytte gjelder samme felle, bare med fem år eiertid og fem av de siste åtte år i egen bruk.",
+      "words": [
+        {
+          "word": "På",
+          "spoken": "På",
+          "startMs": 0.0,
+          "endMs": 121.1,
+          "localStartFrame": 4,
+          "localEndFrame": 11,
+          "startFrame": 1445,
+          "endFrame": 1452
+        },
+        {
+          "word": "hytte",
+          "spoken": "hytte",
+          "startMs": 151.4,
+          "endMs": 423.7,
+          "localStartFrame": 13,
+          "localEndFrame": 29,
+          "startFrame": 1454,
+          "endFrame": 1470
+        },
+        {
+          "word": "gjelder",
+          "spoken": "gjelder",
+          "startMs": 544.8,
+          "endMs": 786.9,
+          "localStartFrame": 37,
+          "localEndFrame": 51,
+          "startFrame": 1478,
+          "endFrame": 1492
+        },
+        {
+          "word": "samme",
+          "spoken": "samme",
+          "startMs": 847.5,
+          "endMs": 1029.1,
+          "localStartFrame": 55,
+          "localEndFrame": 66,
+          "startFrame": 1496,
+          "endFrame": 1507
+        },
+        {
+          "word": "felle,",
+          "spoken": "felle,",
+          "startMs": 1089.6,
+          "endMs": 1573.8,
+          "localStartFrame": 69,
+          "localEndFrame": 98,
+          "startFrame": 1510,
+          "endFrame": 1539
+        },
+        {
+          "word": "bare",
+          "spoken": "bare",
+          "startMs": 1634.4,
+          "endMs": 1755.4,
+          "localStartFrame": 102,
+          "localEndFrame": 109,
+          "startFrame": 1543,
+          "endFrame": 1550
+        },
+        {
+          "word": "med",
+          "spoken": "med",
+          "startMs": 1816.0,
+          "endMs": 1937.0,
+          "localStartFrame": 113,
+          "localEndFrame": 120,
+          "startFrame": 1554,
+          "endFrame": 1561
+        },
+        {
+          "word": "5 år",
+          "spoken": "fem år",
+          "startMs": 1997.5,
+          "endMs": 2421.3,
+          "localStartFrame": 124,
+          "localEndFrame": 149,
+          "startFrame": 1565,
+          "endFrame": 1590
+        },
+        {
+          "word": "eiertid",
+          "spoken": "eiertid",
+          "startMs": 2481.9,
+          "endMs": 2845.0,
+          "localStartFrame": 153,
+          "localEndFrame": 175,
+          "startFrame": 1594,
+          "endFrame": 1616
+        },
+        {
+          "word": "og",
+          "spoken": "og",
+          "startMs": 3026.6,
+          "endMs": 3208.2,
+          "localStartFrame": 186,
+          "localEndFrame": 196,
+          "startFrame": 1627,
+          "endFrame": 1637
+        },
+        {
+          "word": "5 av 8 år",
+          "spoken": "fem av de siste åtte år",
+          "startMs": 3268.7,
+          "endMs": 4600.5,
+          "localStartFrame": 200,
+          "localEndFrame": 280,
+          "startFrame": 1641,
+          "endFrame": 1721
+        },
+        {
+          "word": "i",
+          "spoken": "i",
+          "startMs": 4661.0,
+          "endMs": 4782.1,
+          "localStartFrame": 284,
+          "localEndFrame": 291,
+          "startFrame": 1725,
+          "endFrame": 1732
+        },
+        {
+          "word": "egen",
+          "spoken": "egen",
+          "startMs": 4872.9,
+          "endMs": 4963.6,
+          "localStartFrame": 296,
+          "localEndFrame": 302,
+          "startFrame": 1737,
+          "endFrame": 1743
+        },
+        {
+          "word": "bruk.",
+          "spoken": "bruk.",
+          "startMs": 5024.2,
+          "endMs": 5448.0,
+          "localStartFrame": 305,
+          "localEndFrame": 331,
+          "startFrame": 1746,
+          "endFrame": 1772
+        }
+      ]
+    },
+    {
+      "id": "tax-6-calculator",
+      "index": 5,
+      "sceneNumber": 6,
+      "title": "Løsningen — Gevinstskatt-kalkulator & lokal megler",
+      "startFrame": 1771,
+      "durationFrames": 340,
+      "endFrame": 2111,
+      "voFile": "audio/tax/vo/scene-6.wav",
+      "voLeadInFrames": 4,
+      "voStartFrame": 1775,
+      "voDurationSec": 5.566,
+      "voDurationFrames": 334,
+      "text": "Sjekk datoen din gratis i gevinstskattkalkulatoren på vurderboligen punktum no, og få råd fra en lokal megler.",
+      "words": [
+        {
+          "word": "Sjekk",
+          "spoken": "Sjekk",
+          "startMs": 0.0,
+          "endMs": 181.6,
+          "localStartFrame": 4,
+          "localEndFrame": 15,
+          "startFrame": 1775,
+          "endFrame": 1786
+        },
+        {
+          "word": "datoen",
+          "spoken": "datoen",
+          "startMs": 242.1,
+          "endMs": 484.2,
+          "localStartFrame": 19,
+          "localEndFrame": 33,
+          "startFrame": 1790,
+          "endFrame": 1804
+        },
+        {
+          "word": "din",
+          "spoken": "din",
+          "startMs": 575.1,
+          "endMs": 665.8,
+          "localStartFrame": 39,
+          "localEndFrame": 44,
+          "startFrame": 1810,
+          "endFrame": 1815
+        },
+        {
+          "word": "gratis",
+          "spoken": "gratis",
+          "startMs": 908.0,
+          "endMs": 1150.1,
+          "localStartFrame": 58,
+          "localEndFrame": 73,
+          "startFrame": 1829,
+          "endFrame": 1844
+        },
+        {
+          "word": "i",
+          "spoken": "i",
+          "startMs": 1210.7,
+          "endMs": 1271.2,
+          "localStartFrame": 77,
+          "localEndFrame": 81,
+          "startFrame": 1848,
+          "endFrame": 1852
+        },
+        {
+          "word": "gevinstskattkalkulatoren",
+          "spoken": "gevinstskattkalkulatoren",
+          "startMs": 1331.7,
+          "endMs": 2421.3,
+          "localStartFrame": 84,
+          "localEndFrame": 149,
+          "startFrame": 1855,
+          "endFrame": 1920
+        },
+        {
+          "word": "på",
+          "spoken": "på",
+          "startMs": 2481.9,
+          "endMs": 2602.9,
+          "localStartFrame": 153,
+          "localEndFrame": 160,
+          "startFrame": 1924,
+          "endFrame": 1931
+        },
+        {
+          "word": "vurderboligen.no,",
+          "spoken": "vurderboligen punktum no,",
+          "startMs": 2633.1,
+          "endMs": 3995.2,
+          "localStartFrame": 162,
+          "localEndFrame": 244,
+          "startFrame": 1933,
+          "endFrame": 2015
+        },
+        {
+          "word": "og",
+          "spoken": "og",
+          "startMs": 4055.7,
+          "endMs": 4116.2,
+          "localStartFrame": 247,
+          "localEndFrame": 251,
+          "startFrame": 2018,
+          "endFrame": 2022
+        },
+        {
+          "word": "få",
+          "spoken": "få",
+          "startMs": 4176.8,
+          "endMs": 4237.3,
+          "localStartFrame": 255,
+          "localEndFrame": 259,
+          "startFrame": 2026,
+          "endFrame": 2030
+        },
+        {
+          "word": "råd",
+          "spoken": "råd",
+          "startMs": 4297.8,
+          "endMs": 4539.9,
+          "localStartFrame": 262,
+          "localEndFrame": 276,
+          "startFrame": 2033,
+          "endFrame": 2047
+        },
+        {
+          "word": "fra",
+          "spoken": "fra",
+          "startMs": 4600.5,
+          "endMs": 4661.0,
+          "localStartFrame": 280,
+          "localEndFrame": 284,
+          "startFrame": 2051,
+          "endFrame": 2055
+        },
+        {
+          "word": "en",
+          "spoken": "en",
+          "startMs": 4721.5,
+          "endMs": 4782.1,
+          "localStartFrame": 287,
+          "localEndFrame": 291,
+          "startFrame": 2058,
+          "endFrame": 2062
+        },
+        {
+          "word": "lokal",
+          "spoken": "lokal",
+          "startMs": 4842.6,
+          "endMs": 5084.7,
+          "localStartFrame": 295,
+          "localEndFrame": 309,
+          "startFrame": 2066,
+          "endFrame": 2080
+        },
+        {
+          "word": "megler.",
+          "spoken": "megler.",
+          "startMs": 5145.3,
+          "endMs": 5629.6,
+          "localStartFrame": 313,
+          "localEndFrame": 342,
+          "startFrame": 2084,
+          "endFrame": 2113
+        }
+      ]
+    },
+    {
+      "id": "tax-7-endcard",
+      "index": 6,
+      "sceneNumber": 7,
+      "title": "CTA — Gratis, uten e-post, under 60 sek",
+      "startFrame": 2111,
+      "durationFrames": 395,
+      "endFrame": 2506,
+      "voFile": "audio/tax/vo/scene-7.wav",
+      "voLeadInFrames": 5,
+      "voStartFrame": 2116,
+      "voDurationSec": 5.644,
+      "voDurationFrames": 339,
+      "text": "Sjekk skatten din på sekunder, helt gratis, uten e-post, og uforpliktende på vurderboligen punktum no.",
+      "words": [
+        {
+          "word": "Sjekk",
+          "spoken": "Sjekk",
+          "startMs": 0.0,
+          "endMs": 181.6,
+          "localStartFrame": 5,
+          "localEndFrame": 16,
+          "startFrame": 2116,
+          "endFrame": 2127
+        },
+        {
+          "word": "skatten",
+          "spoken": "skatten",
+          "startMs": 242.1,
+          "endMs": 484.2,
+          "localStartFrame": 20,
+          "localEndFrame": 34,
+          "startFrame": 2131,
+          "endFrame": 2145
+        },
+        {
+          "word": "din",
+          "spoken": "din",
+          "startMs": 544.8,
+          "endMs": 665.8,
+          "localStartFrame": 38,
+          "localEndFrame": 45,
+          "startFrame": 2149,
+          "endFrame": 2156
+        },
+        {
+          "word": "på",
+          "spoken": "på",
+          "startMs": 726.4,
+          "endMs": 786.9,
+          "localStartFrame": 49,
+          "localEndFrame": 53,
+          "startFrame": 2160,
+          "endFrame": 2164
+        },
+        {
+          "word": "sekunder,",
+          "spoken": "sekunder,",
+          "startMs": 847.5,
+          "endMs": 1573.8,
+          "localStartFrame": 56,
+          "localEndFrame": 99,
+          "startFrame": 2167,
+          "endFrame": 2210
+        },
+        {
+          "word": "helt",
+          "spoken": "helt",
+          "startMs": 1604.2,
+          "endMs": 1755.4,
+          "localStartFrame": 101,
+          "localEndFrame": 110,
+          "startFrame": 2212,
+          "endFrame": 2221
+        },
+        {
+          "word": "gratis,",
+          "spoken": "gratis,",
+          "startMs": 1816.0,
+          "endMs": 2300.3,
+          "localStartFrame": 114,
+          "localEndFrame": 143,
+          "startFrame": 2225,
+          "endFrame": 2254
+        },
+        {
+          "word": "uten",
+          "spoken": "uten",
+          "startMs": 2360.8,
+          "endMs": 2602.9,
+          "localStartFrame": 147,
+          "localEndFrame": 161,
+          "startFrame": 2258,
+          "endFrame": 2272
+        },
+        {
+          "word": "e-post,",
+          "spoken": "e-post,",
+          "startMs": 2633.1,
+          "endMs": 3026.6,
+          "localStartFrame": 163,
+          "localEndFrame": 187,
+          "startFrame": 2274,
+          "endFrame": 2298
+        },
+        {
+          "word": "og",
+          "spoken": "og",
+          "startMs": 3117.5,
+          "endMs": 3208.2,
+          "localStartFrame": 192,
+          "localEndFrame": 197,
+          "startFrame": 2303,
+          "endFrame": 2308
+        },
+        {
+          "word": "uforpliktende",
+          "spoken": "uforpliktende",
+          "startMs": 3268.7,
+          "endMs": 3813.6,
+          "localStartFrame": 201,
+          "localEndFrame": 234,
+          "startFrame": 2312,
+          "endFrame": 2345
+        },
+        {
+          "word": "på",
+          "spoken": "på",
+          "startMs": 3934.7,
+          "endMs": 4116.2,
+          "localStartFrame": 241,
+          "localEndFrame": 252,
+          "startFrame": 2352,
+          "endFrame": 2363
+        },
+        {
+          "word": "vurderboligen.no.",
+          "spoken": "vurderboligen punktum no.",
+          "startMs": 4237.3,
+          "endMs": 5690.1,
+          "localStartFrame": 259,
+          "localEndFrame": 346,
+          "startFrame": 2370,
+          "endFrame": 2457
+        }
+      ]
+    }
+  ],
+  "sfxCues": [
+    {
+      "file": "audio/tax/sfx/impact-thud.wav",
+      "frame": 12,
+      "volume": 0.56,
+      "label": "Calendar monolith slam"
+    },
+    {
+      "file": "audio/tax/sfx/slice.wav",
+      "frame": 74,
+      "volume": 0.48,
+      "label": "22% tax equity slice"
+    },
+    {
+      "file": "audio/tax/sfx/tick.wav",
+      "frame": 82,
+      "volume": 0.24,
+      "label": "440k odometer tick"
+    },
+    {
+      "file": "audio/tax/sfx/tick.wav",
+      "frame": 92,
+      "volume": 0.24,
+      "label": "440k odometer tick"
+    },
+    {
+      "file": "audio/tax/sfx/tick.wav",
+      "frame": 102,
+      "volume": 0.24,
+      "label": "440k odometer tick"
+    },
+    {
+      "file": "audio/tax/sfx/tick.wav",
+      "frame": 114,
+      "volume": 0.24,
+      "label": "440k odometer tick"
+    },
+    {
+      "file": "audio/tax/sfx/tick.wav",
+      "frame": 128,
+      "volume": 0.24,
+      "label": "440k odometer tick"
+    },
+    {
+      "file": "audio/tax/sfx/tick.wav",
+      "frame": 142,
+      "volume": 0.24,
+      "label": "440k odometer tick"
+    },
+    {
+      "file": "audio/tax/sfx/whoosh-fast.wav",
+      "frame": 289,
+      "volume": 0.48,
+      "label": "Whip to 24-month bridge"
+    },
+    {
+      "file": "audio/tax/sfx/pop.wav",
+      "frame": 337,
+      "volume": 0.25,
+      "label": "Calendar block pop"
+    },
+    {
+      "file": "audio/tax/sfx/pop.wav",
+      "frame": 357,
+      "volume": 0.25,
+      "label": "Calendar block pop"
+    },
+    {
+      "file": "audio/tax/sfx/pop.wav",
+      "frame": 377,
+      "volume": 0.25,
+      "label": "Calendar block pop"
+    },
+    {
+      "file": "audio/tax/sfx/pop.wav",
+      "frame": 397,
+      "volume": 0.25,
+      "label": "Calendar block pop"
+    },
+    {
+      "file": "audio/tax/sfx/pop.wav",
+      "frame": 417,
+      "volume": 0.25,
+      "label": "Calendar block pop"
+    },
+    {
+      "file": "audio/tax/sfx/pop.wav",
+      "frame": 437,
+      "volume": 0.25,
+      "label": "Calendar block pop"
+    },
+    {
+      "file": "audio/tax/sfx/whoosh-fast.wav",
+      "frame": 642,
+      "volume": 0.48,
+      "label": "Push into Budaksept trap"
+    },
+    {
+      "file": "audio/tax/sfx/impact-thud.wav",
+      "frame": 760,
+      "volume": 0.58,
+      "label": "Budaksept monolith drop"
+    },
+    {
+      "file": "audio/tax/sfx/alert-buzz.wav",
+      "frame": 772,
+      "volume": 0.42,
+      "label": "Budaksept warning chime"
+    },
+    {
+      "file": "audio/tax/sfx/whoosh-fast.wav",
+      "frame": 1039,
+      "volume": 0.48,
+      "label": "Cut to 440k vs 0 kr bars"
+    },
+    {
+      "file": "audio/tax/sfx/slice.wav",
+      "frame": 1127,
+      "volume": 0.52,
+      "label": "22% slice off pillar"
+    },
+    {
+      "file": "audio/tax/sfx/tick.wav",
+      "frame": 1135,
+      "volume": 0.22,
+      "label": "Tax math tick"
+    },
+    {
+      "file": "audio/tax/sfx/tick.wav",
+      "frame": 1147,
+      "volume": 0.22,
+      "label": "Tax math tick"
+    },
+    {
+      "file": "audio/tax/sfx/tick.wav",
+      "frame": 1159,
+      "volume": 0.22,
+      "label": "Tax math tick"
+    },
+    {
+      "file": "audio/tax/sfx/tick.wav",
+      "frame": 1173,
+      "volume": 0.22,
+      "label": "Tax math tick"
+    },
+    {
+      "file": "audio/tax/sfx/tick.wav",
+      "frame": 1189,
+      "volume": 0.22,
+      "label": "Tax math tick"
+    },
+    {
+      "file": "audio/tax/sfx/ui-tap.wav",
+      "frame": 1255,
+      "volume": 0.45,
+      "label": "0 kr pine resolve chime"
+    },
+    {
+      "file": "audio/tax/sfx/whoosh-fast.wav",
+      "frame": 1435,
+      "volume": 0.48,
+      "label": "Spin to Norwegian cabin"
+    },
+    {
+      "file": "audio/tax/sfx/pop.wav",
+      "frame": 1489,
+      "volume": 0.26,
+      "label": "Cabin year block pop"
+    },
+    {
+      "file": "audio/tax/sfx/pop.wav",
+      "frame": 1513,
+      "volume": 0.26,
+      "label": "Cabin year block pop"
+    },
+    {
+      "file": "audio/tax/sfx/pop.wav",
+      "frame": 1537,
+      "volume": 0.26,
+      "label": "Cabin year block pop"
+    },
+    {
+      "file": "audio/tax/sfx/pop.wav",
+      "frame": 1561,
+      "volume": 0.26,
+      "label": "Cabin year block pop"
+    },
+    {
+      "file": "audio/tax/sfx/pop.wav",
+      "frame": 1585,
+      "volume": 0.26,
+      "label": "Cabin year block pop"
+    },
+    {
+      "file": "audio/tax/sfx/whoosh-fast.wav",
+      "frame": 1765,
+      "volume": 0.5,
+      "label": "Rise 3D smartphone"
+    },
+    {
+      "file": "audio/tax/sfx/tick.wav",
+      "frame": 1863,
+      "volume": 0.28,
+      "label": "Date picker flip"
+    },
+    {
+      "file": "audio/tax/sfx/ui-tap.wav",
+      "frame": 1981,
+      "volume": 0.54,
+      "label": "Tap calculator CTA"
+    },
+    {
+      "file": "audio/tax/sfx/riser-clean.wav",
+      "frame": 2083,
+      "volume": 0.42,
+      "label": "End card riser"
+    },
+    {
+      "file": "audio/tax/sfx/ui-tap.wav",
+      "frame": 2167,
+      "volume": 0.44,
+      "label": "End card resolve chime"
+    }
+  ]
+}

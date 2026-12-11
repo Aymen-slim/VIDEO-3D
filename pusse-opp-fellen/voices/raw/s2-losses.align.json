@@ -1,0 +1,277 @@
+[
+  {
+    "word": "Tall",
+    "startMs": 0.0,
+    "endMs": 230.8
+  },
+  {
+    "word": "fra",
+    "startMs": 307.7,
+    "endMs": 461.5
+  },
+  {
+    "word": "Byggstart",
+    "startMs": 538.5,
+    "endMs": 1153.8
+  },
+  {
+    "word": "og",
+    "startMs": 1230.8,
+    "endMs": 1307.7
+  },
+  {
+    "word": "Mittanbud",
+    "startMs": 1384.6,
+    "endMs": 2076.9
+  },
+  {
+    "word": "viser",
+    "startMs": 2230.8,
+    "endMs": 2461.5
+  },
+  {
+    "word": "at",
+    "startMs": 2538.5,
+    "endMs": 2692.3
+  },
+  {
+    "word": "større",
+    "startMs": 2769.2,
+    "endMs": 3153.8
+  },
+  {
+    "word": "fagprosjekter",
+    "startMs": 3230.8,
+    "endMs": 4000.0
+  },
+  {
+    "word": "sjelden",
+    "startMs": 4153.8,
+    "endMs": 4615.4
+  },
+  {
+    "word": "lønner",
+    "startMs": 4692.3,
+    "endMs": 4923.1
+  },
+  {
+    "word": "seg",
+    "startMs": 5000.0,
+    "endMs": 5153.8
+  },
+  {
+    "word": "før",
+    "startMs": 5230.8,
+    "endMs": 5384.6
+  },
+  {
+    "word": "salg.",
+    "startMs": 5461.5,
+    "endMs": 6307.7
+  },
+  {
+    "word": "Et",
+    "startMs": 6384.6,
+    "endMs": 6461.5
+  },
+  {
+    "word": "nytt",
+    "startMs": 6500.0,
+    "endMs": 6692.3
+  },
+  {
+    "word": "bad",
+    "startMs": 6769.2,
+    "endMs": 7076.9
+  },
+  {
+    "word": "koster",
+    "startMs": 7153.8,
+    "endMs": 7461.5
+  },
+  {
+    "word": "typisk",
+    "startMs": 7576.9,
+    "endMs": 7923.1
+  },
+  {
+    "word": "to",
+    "startMs": 8000.0,
+    "endMs": 8153.8
+  },
+  {
+    "word": "hundre",
+    "startMs": 8230.8,
+    "endMs": 8461.5
+  },
+  {
+    "word": "og",
+    "startMs": 8500.0,
+    "endMs": 8538.5
+  },
+  {
+    "word": "syttifem",
+    "startMs": 8615.4,
+    "endMs": 9000.0
+  },
+  {
+    "word": "tusen,",
+    "startMs": 9153.8,
+    "endMs": 9923.1
+  },
+  {
+    "word": "men",
+    "startMs": 10000.0,
+    "endMs": 10153.8
+  },
+  {
+    "word": "løfter",
+    "startMs": 10307.7,
+    "endMs": 10692.3
+  },
+  {
+    "word": "ofte",
+    "startMs": 10769.2,
+    "endMs": 11000.0
+  },
+  {
+    "word": "salgsprisen",
+    "startMs": 11115.4,
+    "endMs": 11692.3
+  },
+  {
+    "word": "bare",
+    "startMs": 11769.2,
+    "endMs": 12000.0
+  },
+  {
+    "word": "to",
+    "startMs": 12153.8,
+    "endMs": 12307.7
+  },
+  {
+    "word": "hundre",
+    "startMs": 12384.6,
+    "endMs": 12615.4
+  },
+  {
+    "word": "tusen,",
+    "startMs": 12692.3,
+    "endMs": 13384.6
+  },
+  {
+    "word": "altså",
+    "startMs": 13461.5,
+    "endMs": 13692.3
+  },
+  {
+    "word": "minus",
+    "startMs": 14000.0,
+    "endMs": 14384.6
+  },
+  {
+    "word": "syttifem",
+    "startMs": 14461.5,
+    "endMs": 14923.1
+  },
+  {
+    "word": "tusen",
+    "startMs": 15076.9,
+    "endMs": 15461.5
+  },
+  {
+    "word": "rett",
+    "startMs": 15615.4,
+    "endMs": 15846.2
+  },
+  {
+    "word": "ut",
+    "startMs": 15923.1,
+    "endMs": 16076.9
+  },
+  {
+    "word": "av",
+    "startMs": 16115.4,
+    "endMs": 16153.8
+  },
+  {
+    "word": "vinduet.",
+    "startMs": 16192.3,
+    "endMs": 17076.9
+  },
+  {
+    "word": "Det",
+    "startMs": 17153.8,
+    "endMs": 17230.8
+  },
+  {
+    "word": "samme",
+    "startMs": 17307.7,
+    "endMs": 17461.5
+  },
+  {
+    "word": "skjer",
+    "startMs": 17538.5,
+    "endMs": 17769.2
+  },
+  {
+    "word": "med",
+    "startMs": 17846.2,
+    "endMs": 17923.1
+  },
+  {
+    "word": "nytt",
+    "startMs": 17961.5,
+    "endMs": 18153.8
+  },
+  {
+    "word": "tak",
+    "startMs": 18230.8,
+    "endMs": 18538.5
+  },
+  {
+    "word": "og",
+    "startMs": 18615.4,
+    "endMs": 18692.3
+  },
+  {
+    "word": "nytt",
+    "startMs": 18769.2,
+    "endMs": 19000.0
+  },
+  {
+    "word": "kjøkken,",
+    "startMs": 19038.5,
+    "endMs": 19692.3
+  },
+  {
+    "word": "fordi",
+    "startMs": 19769.2,
+    "endMs": 20000.0
+  },
+  {
+    "word": "kjøperne",
+    "startMs": 20076.9,
+    "endMs": 20538.5
+  },
+  {
+    "word": "vil",
+    "startMs": 20615.4,
+    "endMs": 20692.3
+  },
+  {
+    "word": "velge",
+    "startMs": 20769.2,
+    "endMs": 21000.0
+  },
+  {
+    "word": "stil",
+    "startMs": 21153.8,
+    "endMs": 21461.5
+  },
+  {
+    "word": "selv.",
+    "startMs": 21538.5,
+    "endMs": 22076.9
+  }
+]

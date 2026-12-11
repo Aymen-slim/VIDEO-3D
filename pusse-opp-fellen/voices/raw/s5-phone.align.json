@@ -1,0 +1,107 @@
+[
+  {
+    "word": "Test",
+    "startMs": 0.0,
+    "endMs": 307.7
+  },
+  {
+    "word": "hva",
+    "startMs": 384.6,
+    "endMs": 461.5
+  },
+  {
+    "word": "som",
+    "startMs": 538.5,
+    "endMs": 692.3
+  },
+  {
+    "word": "lønner",
+    "startMs": 730.8,
+    "endMs": 1000.0
+  },
+  {
+    "word": "seg",
+    "startMs": 1115.4,
+    "endMs": 1230.8
+  },
+  {
+    "word": "på",
+    "startMs": 1307.7,
+    "endMs": 1461.5
+  },
+  {
+    "word": "vurderboligen",
+    "startMs": 1538.5,
+    "endMs": 2384.6
+  },
+  {
+    "word": "punktum",
+    "startMs": 2461.5,
+    "endMs": 2769.2
+  },
+  {
+    "word": "no,",
+    "startMs": 2846.2,
+    "endMs": 3307.7
+  },
+  {
+    "word": "og",
+    "startMs": 3461.5,
+    "endMs": 3615.4
+  },
+  {
+    "word": "hør",
+    "startMs": 3692.3,
+    "endMs": 3923.1
+  },
+  {
+    "word": "hva",
+    "startMs": 3961.5,
+    "endMs": 4076.9
+  },
+  {
+    "word": "en",
+    "startMs": 4153.8,
+    "endMs": 4230.8
+  },
+  {
+    "word": "lokal",
+    "startMs": 4307.7,
+    "endMs": 4615.4
+  },
+  {
+    "word": "megler",
+    "startMs": 4692.3,
+    "endMs": 5076.9
+  },
+  {
+    "word": "mener",
+    "startMs": 5153.8,
+    "endMs": 5384.6
+  },
+  {
+    "word": "du",
+    "startMs": 5538.5,
+    "endMs": 5692.3
+  },
+  {
+    "word": "bør",
+    "startMs": 5730.8,
+    "endMs": 5846.2
+  },
+  {
+    "word": "gjøre,",
+    "startMs": 5923.1,
+    "endMs": 6538.5
+  },
+  {
+    "word": "og",
+    "startMs": 6615.4,
+    "endMs": 6769.2
+  },
+  {
+    "word": "droppe.",
+    "startMs": 7076.9,
+    "endMs": 7846.2
+  }
+]

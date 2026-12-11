@@ -1,0 +1,23 @@
+# Credits & Licences — PusseOppFellen54s
+
+## Project Ownership
+- Concept, Norwegian script, visual direction, and 78 BPM acoustic dusk synthesis: User project (`c:\Users\aymen\Desktop\instgram-video3D\pusse-opp-fellen\`).
+- No watermark or third-party branding inside the film.
+
+## Fonts (SIL Open Font License 1.1, self-hosted in fonts/)
+- Source Serif 4 — Google Fonts / Adobe Originals (OFL-1.1), https://github.com/adobe-fonts/source-serif
+- Albert Sans — Google Fonts / Andreas Eigendorf (OFL-1.1), https://github.com/usted/Albert-Sans
+- IBM Plex Mono — Google Fonts / IBM Corp. (OFL-1.1), https://github.com/IBM/plex
+
+## Voiceover
+- Norwegian Bokmål voiceover synthesized via ElevenLabs API (`eleven_v4`, `language_code: no`, voice `3XGVM0BScQbNxcC3uOPZ` / Thomas Magne) using the user's API key.
+
+## Music & Foley Synthesis
+- Original procedural acoustic guitar (Karplus-Strong physical model), warm cello pad, evening wind ambience, and tactile pastel/chalk/folio foley synthesized offline with NumPy / SciPy (`SR = 48000`) built with `core/audio/sfx.py` from `lemomo-ai/lemo-opuscar`.
+
+## Code & Style Toolkit
+- Lemo-Opuscar (`https://github.com/lemomo-ai/lemo-opuscar`, MIT Licence for code tools in `core/`; style specification inspired by OPUSCAR 98 No. 93 *Magic-Hour Soft Pastel* adapted for Norwegian vertical editorial film).
+
+## Verified Factual Sources (see FACTS.md)
+- Renovation cost vs. resale benchmarks: Byggstart, Mittanbud, Prognosesenteret, `https://vurderboligen.no/verktoy/selge-som-den-er`
+- Legal framework: *Avhendingslova* (2022) and NS 3600 *Tilstandsrapport*

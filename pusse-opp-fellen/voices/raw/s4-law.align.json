@@ -1,0 +1,132 @@
+[
+  {
+    "word": "Og",
+    "startMs": 0.0,
+    "endMs": 76.9
+  },
+  {
+    "word": "nei,",
+    "startMs": 153.8,
+    "endMs": 461.5
+  },
+  {
+    "word": "ny",
+    "startMs": 769.2,
+    "endMs": 1153.8
+  },
+  {
+    "word": "avhendingslov",
+    "startMs": 1230.8,
+    "endMs": 2000.0
+  },
+  {
+    "word": "krever",
+    "startMs": 2076.9,
+    "endMs": 2461.5
+  },
+  {
+    "word": "ikke",
+    "startMs": 2576.9,
+    "endMs": 2846.2
+  },
+  {
+    "word": "at",
+    "startMs": 2923.1,
+    "endMs": 3076.9
+  },
+  {
+    "word": "du",
+    "startMs": 3153.8,
+    "endMs": 3230.8
+  },
+  {
+    "word": "pusser",
+    "startMs": 3307.7,
+    "endMs": 3461.5
+  },
+  {
+    "word": "opp.",
+    "startMs": 3538.5,
+    "endMs": 4076.9
+  },
+  {
+    "word": "Du",
+    "startMs": 4115.4,
+    "endMs": 4153.8
+  },
+  {
+    "word": "kan",
+    "startMs": 4230.8,
+    "endMs": 4384.6
+  },
+  {
+    "word": "helt",
+    "startMs": 4461.5,
+    "endMs": 4769.2
+  },
+  {
+    "word": "lovlig",
+    "startMs": 4884.6,
+    "endMs": 5153.8
+  },
+  {
+    "word": "selge",
+    "startMs": 5230.8,
+    "endMs": 5538.5
+  },
+  {
+    "word": "eldre",
+    "startMs": 5615.4,
+    "endMs": 5846.2
+  },
+  {
+    "word": "bolig",
+    "startMs": 5923.1,
+    "endMs": 6307.7
+  },
+  {
+    "word": "i",
+    "startMs": 6384.6,
+    "endMs": 6461.5
+  },
+  {
+    "word": "nåværende",
+    "startMs": 6500.0,
+    "endMs": 7000.0
+  },
+  {
+    "word": "stand,",
+    "startMs": 7153.8,
+    "endMs": 7615.4
+  },
+  {
+    "word": "så",
+    "startMs": 7653.8,
+    "endMs": 7769.2
+  },
+  {
+    "word": "lenge",
+    "startMs": 7846.2,
+    "endMs": 8076.9
+  },
+  {
+    "word": "alt",
+    "startMs": 8192.3,
+    "endMs": 8307.7
+  },
+  {
+    "word": "dokumenteres",
+    "startMs": 8384.6,
+    "endMs": 9153.8
+  },
+  {
+    "word": "i",
+    "startMs": 9230.8,
+    "endMs": 9307.7
+  },
+  {
+    "word": "tilstandsrapporten.",
+    "startMs": 9384.6,
+    "endMs": 10461.5
+  }
+]

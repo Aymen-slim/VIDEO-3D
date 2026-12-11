@@ -1,0 +1,117 @@
+[
+  {
+    "word": "Med",
+    "startMs": 0.0,
+    "endMs": 178.6
+  },
+  {
+    "word": "tre",
+    "startMs": 214.3,
+    "endMs": 392.9
+  },
+  {
+    "word": "måneders",
+    "startMs": 428.6,
+    "endMs": 809.8
+  },
+  {
+    "word": "overlapp",
+    "startMs": 857.1,
+    "endMs": 1357.1
+  },
+  {
+    "word": "blir",
+    "startMs": 1500.0,
+    "endMs": 1642.9
+  },
+  {
+    "word": "regningen",
+    "startMs": 1714.3,
+    "endMs": 2071.4
+  },
+  {
+    "word": "åttifem",
+    "startMs": 2142.9,
+    "endMs": 2571.4
+  },
+  {
+    "word": "tusen",
+    "startMs": 2785.7,
+    "endMs": 3000.0
+  },
+  {
+    "word": "ett",
+    "startMs": 3214.3,
+    "endMs": 3357.1
+  },
+  {
+    "word": "hundre",
+    "startMs": 3428.6,
+    "endMs": 3642.9
+  },
+  {
+    "word": "kroner.",
+    "startMs": 3714.3,
+    "endMs": 4428.6
+  },
+  {
+    "word": "Tar",
+    "startMs": 4535.7,
+    "endMs": 4642.9
+  },
+  {
+    "word": "salget",
+    "startMs": 4750.0,
+    "endMs": 5071.4
+  },
+  {
+    "word": "seks",
+    "startMs": 5142.9,
+    "endMs": 5285.7
+  },
+  {
+    "word": "måneder,",
+    "startMs": 5357.1,
+    "endMs": 6000.0
+  },
+  {
+    "word": "dobles",
+    "startMs": 6107.1,
+    "endMs": 6357.1
+  },
+  {
+    "word": "den",
+    "startMs": 6428.6,
+    "endMs": 6571.4
+  },
+  {
+    "word": "til",
+    "startMs": 6642.9,
+    "endMs": 6785.7
+  },
+  {
+    "word": "over",
+    "startMs": 6892.9,
+    "endMs": 7000.0
+  },
+  {
+    "word": "hundre",
+    "startMs": 7071.4,
+    "endMs": 7250.0
+  },
+  {
+    "word": "og",
+    "startMs": 7285.7,
+    "endMs": 7428.6
+  },
+  {
+    "word": "sytti",
+    "startMs": 7464.3,
+    "endMs": 7642.9
+  },
+  {
+    "word": "tusen.",
+    "startMs": 7785.7,
+    "endMs": 8428.6
+  }
+]

@@ -1,0 +1,1047 @@
+{
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "totalFrames": 2192,
+  "totalDurationSec": 36.533,
+  "voice": "nb-NO-FinnNeural",
+  "bgmFile": "audio/bgm-bed.wav",
+  "scenes": [
+    {
+      "id": "scene-1-hook",
+      "index": 0,
+      "sceneNumber": 1,
+      "title": "Hook — Enebolig & Laser Boundary",
+      "startFrame": 0,
+      "durationFrames": 275,
+      "endFrame": 275,
+      "voFile": "audio/vo/scene-1.wav",
+      "voLeadInFrames": 15,
+      "voStartFrame": 15,
+      "voDurationSec": 4.18,
+      "voDurationFrames": 251,
+      "text": "Mange norske boligeiere tror de må pusse opp før de selger boligen sin.",
+      "words": [
+        {
+          "word": "Mange",
+          "spoken": "Mange",
+          "startMs": 96.2,
+          "endMs": 408.7,
+          "localStartFrame": 21,
+          "localEndFrame": 40,
+          "startFrame": 21,
+          "endFrame": 40
+        },
+        {
+          "word": "norske",
+          "spoken": "norske",
+          "startMs": 408.7,
+          "endMs": 673.1,
+          "localStartFrame": 40,
+          "localEndFrame": 55,
+          "startFrame": 40,
+          "endFrame": 55
+        },
+        {
+          "word": "boligeiere",
+          "spoken": "boligeiere",
+          "startMs": 673.1,
+          "endMs": 1250.0,
+          "localStartFrame": 55,
+          "localEndFrame": 90,
+          "startFrame": 55,
+          "endFrame": 90
+        },
+        {
+          "word": "tror",
+          "spoken": "tror",
+          "startMs": 1250.0,
+          "endMs": 1466.3,
+          "localStartFrame": 90,
+          "localEndFrame": 103,
+          "startFrame": 90,
+          "endFrame": 103
+        },
+        {
+          "word": "de",
+          "spoken": "de",
+          "startMs": 1466.3,
+          "endMs": 1514.4,
+          "localStartFrame": 103,
+          "localEndFrame": 107,
+          "startFrame": 103,
+          "endFrame": 107
+        },
+        {
+          "word": "må",
+          "spoken": "må",
+          "startMs": 1514.4,
+          "endMs": 1622.6,
+          "localStartFrame": 106,
+          "localEndFrame": 112,
+          "startFrame": 106,
+          "endFrame": 112
+        },
+        {
+          "word": "pusse",
+          "spoken": "pusse",
+          "startMs": 1622.6,
+          "endMs": 1899.0,
+          "localStartFrame": 112,
+          "localEndFrame": 129,
+          "startFrame": 112,
+          "endFrame": 129
+        },
+        {
+          "word": "opp",
+          "spoken": "opp",
+          "startMs": 1899.0,
+          "endMs": 2079.3,
+          "localStartFrame": 129,
+          "localEndFrame": 140,
+          "startFrame": 129,
+          "endFrame": 140
+        },
+        {
+          "word": "før",
+          "spoken": "før",
+          "startMs": 2079.3,
+          "endMs": 2271.6,
+          "localStartFrame": 140,
+          "localEndFrame": 151,
+          "startFrame": 140,
+          "endFrame": 151
+        },
+        {
+          "word": "de",
+          "spoken": "de",
+          "startMs": 2271.6,
+          "endMs": 2343.8,
+          "localStartFrame": 151,
+          "localEndFrame": 156,
+          "startFrame": 151,
+          "endFrame": 156
+        },
+        {
+          "word": "selger",
+          "spoken": "selger",
+          "startMs": 2343.8,
+          "endMs": 2692.3,
+          "localStartFrame": 156,
+          "localEndFrame": 177,
+          "startFrame": 156,
+          "endFrame": 177
+        },
+        {
+          "word": "boligen",
+          "spoken": "boligen",
+          "startMs": 2692.3,
+          "endMs": 3064.9,
+          "localStartFrame": 177,
+          "localEndFrame": 199,
+          "startFrame": 177,
+          "endFrame": 199
+        },
+        {
+          "word": "sin",
+          "spoken": "sin",
+          "startMs": 3064.9,
+          "endMs": 3377.4,
+          "localStartFrame": 199,
+          "localEndFrame": 218,
+          "startFrame": 199,
+          "endFrame": 218
+        }
+      ]
+    },
+    {
+      "id": "scene-2-renovation",
+      "index": 1,
+      "sceneNumber": 2,
+      "title": "The Renovation Trap — 400 000+ kr",
+      "startFrame": 275,
+      "durationFrames": 335,
+      "endFrame": 610,
+      "voFile": "audio/vo/scene-2.wav",
+      "voLeadInFrames": 12,
+      "voStartFrame": 287,
+      "voDurationSec": 5.218,
+      "voDurationFrames": 314,
+      "text": "Men å bruke over fire hundre tusen kroner på håndverkere gir sjelden pengene tilbake.",
+      "words": [
+        {
+          "word": "Men",
+          "spoken": "Men",
+          "startMs": 96.2,
+          "endMs": 348.6,
+          "localStartFrame": 18,
+          "localEndFrame": 33,
+          "startFrame": 293,
+          "endFrame": 308
+        },
+        {
+          "word": "å",
+          "spoken": "å",
+          "startMs": 348.6,
+          "endMs": 384.6,
+          "localStartFrame": 33,
+          "localEndFrame": 37,
+          "startFrame": 308,
+          "endFrame": 312
+        },
+        {
+          "word": "bruke",
+          "spoken": "bruke",
+          "startMs": 384.6,
+          "endMs": 757.2,
+          "localStartFrame": 35,
+          "localEndFrame": 57,
+          "startFrame": 310,
+          "endFrame": 332
+        },
+        {
+          "word": "over",
+          "spoken": "over",
+          "startMs": 757.2,
+          "endMs": 1057.7,
+          "localStartFrame": 57,
+          "localEndFrame": 75,
+          "startFrame": 332,
+          "endFrame": 350
+        },
+        {
+          "word": "400 000+ kr",
+          "spoken": "fire hundre tusen kroner",
+          "startMs": 1057.7,
+          "endMs": 2235.6,
+          "localStartFrame": 75,
+          "localEndFrame": 146,
+          "startFrame": 350,
+          "endFrame": 421
+        },
+        {
+          "word": "på",
+          "spoken": "på",
+          "startMs": 2235.6,
+          "endMs": 2343.8,
+          "localStartFrame": 146,
+          "localEndFrame": 153,
+          "startFrame": 421,
+          "endFrame": 428
+        },
+        {
+          "word": "håndverkere",
+          "spoken": "håndverkere",
+          "startMs": 2343.8,
+          "endMs": 2920.7,
+          "localStartFrame": 153,
+          "localEndFrame": 187,
+          "startFrame": 428,
+          "endFrame": 462
+        },
+        {
+          "word": "gir",
+          "spoken": "gir",
+          "startMs": 2920.7,
+          "endMs": 3185.1,
+          "localStartFrame": 187,
+          "localEndFrame": 203,
+          "startFrame": 462,
+          "endFrame": 478
+        },
+        {
+          "word": "sjelden",
+          "spoken": "sjelden",
+          "startMs": 3185.1,
+          "endMs": 3593.8,
+          "localStartFrame": 203,
+          "localEndFrame": 228,
+          "startFrame": 478,
+          "endFrame": 503
+        },
+        {
+          "word": "pengene",
+          "spoken": "pengene",
+          "startMs": 3593.8,
+          "endMs": 3918.3,
+          "localStartFrame": 228,
+          "localEndFrame": 247,
+          "startFrame": 503,
+          "endFrame": 522
+        },
+        {
+          "word": "tilbake",
+          "spoken": "tilbake",
+          "startMs": 3918.3,
+          "endMs": 4435.1,
+          "localStartFrame": 247,
+          "localEndFrame": 278,
+          "startFrame": 522,
+          "endFrame": 553
+        }
+      ]
+    },
+    {
+      "id": "scene-3-plot-value",
+      "index": 2,
+      "sceneNumber": 3,
+      "title": "Hidden Plot Value — +38 % Tomteverdi",
+      "startFrame": 610,
+      "durationFrames": 382,
+      "endFrame": 992,
+      "voFile": "audio/vo/scene-3.wav",
+      "voLeadInFrames": 12,
+      "voStartFrame": 622,
+      "voDurationSec": 6.003,
+      "voDurationFrames": 361,
+      "text": "Eldre familieboliger og store tomter har ofte trettiåtte prosent høyere verdi enn eieren tror.",
+      "words": [
+        {
+          "word": "Eldre",
+          "spoken": "Eldre",
+          "startMs": 96.2,
+          "endMs": 468.7,
+          "localStartFrame": 18,
+          "localEndFrame": 40,
+          "startFrame": 628,
+          "endFrame": 650
+        },
+        {
+          "word": "familieboliger",
+          "spoken": "familieboliger",
+          "startMs": 468.8,
+          "endMs": 1274.0,
+          "localStartFrame": 40,
+          "localEndFrame": 88,
+          "startFrame": 650,
+          "endFrame": 698
+        },
+        {
+          "word": "og",
+          "spoken": "og",
+          "startMs": 1274.0,
+          "endMs": 1382.2,
+          "localStartFrame": 88,
+          "localEndFrame": 95,
+          "startFrame": 698,
+          "endFrame": 705
+        },
+        {
+          "word": "store",
+          "spoken": "store",
+          "startMs": 1382.2,
+          "endMs": 1694.7,
+          "localStartFrame": 95,
+          "localEndFrame": 114,
+          "startFrame": 705,
+          "endFrame": 724
+        },
+        {
+          "word": "tomter",
+          "spoken": "tomter",
+          "startMs": 1694.7,
+          "endMs": 2103.4,
+          "localStartFrame": 114,
+          "localEndFrame": 138,
+          "startFrame": 724,
+          "endFrame": 748
+        },
+        {
+          "word": "har",
+          "spoken": "har",
+          "startMs": 2103.4,
+          "endMs": 2271.6,
+          "localStartFrame": 138,
+          "localEndFrame": 148,
+          "startFrame": 748,
+          "endFrame": 758
+        },
+        {
+          "word": "ofte",
+          "spoken": "ofte",
+          "startMs": 2271.6,
+          "endMs": 2548.1,
+          "localStartFrame": 148,
+          "localEndFrame": 165,
+          "startFrame": 758,
+          "endFrame": 775
+        },
+        {
+          "word": "38 %",
+          "spoken": "trettiåtte prosent",
+          "startMs": 2548.1,
+          "endMs": 3353.4,
+          "localStartFrame": 165,
+          "localEndFrame": 213,
+          "startFrame": 775,
+          "endFrame": 823
+        },
+        {
+          "word": "høyere",
+          "spoken": "høyere",
+          "startMs": 3353.4,
+          "endMs": 3713.9,
+          "localStartFrame": 213,
+          "localEndFrame": 235,
+          "startFrame": 823,
+          "endFrame": 845
+        },
+        {
+          "word": "verdi",
+          "spoken": "verdi",
+          "startMs": 3713.9,
+          "endMs": 4074.5,
+          "localStartFrame": 235,
+          "localEndFrame": 256,
+          "startFrame": 845,
+          "endFrame": 866
+        },
+        {
+          "word": "enn",
+          "spoken": "enn",
+          "startMs": 4074.5,
+          "endMs": 4290.9,
+          "localStartFrame": 256,
+          "localEndFrame": 269,
+          "startFrame": 866,
+          "endFrame": 879
+        },
+        {
+          "word": "eieren",
+          "spoken": "eieren",
+          "startMs": 4290.9,
+          "endMs": 4723.6,
+          "localStartFrame": 269,
+          "localEndFrame": 295,
+          "startFrame": 879,
+          "endFrame": 905
+        },
+        {
+          "word": "tror",
+          "spoken": "tror",
+          "startMs": 4723.6,
+          "endMs": 5204.3,
+          "localStartFrame": 295,
+          "localEndFrame": 324,
+          "startFrame": 905,
+          "endFrame": 934
+        }
+      ]
+    },
+    {
+      "id": "scene-4-norway-growth",
+      "index": 3,
+      "sceneNumber": 4,
+      "title": "Norway Map & 10-Year Growth",
+      "startFrame": 992,
+      "durationFrames": 401,
+      "endFrame": 1393,
+      "voFile": "audio/vo/scene-4.wav",
+      "voLeadInFrames": 13,
+      "voStartFrame": 1005,
+      "voDurationSec": 6.21,
+      "voDurationFrames": 373,
+      "text": "Med fem komma fem prosent årlig prisvekst kan seks komma fem millioner bli over elleve millioner om ti år.",
+      "words": [
+        {
+          "word": "Med",
+          "spoken": "Med",
+          "startMs": 96.2,
+          "endMs": 372.6,
+          "localStartFrame": 19,
+          "localEndFrame": 35,
+          "startFrame": 1011,
+          "endFrame": 1027
+        },
+        {
+          "word": "5,5 %",
+          "spoken": "fem komma fem prosent",
+          "startMs": 372.6,
+          "endMs": 1201.9,
+          "localStartFrame": 35,
+          "localEndFrame": 85,
+          "startFrame": 1027,
+          "endFrame": 1077
+        },
+        {
+          "word": "årlig",
+          "spoken": "årlig",
+          "startMs": 1201.9,
+          "endMs": 1514.4,
+          "localStartFrame": 85,
+          "localEndFrame": 104,
+          "startFrame": 1077,
+          "endFrame": 1096
+        },
+        {
+          "word": "prisvekst",
+          "spoken": "prisvekst",
+          "startMs": 1514.4,
+          "endMs": 2115.4,
+          "localStartFrame": 104,
+          "localEndFrame": 140,
+          "startFrame": 1096,
+          "endFrame": 1132
+        },
+        {
+          "word": "kan",
+          "spoken": "kan",
+          "startMs": 2115.4,
+          "endMs": 2319.7,
+          "localStartFrame": 140,
+          "localEndFrame": 152,
+          "startFrame": 1132,
+          "endFrame": 1144
+        },
+        {
+          "word": "6,5 mill.",
+          "spoken": "seks komma fem millioner",
+          "startMs": 2319.7,
+          "endMs": 3377.4,
+          "localStartFrame": 152,
+          "localEndFrame": 216,
+          "startFrame": 1144,
+          "endFrame": 1208
+        },
+        {
+          "word": "bli",
+          "spoken": "bli",
+          "startMs": 3377.4,
+          "endMs": 3569.7,
+          "localStartFrame": 216,
+          "localEndFrame": 227,
+          "startFrame": 1208,
+          "endFrame": 1219
+        },
+        {
+          "word": "over",
+          "spoken": "over",
+          "startMs": 3569.7,
+          "endMs": 3858.2,
+          "localStartFrame": 227,
+          "localEndFrame": 244,
+          "startFrame": 1219,
+          "endFrame": 1236
+        },
+        {
+          "word": "11 mill.",
+          "spoken": "elleve millioner",
+          "startMs": 3858.2,
+          "endMs": 4627.4,
+          "localStartFrame": 244,
+          "localEndFrame": 291,
+          "startFrame": 1236,
+          "endFrame": 1283
+        },
+        {
+          "word": "om",
+          "spoken": "om",
+          "startMs": 4627.4,
+          "endMs": 4831.7,
+          "localStartFrame": 291,
+          "localEndFrame": 303,
+          "startFrame": 1283,
+          "endFrame": 1295
+        },
+        {
+          "word": "10 år",
+          "spoken": "ti år",
+          "startMs": 4831.7,
+          "endMs": 5420.7,
+          "localStartFrame": 303,
+          "localEndFrame": 338,
+          "startFrame": 1295,
+          "endFrame": 1330
+        }
+      ]
+    },
+    {
+      "id": "scene-5-phone-ui",
+      "index": 4,
+      "sceneNumber": 5,
+      "title": "3D Smartphone UI — VurderBoligen.no",
+      "startFrame": 1393,
+      "durationFrames": 398,
+      "endFrame": 1791,
+      "voFile": "audio/vo/scene-5.wav",
+      "voLeadInFrames": 13,
+      "voStartFrame": 1406,
+      "voDurationSec": 6.21,
+      "voDurationFrames": 373,
+      "text": "På vurderboligen punktum no sjekker du boligverdien på sekunder, og finner riktig megler for ditt område.",
+      "words": [
+        {
+          "word": "På",
+          "spoken": "På",
+          "startMs": 96.2,
+          "endMs": 396.6,
+          "localStartFrame": 19,
+          "localEndFrame": 37,
+          "startFrame": 1412,
+          "endFrame": 1430
+        },
+        {
+          "word": "vurderboligen.no",
+          "spoken": "vurderboligen punktum no",
+          "startMs": 396.6,
+          "endMs": 1778.8,
+          "localStartFrame": 37,
+          "localEndFrame": 120,
+          "startFrame": 1430,
+          "endFrame": 1513
+        },
+        {
+          "word": "sjekker",
+          "spoken": "sjekker",
+          "startMs": 1778.8,
+          "endMs": 2067.3,
+          "localStartFrame": 120,
+          "localEndFrame": 137,
+          "startFrame": 1513,
+          "endFrame": 1530
+        },
+        {
+          "word": "du",
+          "spoken": "du",
+          "startMs": 2067.3,
+          "endMs": 2127.4,
+          "localStartFrame": 137,
+          "localEndFrame": 141,
+          "startFrame": 1530,
+          "endFrame": 1534
+        },
+        {
+          "word": "boligverdien",
+          "spoken": "boligverdien",
+          "startMs": 2127.4,
+          "endMs": 2788.5,
+          "localStartFrame": 141,
+          "localEndFrame": 180,
+          "startFrame": 1534,
+          "endFrame": 1573
+        },
+        {
+          "word": "på",
+          "spoken": "på",
+          "startMs": 2788.5,
+          "endMs": 2896.6,
+          "localStartFrame": 180,
+          "localEndFrame": 187,
+          "startFrame": 1573,
+          "endFrame": 1580
+        },
+        {
+          "word": "sekunder",
+          "spoken": "sekunder",
+          "startMs": 2896.6,
+          "endMs": 3437.5,
+          "localStartFrame": 187,
+          "localEndFrame": 219,
+          "startFrame": 1580,
+          "endFrame": 1612
+        },
+        {
+          "word": "og",
+          "spoken": "og",
+          "startMs": 3605.8,
+          "endMs": 3701.9,
+          "localStartFrame": 229,
+          "localEndFrame": 235,
+          "startFrame": 1622,
+          "endFrame": 1628
+        },
+        {
+          "word": "finner",
+          "spoken": "finner",
+          "startMs": 3701.9,
+          "endMs": 3954.3,
+          "localStartFrame": 235,
+          "localEndFrame": 250,
+          "startFrame": 1628,
+          "endFrame": 1643
+        },
+        {
+          "word": "riktig",
+          "spoken": "riktig",
+          "startMs": 3954.3,
+          "endMs": 4206.7,
+          "localStartFrame": 250,
+          "localEndFrame": 265,
+          "startFrame": 1643,
+          "endFrame": 1658
+        },
+        {
+          "word": "megler",
+          "spoken": "megler",
+          "startMs": 4206.7,
+          "endMs": 4591.3,
+          "localStartFrame": 265,
+          "localEndFrame": 288,
+          "startFrame": 1658,
+          "endFrame": 1681
+        },
+        {
+          "word": "for",
+          "spoken": "for",
+          "startMs": 4591.3,
+          "endMs": 4735.6,
+          "localStartFrame": 288,
+          "localEndFrame": 297,
+          "startFrame": 1681,
+          "endFrame": 1690
+        },
+        {
+          "word": "ditt",
+          "spoken": "ditt",
+          "startMs": 4735.6,
+          "endMs": 4867.8,
+          "localStartFrame": 297,
+          "localEndFrame": 305,
+          "startFrame": 1690,
+          "endFrame": 1698
+        },
+        {
+          "word": "område",
+          "spoken": "område",
+          "startMs": 4867.8,
+          "endMs": 5408.7,
+          "localStartFrame": 305,
+          "localEndFrame": 338,
+          "startFrame": 1698,
+          "endFrame": 1731
+        }
+      ]
+    },
+    {
+      "id": "scene-6-endcard",
+      "index": 5,
+      "sceneNumber": 6,
+      "title": "End Card CTA — VurderBoligen.no",
+      "startFrame": 1791,
+      "durationFrames": 401,
+      "endFrame": 2192,
+      "voFile": "audio/vo/scene-6.wav",
+      "voLeadInFrames": 15,
+      "voStartFrame": 1806,
+      "voDurationSec": 5.172,
+      "voDurationFrames": 311,
+      "text": "Få gratis og uforpliktende verdivurdering i dag på vurderboligen punktum no.",
+      "words": [
+        {
+          "word": "Få",
+          "spoken": "Få",
+          "startMs": 96.2,
+          "endMs": 408.7,
+          "localStartFrame": 21,
+          "localEndFrame": 40,
+          "startFrame": 1812,
+          "endFrame": 1831
+        },
+        {
+          "word": "gratis",
+          "spoken": "gratis",
+          "startMs": 408.7,
+          "endMs": 889.4,
+          "localStartFrame": 40,
+          "localEndFrame": 68,
+          "startFrame": 1831,
+          "endFrame": 1859
+        },
+        {
+          "word": "og",
+          "spoken": "og",
+          "startMs": 889.4,
+          "endMs": 1045.7,
+          "localStartFrame": 68,
+          "localEndFrame": 78,
+          "startFrame": 1859,
+          "endFrame": 1869
+        },
+        {
+          "word": "uforpliktende",
+          "spoken": "uforpliktende",
+          "startMs": 1045.7,
+          "endMs": 1754.8,
+          "localStartFrame": 78,
+          "localEndFrame": 120,
+          "startFrame": 1869,
+          "endFrame": 1911
+        },
+        {
+          "word": "verdivurdering",
+          "spoken": "verdivurdering",
+          "startMs": 1754.8,
+          "endMs": 2415.9,
+          "localStartFrame": 120,
+          "localEndFrame": 160,
+          "startFrame": 1911,
+          "endFrame": 1951
+        },
+        {
+          "word": "i",
+          "spoken": "i",
+          "startMs": 2415.9,
+          "endMs": 2463.9,
+          "localStartFrame": 160,
+          "localEndFrame": 164,
+          "startFrame": 1951,
+          "endFrame": 1955
+        },
+        {
+          "word": "dag",
+          "spoken": "dag",
+          "startMs": 2463.9,
+          "endMs": 2728.4,
+          "localStartFrame": 163,
+          "localEndFrame": 179,
+          "startFrame": 1954,
+          "endFrame": 1970
+        },
+        {
+          "word": "på",
+          "spoken": "på",
+          "startMs": 2728.4,
+          "endMs": 2920.7,
+          "localStartFrame": 179,
+          "localEndFrame": 190,
+          "startFrame": 1970,
+          "endFrame": 1981
+        },
+        {
+          "word": "vurderboligen.no.",
+          "spoken": "vurderboligen punktum no.",
+          "startMs": 2920.7,
+          "endMs": 4375.0,
+          "localStartFrame": 190,
+          "localEndFrame": 277,
+          "startFrame": 1981,
+          "endFrame": 2068
+        }
+      ]
+    }
+  ],
+  "sfxCues": [
+    {
+      "file": "audio/sfx/laser-hum.wav",
+      "frame": 18,
+      "volume": 0.42,
+      "label": "Scene 1 perimeter laser"
+    },
+    {
+      "file": "audio/sfx/tick.wav",
+      "frame": 52,
+      "volume": 0.24,
+      "label": "Odometer tick"
+    },
+    {
+      "file": "audio/sfx/tick.wav",
+      "frame": 62,
+      "volume": 0.24,
+      "label": "Odometer tick"
+    },
+    {
+      "file": "audio/sfx/tick.wav",
+      "frame": 72,
+      "volume": 0.24,
+      "label": "Odometer tick"
+    },
+    {
+      "file": "audio/sfx/tick.wav",
+      "frame": 82,
+      "volume": 0.24,
+      "label": "Odometer tick"
+    },
+    {
+      "file": "audio/sfx/tick.wav",
+      "frame": 94,
+      "volume": 0.24,
+      "label": "Odometer tick"
+    },
+    {
+      "file": "audio/sfx/tick.wav",
+      "frame": 108,
+      "volume": 0.24,
+      "label": "Odometer tick"
+    },
+    {
+      "file": "audio/sfx/tick.wav",
+      "frame": 124,
+      "volume": 0.24,
+      "label": "Odometer tick"
+    },
+    {
+      "file": "audio/sfx/whoosh.wav",
+      "frame": 267,
+      "volume": 0.5,
+      "label": "Transition to Scene 2"
+    },
+    {
+      "file": "audio/sfx/stamp.wav",
+      "frame": 317,
+      "volume": 0.34,
+      "label": "Checklist checkmark"
+    },
+    {
+      "file": "audio/sfx/stamp.wav",
+      "frame": 363,
+      "volume": 0.34,
+      "label": "Checklist checkmark"
+    },
+    {
+      "file": "audio/sfx/stamp.wav",
+      "frame": 409,
+      "volume": 0.34,
+      "label": "Checklist checkmark"
+    },
+    {
+      "file": "audio/sfx/tick.wav",
+      "frame": 331,
+      "volume": 0.22,
+      "label": "Renovation cost tick"
+    },
+    {
+      "file": "audio/sfx/tick.wav",
+      "frame": 343,
+      "volume": 0.22,
+      "label": "Renovation cost tick"
+    },
+    {
+      "file": "audio/sfx/tick.wav",
+      "frame": 357,
+      "volume": 0.22,
+      "label": "Renovation cost tick"
+    },
+    {
+      "file": "audio/sfx/tick.wav",
+      "frame": 373,
+      "volume": 0.22,
+      "label": "Renovation cost tick"
+    },
+    {
+      "file": "audio/sfx/tick.wav",
+      "frame": 389,
+      "volume": 0.22,
+      "label": "Renovation cost tick"
+    },
+    {
+      "file": "audio/sfx/tick.wav",
+      "frame": 407,
+      "volume": 0.22,
+      "label": "Renovation cost tick"
+    },
+    {
+      "file": "audio/sfx/whoosh.wav",
+      "frame": 602,
+      "volume": 0.5,
+      "label": "Transition to Scene 3"
+    },
+    {
+      "file": "audio/sfx/laser-hum.wav",
+      "frame": 646,
+      "volume": 0.4,
+      "label": "Parcel split laser"
+    },
+    {
+      "file": "audio/sfx/radar-ping.wav",
+      "frame": 725,
+      "volume": 0.44,
+      "label": "Hologram plot radar ping"
+    },
+    {
+      "file": "audio/sfx/whoosh.wav",
+      "frame": 984,
+      "volume": 0.54,
+      "label": "Zoom-out to Norway map"
+    },
+    {
+      "file": "audio/sfx/radar-ping.wav",
+      "frame": 1066,
+      "volume": 0.4,
+      "label": "Norway city beacons"
+    },
+    {
+      "file": "audio/sfx/tick.wav",
+      "frame": 1127,
+      "volume": 0.22,
+      "label": "10-year value tick"
+    },
+    {
+      "file": "audio/sfx/tick.wav",
+      "frame": 1139,
+      "volume": 0.22,
+      "label": "10-year value tick"
+    },
+    {
+      "file": "audio/sfx/tick.wav",
+      "frame": 1152,
+      "volume": 0.22,
+      "label": "10-year value tick"
+    },
+    {
+      "file": "audio/sfx/tick.wav",
+      "frame": 1166,
+      "volume": 0.22,
+      "label": "10-year value tick"
+    },
+    {
+      "file": "audio/sfx/tick.wav",
+      "frame": 1180,
+      "volume": 0.22,
+      "label": "10-year value tick"
+    },
+    {
+      "file": "audio/sfx/tick.wav",
+      "frame": 1196,
+      "volume": 0.22,
+      "label": "10-year value tick"
+    },
+    {
+      "file": "audio/sfx/tick.wav",
+      "frame": 1214,
+      "volume": 0.22,
+      "label": "10-year value tick"
+    },
+    {
+      "file": "audio/sfx/tick.wav",
+      "frame": 1234,
+      "volume": 0.22,
+      "label": "10-year value tick"
+    },
+    {
+      "file": "audio/sfx/tick.wav",
+      "frame": 1256,
+      "volume": 0.22,
+      "label": "10-year value tick"
+    },
+    {
+      "file": "audio/sfx/whoosh.wav",
+      "frame": 1385,
+      "volume": 0.5,
+      "label": "Transition to 3D phone"
+    },
+    {
+      "file": "audio/sfx/tick.wav",
+      "frame": 1485,
+      "volume": 0.3,
+      "label": "Select Enebolig"
+    },
+    {
+      "file": "audio/sfx/ui-tap.wav",
+      "frame": 1647,
+      "volume": 0.55,
+      "label": "Phone CTA tap"
+    },
+    {
+      "file": "audio/sfx/riser.wav",
+      "frame": 1756,
+      "volume": 0.45,
+      "label": "End card riser"
+    },
+    {
+      "file": "audio/sfx/radar-ping.wav",
+      "frame": 1863,
+      "volume": 0.46,
+      "label": "End card resolve chime"
+    }
+  ]
+}

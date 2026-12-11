@@ -1,0 +1,1142 @@
+{
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "totalFrames": 2419,
+  "totalDurationSec": 40.317,
+  "voice": "elevenlabs:VID-14_samlivsbrudd-utkjopssum__VO.mp3:1.00x",
+  "bgmFile": "audio/kit/bgm-editorial.wav",
+  "scenes": [
+    {
+      "id": "sb14-1-hook",
+      "index": 0,
+      "sceneNumber": 1,
+      "title": "Hook — Kjøpe ut den andre etter samlivsbrudd?",
+      "startFrame": 0,
+      "durationFrames": 209,
+      "endFrame": 209,
+      "voFile": "audio/samlivsbrudd14/vo/scene-1.wav",
+      "voLeadInFrames": 0,
+      "voStartFrame": 0,
+      "voDurationSec": 3.48,
+      "voDurationFrames": 209,
+      "text": "Skal en av dere kjøpe ut den andre etter et samlivsbrudd?",
+      "words": [
+        {
+          "word": "Skal",
+          "spoken": "Skal",
+          "startMs": 0.0,
+          "endMs": 240.0,
+          "localStartFrame": 0,
+          "localEndFrame": 14,
+          "startFrame": 0,
+          "endFrame": 14
+        },
+        {
+          "word": "en",
+          "spoken": "en",
+          "startMs": 240.0,
+          "endMs": 520.0,
+          "localStartFrame": 14,
+          "localEndFrame": 31,
+          "startFrame": 14,
+          "endFrame": 31
+        },
+        {
+          "word": "av",
+          "spoken": "av",
+          "startMs": 520.0,
+          "endMs": 640.0,
+          "localStartFrame": 31,
+          "localEndFrame": 38,
+          "startFrame": 31,
+          "endFrame": 38
+        },
+        {
+          "word": "dere",
+          "spoken": "dere",
+          "startMs": 640.0,
+          "endMs": 760.0,
+          "localStartFrame": 38,
+          "localEndFrame": 46,
+          "startFrame": 38,
+          "endFrame": 46
+        },
+        {
+          "word": "kjøpe",
+          "spoken": "kjøpe",
+          "startMs": 760.0,
+          "endMs": 1240.0,
+          "localStartFrame": 46,
+          "localEndFrame": 74,
+          "startFrame": 46,
+          "endFrame": 74
+        },
+        {
+          "word": "ut",
+          "spoken": "ut",
+          "startMs": 1240.0,
+          "endMs": 1380.0,
+          "localStartFrame": 74,
+          "localEndFrame": 83,
+          "startFrame": 74,
+          "endFrame": 83
+        },
+        {
+          "word": "den",
+          "spoken": "den",
+          "startMs": 1380.0,
+          "endMs": 1520.0,
+          "localStartFrame": 83,
+          "localEndFrame": 91,
+          "startFrame": 83,
+          "endFrame": 91
+        },
+        {
+          "word": "andre",
+          "spoken": "andre",
+          "startMs": 1520.0,
+          "endMs": 1960.0,
+          "localStartFrame": 91,
+          "localEndFrame": 118,
+          "startFrame": 91,
+          "endFrame": 118
+        },
+        {
+          "word": "etter",
+          "spoken": "etter",
+          "startMs": 1960.0,
+          "endMs": 2220.0,
+          "localStartFrame": 118,
+          "localEndFrame": 133,
+          "startFrame": 118,
+          "endFrame": 133
+        },
+        {
+          "word": "et",
+          "spoken": "et",
+          "startMs": 2220.0,
+          "endMs": 2320.0,
+          "localStartFrame": 133,
+          "localEndFrame": 139,
+          "startFrame": 133,
+          "endFrame": 139
+        },
+        {
+          "word": "samlivsbrudd?",
+          "spoken": "samlivsbrudd?",
+          "startMs": 2320.0,
+          "endMs": 3160.0,
+          "localStartFrame": 139,
+          "localEndFrame": 190,
+          "startFrame": 139,
+          "endFrame": 190
+        }
+      ]
+    },
+    {
+      "id": "sb14-2-formula",
+      "index": 1,
+      "sceneNumber": 2,
+      "title": "Formelen som hindrer dyre feil",
+      "startFrame": 209,
+      "durationFrames": 188,
+      "endFrame": 397,
+      "voFile": "audio/samlivsbrudd14/vo/scene-2.wav",
+      "voLeadInFrames": 0,
+      "voStartFrame": 209,
+      "voDurationSec": 3.135,
+      "voDurationFrames": 188,
+      "text": "Her er formelen som hindrer dyre feil.",
+      "words": [
+        {
+          "word": "Her",
+          "spoken": "Her",
+          "startMs": 240.0,
+          "endMs": 500.0,
+          "localStartFrame": 14,
+          "localEndFrame": 30,
+          "startFrame": 223,
+          "endFrame": 239
+        },
+        {
+          "word": "er",
+          "spoken": "er",
+          "startMs": 500.0,
+          "endMs": 660.0,
+          "localStartFrame": 30,
+          "localEndFrame": 40,
+          "startFrame": 239,
+          "endFrame": 249
+        },
+        {
+          "word": "formelen",
+          "spoken": "formelen",
+          "startMs": 660.0,
+          "endMs": 1120.0,
+          "localStartFrame": 40,
+          "localEndFrame": 67,
+          "startFrame": 249,
+          "endFrame": 276
+        },
+        {
+          "word": "som",
+          "spoken": "som",
+          "startMs": 1120.0,
+          "endMs": 1340.0,
+          "localStartFrame": 67,
+          "localEndFrame": 80,
+          "startFrame": 276,
+          "endFrame": 289
+        },
+        {
+          "word": "hindrer",
+          "spoken": "hindrer",
+          "startMs": 1340.0,
+          "endMs": 1860.0,
+          "localStartFrame": 80,
+          "localEndFrame": 112,
+          "startFrame": 289,
+          "endFrame": 321
+        },
+        {
+          "word": "dyre",
+          "spoken": "dyre",
+          "startMs": 1860.0,
+          "endMs": 2440.0,
+          "localStartFrame": 112,
+          "localEndFrame": 146,
+          "startFrame": 321,
+          "endFrame": 355
+        },
+        {
+          "word": "feil.",
+          "spoken": "feil.",
+          "startMs": 2440.0,
+          "endMs": 2800.0,
+          "localStartFrame": 146,
+          "localEndFrame": 168,
+          "startFrame": 355,
+          "endFrame": 377
+        }
+      ]
+    },
+    {
+      "id": "sb14-3-valuations",
+      "index": 2,
+      "sceneNumber": 3,
+      "title": "Steg 1 — Snitt av 2–3 uavhengige verdivurderinger",
+      "startFrame": 397,
+      "durationFrames": 418,
+      "endFrame": 815,
+      "voFile": "audio/samlivsbrudd14/vo/scene-3.wav",
+      "voLeadInFrames": 0,
+      "voStartFrame": 397,
+      "voDurationSec": 6.96,
+      "voDurationFrames": 418,
+      "text": "Start med å hente inn 2–3 uavhengige verdivurderinger, og bruk gjennomsnittet som markedsverdi.",
+      "words": [
+        {
+          "word": "Start",
+          "spoken": "Start",
+          "startMs": 265.0,
+          "endMs": 565.0,
+          "localStartFrame": 16,
+          "localEndFrame": 34,
+          "startFrame": 413,
+          "endFrame": 431
+        },
+        {
+          "word": "med",
+          "spoken": "med",
+          "startMs": 565.0,
+          "endMs": 845.0,
+          "localStartFrame": 34,
+          "localEndFrame": 51,
+          "startFrame": 431,
+          "endFrame": 448
+        },
+        {
+          "word": "å",
+          "spoken": "å",
+          "startMs": 845.0,
+          "endMs": 945.0,
+          "localStartFrame": 51,
+          "localEndFrame": 57,
+          "startFrame": 448,
+          "endFrame": 454
+        },
+        {
+          "word": "hente",
+          "spoken": "hente",
+          "startMs": 945.0,
+          "endMs": 1165.0,
+          "localStartFrame": 57,
+          "localEndFrame": 70,
+          "startFrame": 454,
+          "endFrame": 467
+        },
+        {
+          "word": "inn",
+          "spoken": "inn",
+          "startMs": 1165.0,
+          "endMs": 1425.0,
+          "localStartFrame": 70,
+          "localEndFrame": 86,
+          "startFrame": 467,
+          "endFrame": 483
+        },
+        {
+          "word": "2–3",
+          "spoken": "2–3",
+          "startMs": 1465.0,
+          "endMs": 2005.0,
+          "localStartFrame": 88,
+          "localEndFrame": 120,
+          "startFrame": 485,
+          "endFrame": 517
+        },
+        {
+          "word": "uavhengige",
+          "spoken": "uavhengige",
+          "startMs": 2025.0,
+          "endMs": 3225.0,
+          "localStartFrame": 122,
+          "localEndFrame": 194,
+          "startFrame": 519,
+          "endFrame": 591
+        },
+        {
+          "word": "verdivurderinger,",
+          "spoken": "verdivurderinger,",
+          "startMs": 3225.0,
+          "endMs": 4145.0,
+          "localStartFrame": 194,
+          "localEndFrame": 249,
+          "startFrame": 591,
+          "endFrame": 646
+        },
+        {
+          "word": "og",
+          "spoken": "og",
+          "startMs": 4405.0,
+          "endMs": 4545.0,
+          "localStartFrame": 264,
+          "localEndFrame": 273,
+          "startFrame": 661,
+          "endFrame": 670
+        },
+        {
+          "word": "bruk",
+          "spoken": "bruk",
+          "startMs": 4545.0,
+          "endMs": 4805.0,
+          "localStartFrame": 273,
+          "localEndFrame": 288,
+          "startFrame": 670,
+          "endFrame": 685
+        },
+        {
+          "word": "gjennomsnittet",
+          "spoken": "gjennomsnittet",
+          "startMs": 4805.0,
+          "endMs": 5545.0,
+          "localStartFrame": 288,
+          "localEndFrame": 333,
+          "startFrame": 685,
+          "endFrame": 730
+        },
+        {
+          "word": "som",
+          "spoken": "som",
+          "startMs": 5585.0,
+          "endMs": 5885.0,
+          "localStartFrame": 335,
+          "localEndFrame": 353,
+          "startFrame": 732,
+          "endFrame": 750
+        },
+        {
+          "word": "markedsverdi.",
+          "spoken": "markedsverdi.",
+          "startMs": 5885.0,
+          "endMs": 6645.0,
+          "localStartFrame": 353,
+          "localEndFrame": 399,
+          "startFrame": 750,
+          "endFrame": 796
+        }
+      ]
+    },
+    {
+      "id": "sb14-4-debt",
+      "index": 3,
+      "sceneNumber": 4,
+      "title": "Steg 2 — Trekk fra felles gjeld og boliglån",
+      "startFrame": 815,
+      "durationFrames": 197,
+      "endFrame": 1012,
+      "voFile": "audio/samlivsbrudd14/vo/scene-4.wav",
+      "voLeadInFrames": 0,
+      "voStartFrame": 815,
+      "voDurationSec": 3.29,
+      "voDurationFrames": 197,
+      "text": "Trekk fra eventuell felles gjeld og boliglån.",
+      "words": [
+        {
+          "word": "Trekk",
+          "spoken": "Trekk",
+          "startMs": 245.0,
+          "endMs": 565.0,
+          "localStartFrame": 15,
+          "localEndFrame": 34,
+          "startFrame": 830,
+          "endFrame": 849
+        },
+        {
+          "word": "fra",
+          "spoken": "fra",
+          "startMs": 565.0,
+          "endMs": 765.0,
+          "localStartFrame": 34,
+          "localEndFrame": 46,
+          "startFrame": 849,
+          "endFrame": 861
+        },
+        {
+          "word": "eventuell",
+          "spoken": "eventuell",
+          "startMs": 765.0,
+          "endMs": 1385.0,
+          "localStartFrame": 46,
+          "localEndFrame": 83,
+          "startFrame": 861,
+          "endFrame": 898
+        },
+        {
+          "word": "felles",
+          "spoken": "felles",
+          "startMs": 1385.0,
+          "endMs": 1905.0,
+          "localStartFrame": 83,
+          "localEndFrame": 114,
+          "startFrame": 898,
+          "endFrame": 929
+        },
+        {
+          "word": "gjeld",
+          "spoken": "gjeld",
+          "startMs": 1905.0,
+          "endMs": 2105.0,
+          "localStartFrame": 114,
+          "localEndFrame": 126,
+          "startFrame": 929,
+          "endFrame": 941
+        },
+        {
+          "word": "og",
+          "spoken": "og",
+          "startMs": 2105.0,
+          "endMs": 2365.0,
+          "localStartFrame": 126,
+          "localEndFrame": 142,
+          "startFrame": 941,
+          "endFrame": 957
+        },
+        {
+          "word": "boliglån.",
+          "spoken": "boliglån.",
+          "startMs": 2365.0,
+          "endMs": 2965.0,
+          "localStartFrame": 142,
+          "localEndFrame": 178,
+          "startFrame": 957,
+          "endFrame": 993
+        }
+      ]
+    },
+    {
+      "id": "sb14-5-salgskost",
+      "index": 4,
+      "sceneNumber": 5,
+      "title": "Steg 3 — Fiktive salgskostnader før deling",
+      "startFrame": 1012,
+      "durationFrames": 508,
+      "endFrame": 1520,
+      "voFile": "audio/samlivsbrudd14/vo/scene-5.wav",
+      "voLeadInFrames": 0,
+      "voStartFrame": 1012,
+      "voDurationSec": 8.465,
+      "voDurationFrames": 508,
+      "text": "Mange glemmer også å bli enige om fiktive salgskostnader, altså kostnadene som uansett kommer den dagen boligen selges.",
+      "words": [
+        {
+          "word": "Mange",
+          "spoken": "Mange",
+          "startMs": 255.0,
+          "endMs": 575.0,
+          "localStartFrame": 15,
+          "localEndFrame": 34,
+          "startFrame": 1027,
+          "endFrame": 1046
+        },
+        {
+          "word": "glemmer",
+          "spoken": "glemmer",
+          "startMs": 575.0,
+          "endMs": 975.0,
+          "localStartFrame": 34,
+          "localEndFrame": 58,
+          "startFrame": 1046,
+          "endFrame": 1070
+        },
+        {
+          "word": "også",
+          "spoken": "også",
+          "startMs": 975.0,
+          "endMs": 1275.0,
+          "localStartFrame": 58,
+          "localEndFrame": 76,
+          "startFrame": 1070,
+          "endFrame": 1088
+        },
+        {
+          "word": "å",
+          "spoken": "å",
+          "startMs": 1275.0,
+          "endMs": 1495.0,
+          "localStartFrame": 76,
+          "localEndFrame": 90,
+          "startFrame": 1088,
+          "endFrame": 1102
+        },
+        {
+          "word": "bli",
+          "spoken": "bli",
+          "startMs": 1495.0,
+          "endMs": 1655.0,
+          "localStartFrame": 90,
+          "localEndFrame": 99,
+          "startFrame": 1102,
+          "endFrame": 1111
+        },
+        {
+          "word": "enige",
+          "spoken": "enige",
+          "startMs": 1655.0,
+          "endMs": 2015.0,
+          "localStartFrame": 99,
+          "localEndFrame": 121,
+          "startFrame": 1111,
+          "endFrame": 1133
+        },
+        {
+          "word": "om",
+          "spoken": "om",
+          "startMs": 2015.0,
+          "endMs": 2195.0,
+          "localStartFrame": 121,
+          "localEndFrame": 132,
+          "startFrame": 1133,
+          "endFrame": 1144
+        },
+        {
+          "word": "fiktive",
+          "spoken": "fiktive",
+          "startMs": 2195.0,
+          "endMs": 2835.0,
+          "localStartFrame": 132,
+          "localEndFrame": 170,
+          "startFrame": 1144,
+          "endFrame": 1182
+        },
+        {
+          "word": "salgskostnader,",
+          "spoken": "salgskostnader,",
+          "startMs": 2835.0,
+          "endMs": 3775.0,
+          "localStartFrame": 170,
+          "localEndFrame": 226,
+          "startFrame": 1182,
+          "endFrame": 1238
+        },
+        {
+          "word": "altså",
+          "spoken": "altså",
+          "startMs": 4315.0,
+          "endMs": 4615.0,
+          "localStartFrame": 259,
+          "localEndFrame": 277,
+          "startFrame": 1271,
+          "endFrame": 1289
+        },
+        {
+          "word": "kostnadene",
+          "spoken": "kostnadene",
+          "startMs": 4615.0,
+          "endMs": 5415.0,
+          "localStartFrame": 277,
+          "localEndFrame": 325,
+          "startFrame": 1289,
+          "endFrame": 1337
+        },
+        {
+          "word": "som",
+          "spoken": "som",
+          "startMs": 5415.0,
+          "endMs": 5595.0,
+          "localStartFrame": 325,
+          "localEndFrame": 336,
+          "startFrame": 1337,
+          "endFrame": 1348
+        },
+        {
+          "word": "uansett",
+          "spoken": "uansett",
+          "startMs": 5595.0,
+          "endMs": 6335.0,
+          "localStartFrame": 336,
+          "localEndFrame": 380,
+          "startFrame": 1348,
+          "endFrame": 1392
+        },
+        {
+          "word": "kommer",
+          "spoken": "kommer",
+          "startMs": 6335.0,
+          "endMs": 6655.0,
+          "localStartFrame": 380,
+          "localEndFrame": 399,
+          "startFrame": 1392,
+          "endFrame": 1411
+        },
+        {
+          "word": "den",
+          "spoken": "den",
+          "startMs": 6655.0,
+          "endMs": 6935.0,
+          "localStartFrame": 399,
+          "localEndFrame": 416,
+          "startFrame": 1411,
+          "endFrame": 1428
+        },
+        {
+          "word": "dagen",
+          "spoken": "dagen",
+          "startMs": 6935.0,
+          "endMs": 7235.0,
+          "localStartFrame": 416,
+          "localEndFrame": 434,
+          "startFrame": 1428,
+          "endFrame": 1446
+        },
+        {
+          "word": "boligen",
+          "spoken": "boligen",
+          "startMs": 7235.0,
+          "endMs": 7635.0,
+          "localStartFrame": 434,
+          "localEndFrame": 458,
+          "startFrame": 1446,
+          "endFrame": 1470
+        },
+        {
+          "word": "selges.",
+          "spoken": "selges.",
+          "startMs": 7635.0,
+          "endMs": 8095.0,
+          "localStartFrame": 458,
+          "localEndFrame": 486,
+          "startFrame": 1470,
+          "endFrame": 1498
+        }
+      ]
+    },
+    {
+      "id": "sb14-6-dokumentavgift",
+      "index": 5,
+      "sceneNumber": 6,
+      "title": "Steg 4 — Normalt 0 kr i dokumentavgift",
+      "startFrame": 1520,
+      "durationFrames": 455,
+      "endFrame": 1975,
+      "voFile": "audio/samlivsbrudd14/vo/scene-6.wav",
+      "voLeadInFrames": 0,
+      "voStartFrame": 1520,
+      "voDurationSec": 7.575,
+      "voDurationFrames": 454,
+      "text": "Og husk at ektefeller og samboere med over 2 års botid eller felles barn normalt slipper dokumentavgift.",
+      "words": [
+        {
+          "word": "Og",
+          "spoken": "Og",
+          "startMs": 230.0,
+          "endMs": 510.0,
+          "localStartFrame": 14,
+          "localEndFrame": 31,
+          "startFrame": 1534,
+          "endFrame": 1551
+        },
+        {
+          "word": "husk",
+          "spoken": "husk",
+          "startMs": 510.0,
+          "endMs": 730.0,
+          "localStartFrame": 31,
+          "localEndFrame": 44,
+          "startFrame": 1551,
+          "endFrame": 1564
+        },
+        {
+          "word": "at",
+          "spoken": "at",
+          "startMs": 730.0,
+          "endMs": 890.0,
+          "localStartFrame": 44,
+          "localEndFrame": 53,
+          "startFrame": 1564,
+          "endFrame": 1573
+        },
+        {
+          "word": "ektefeller",
+          "spoken": "ektefeller",
+          "startMs": 890.0,
+          "endMs": 1590.0,
+          "localStartFrame": 53,
+          "localEndFrame": 95,
+          "startFrame": 1573,
+          "endFrame": 1615
+        },
+        {
+          "word": "og",
+          "spoken": "og",
+          "startMs": 1590.0,
+          "endMs": 1930.0,
+          "localStartFrame": 95,
+          "localEndFrame": 116,
+          "startFrame": 1615,
+          "endFrame": 1636
+        },
+        {
+          "word": "samboere",
+          "spoken": "samboere",
+          "startMs": 1930.0,
+          "endMs": 2570.0,
+          "localStartFrame": 116,
+          "localEndFrame": 154,
+          "startFrame": 1636,
+          "endFrame": 1674
+        },
+        {
+          "word": "med",
+          "spoken": "med",
+          "startMs": 2570.0,
+          "endMs": 2730.0,
+          "localStartFrame": 154,
+          "localEndFrame": 164,
+          "startFrame": 1674,
+          "endFrame": 1684
+        },
+        {
+          "word": "over",
+          "spoken": "over",
+          "startMs": 2730.0,
+          "endMs": 2970.0,
+          "localStartFrame": 164,
+          "localEndFrame": 178,
+          "startFrame": 1684,
+          "endFrame": 1698
+        },
+        {
+          "word": "2 års",
+          "spoken": "2 års",
+          "startMs": 2970.0,
+          "endMs": 3650.0,
+          "localStartFrame": 178,
+          "localEndFrame": 219,
+          "startFrame": 1698,
+          "endFrame": 1739
+        },
+        {
+          "word": "botid",
+          "spoken": "botid",
+          "startMs": 3650.0,
+          "endMs": 4110.0,
+          "localStartFrame": 219,
+          "localEndFrame": 247,
+          "startFrame": 1739,
+          "endFrame": 1767
+        },
+        {
+          "word": "eller",
+          "spoken": "eller",
+          "startMs": 4110.0,
+          "endMs": 4410.0,
+          "localStartFrame": 247,
+          "localEndFrame": 265,
+          "startFrame": 1767,
+          "endFrame": 1785
+        },
+        {
+          "word": "felles",
+          "spoken": "felles",
+          "startMs": 4410.0,
+          "endMs": 4810.0,
+          "localStartFrame": 265,
+          "localEndFrame": 289,
+          "startFrame": 1785,
+          "endFrame": 1809
+        },
+        {
+          "word": "barn",
+          "spoken": "barn",
+          "startMs": 4810.0,
+          "endMs": 5110.0,
+          "localStartFrame": 289,
+          "localEndFrame": 307,
+          "startFrame": 1809,
+          "endFrame": 1827
+        },
+        {
+          "word": "normalt",
+          "spoken": "normalt",
+          "startMs": 5390.0,
+          "endMs": 6150.0,
+          "localStartFrame": 323,
+          "localEndFrame": 369,
+          "startFrame": 1843,
+          "endFrame": 1889
+        },
+        {
+          "word": "slipper",
+          "spoken": "slipper",
+          "startMs": 6210.0,
+          "endMs": 6530.0,
+          "localStartFrame": 373,
+          "localEndFrame": 392,
+          "startFrame": 1893,
+          "endFrame": 1912
+        },
+        {
+          "word": "dokumentavgift.",
+          "spoken": "dokumentavgift.",
+          "startMs": 6530.0,
+          "endMs": 7310.0,
+          "localStartFrame": 392,
+          "localEndFrame": 439,
+          "startFrame": 1912,
+          "endFrame": 1959
+        }
+      ]
+    },
+    {
+      "id": "sb14-7-calculator",
+      "index": 6,
+      "sceneNumber": 7,
+      "title": "Kalkulator — Regn ut rettferdig utkjøpssum gratis",
+      "startFrame": 1975,
+      "durationFrames": 324,
+      "endFrame": 2299,
+      "voFile": "audio/samlivsbrudd14/vo/scene-7.wav",
+      "voLeadInFrames": 0,
+      "voStartFrame": 1975,
+      "voDurationSec": 4.764,
+      "voDurationFrames": 286,
+      "text": "Regn ut rettferdig utkjøpssum gratis på vurderboligen.no.",
+      "words": [
+        {
+          "word": "Regn",
+          "spoken": "Regn",
+          "startMs": 235.0,
+          "endMs": 575.0,
+          "localStartFrame": 14,
+          "localEndFrame": 34,
+          "startFrame": 1989,
+          "endFrame": 2009
+        },
+        {
+          "word": "ut",
+          "spoken": "ut",
+          "startMs": 575.0,
+          "endMs": 715.0,
+          "localStartFrame": 34,
+          "localEndFrame": 43,
+          "startFrame": 2009,
+          "endFrame": 2018
+        },
+        {
+          "word": "rettferdig",
+          "spoken": "rettferdig",
+          "startMs": 715.0,
+          "endMs": 1375.0,
+          "localStartFrame": 43,
+          "localEndFrame": 82,
+          "startFrame": 2018,
+          "endFrame": 2057
+        },
+        {
+          "word": "utkjøpssum",
+          "spoken": "utkjøpssum",
+          "startMs": 1375.0,
+          "endMs": 2095.0,
+          "localStartFrame": 82,
+          "localEndFrame": 126,
+          "startFrame": 2057,
+          "endFrame": 2101
+        },
+        {
+          "word": "gratis",
+          "spoken": "gratis",
+          "startMs": 2095.0,
+          "endMs": 2855.0,
+          "localStartFrame": 126,
+          "localEndFrame": 171,
+          "startFrame": 2101,
+          "endFrame": 2146
+        },
+        {
+          "word": "på",
+          "spoken": "på",
+          "startMs": 2855.0,
+          "endMs": 2975.0,
+          "localStartFrame": 171,
+          "localEndFrame": 178,
+          "startFrame": 2146,
+          "endFrame": 2153
+        },
+        {
+          "word": "vurderboligen.no.",
+          "spoken": "vurderboligen.no.",
+          "startMs": 2975.0,
+          "endMs": 4695.0,
+          "localStartFrame": 178,
+          "localEndFrame": 282,
+          "startFrame": 2153,
+          "endFrame": 2257
+        }
+      ]
+    },
+    {
+      "id": "sb14-8-endcard",
+      "index": 7,
+      "sceneNumber": 8,
+      "title": "CTA — VurderBoligen.no Editorial End Card",
+      "startFrame": 2299,
+      "durationFrames": 120,
+      "endFrame": 2419,
+      "voFile": "audio/samlivsbrudd14/vo/scene-8.wav",
+      "voLeadInFrames": 0,
+      "voStartFrame": 2299,
+      "voDurationSec": 0.0,
+      "voDurationFrames": 0,
+      "text": "",
+      "words": []
+    }
+  ],
+  "sfxCues": [
+    {
+      "file": "audio/kit/sfx/pop.wav",
+      "frame": 34,
+      "volume": 0.38,
+      "label": "50/50 ownership split reveal"
+    },
+    {
+      "file": "audio/kit/sfx/impact-thud.wav",
+      "frame": 96,
+      "volume": 0.52,
+      "label": "Brass key lands on buyout tray"
+    },
+    {
+      "file": "audio/kit/sfx/whoosh-fast.wav",
+      "frame": 203,
+      "volume": 0.46,
+      "label": "Cut to 4-step buyout formula"
+    },
+    {
+      "file": "audio/kit/sfx/pop.wav",
+      "frame": 227,
+      "volume": 0.36,
+      "label": "Step 1 markedsverdi"
+    },
+    {
+      "file": "audio/kit/sfx/pop.wav",
+      "frame": 253,
+      "volume": 0.36,
+      "label": "Step 2 felles gjeld"
+    },
+    {
+      "file": "audio/kit/sfx/pop.wav",
+      "frame": 279,
+      "volume": 0.36,
+      "label": "Step 3 salgskostnader"
+    },
+    {
+      "file": "audio/kit/sfx/pop.wav",
+      "frame": 305,
+      "volume": 0.36,
+      "label": "Step 4 dokumentavgift"
+    },
+    {
+      "file": "audio/kit/sfx/brass-stamp.wav",
+      "frame": 347,
+      "volume": 0.54,
+      "label": "Formula prevents costly mistakes"
+    },
+    {
+      "file": "audio/kit/sfx/whoosh-fast.wav",
+      "frame": 391,
+      "volume": 0.46,
+      "label": "Push to 3 independent valuations"
+    },
+    {
+      "file": "audio/kit/sfx/pop.wav",
+      "frame": 469,
+      "volume": 0.38,
+      "label": "Verdivurdering 1 (5,85M)"
+    },
+    {
+      "file": "audio/kit/sfx/pop.wav",
+      "frame": 513,
+      "volume": 0.38,
+      "label": "Verdivurdering 2 (6,00M)"
+    },
+    {
+      "file": "audio/kit/sfx/pop.wav",
+      "frame": 557,
+      "volume": 0.38,
+      "label": "Verdivurdering 3 (6,15M)"
+    },
+    {
+      "file": "audio/kit/sfx/tick.wav",
+      "frame": 645,
+      "volume": 0.24,
+      "label": "Averaging tick"
+    },
+    {
+      "file": "audio/kit/sfx/tick.wav",
+      "frame": 665,
+      "volume": 0.24,
+      "label": "Averaging tick"
+    },
+    {
+      "file": "audio/kit/sfx/tick.wav",
+      "frame": 685,
+      "volume": 0.24,
+      "label": "Averaging tick"
+    },
+    {
+      "file": "audio/kit/sfx/impact-thud.wav",
+      "frame": 702,
+      "volume": 0.5,
+      "label": "6,00M average datum beam lock"
+    },
+    {
+      "file": "audio/kit/sfx/whoosh-fast.wav",
+      "frame": 809,
+      "volume": 0.46,
+      "label": "Cut to joint debt deduction"
+    },
+    {
+      "file": "audio/kit/sfx/slice.wav",
+      "frame": 849,
+      "volume": 0.48,
+      "label": "Laser separates -3,40M mortgage"
+    },
+    {
+      "file": "audio/kit/sfx/impact-thud.wav",
+      "frame": 927,
+      "volume": 0.48,
+      "label": "2,60M gross equity lock"
+    },
+    {
+      "file": "audio/kit/sfx/whoosh-fast.wav",
+      "frame": 1006,
+      "volume": 0.46,
+      "label": "Push to fictional selling costs"
+    },
+    {
+      "file": "audio/kit/sfx/alert-buzz.wav",
+      "frame": 1107,
+      "volume": 0.4,
+      "label": "Forgotten selling cost warning"
+    },
+    {
+      "file": "audio/kit/sfx/slice.wav",
+      "frame": 1257,
+      "volume": 0.4,
+      "label": "Deduct Meglerhonorar"
+    },
+    {
+      "file": "audio/kit/sfx/slice.wav",
+      "frame": 1307,
+      "volume": 0.4,
+      "label": "Deduct Foto & marked"
+    },
+    {
+      "file": "audio/kit/sfx/slice.wav",
+      "frame": 1357,
+      "volume": 0.4,
+      "label": "Deduct Oppgjør & takst"
+    },
+    {
+      "file": "audio/kit/sfx/pop.wav",
+      "frame": 1422,
+      "volume": 0.38,
+      "label": "Share A 1,23M"
+    },
+    {
+      "file": "audio/kit/sfx/pop.wav",
+      "frame": 1452,
+      "volume": 0.38,
+      "label": "Share B 1,23M"
+    },
+    {
+      "file": "audio/kit/sfx/whoosh-fast.wav",
+      "frame": 1514,
+      "volume": 0.46,
+      "label": "Cut to dokumentavgift dossier"
+    },
+    {
+      "file": "audio/kit/sfx/pop.wav",
+      "frame": 1635,
+      "volume": 0.34,
+      "label": "Ektefeller condition"
+    },
+    {
+      "file": "audio/kit/sfx/pop.wav",
+      "frame": 1705,
+      "volume": 0.34,
+      "label": "Samboere 2y / felles barn"
+    },
+    {
+      "file": "audio/kit/sfx/brass-stamp.wav",
+      "frame": 1862,
+      "volume": 0.62,
+      "label": "0 kr dokumentavgift seal stamp"
+    },
+    {
+      "file": "audio/kit/sfx/whoosh-fast.wav",
+      "frame": 1969,
+      "volume": 0.48,
+      "label": "Dive to 3D smartphone calculator"
+    },
+    {
+      "file": "audio/kit/sfx/ui-tap.wav",
+      "frame": 2188,
+      "volume": 0.54,
+      "label": "Tap calculator CTA"
+    },
+    {
+      "file": "audio/kit/sfx/riser-clean.wav",
+      "frame": 2213,
+      "volume": 0.42,
+      "label": "End card riser"
+    },
+    {
+      "file": "audio/kit/sfx/ui-tap.wav",
+      "frame": 2327,
+      "volume": 0.44,
+      "label": "End card resolve chime"
+    }
+  ]
+}

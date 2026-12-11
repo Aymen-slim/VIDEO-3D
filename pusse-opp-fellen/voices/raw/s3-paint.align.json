@@ -1,0 +1,127 @@
+[
+  {
+    "word": "Det",
+    "startMs": 0.0,
+    "endMs": 153.8
+  },
+  {
+    "word": "eneste",
+    "startMs": 230.8,
+    "endMs": 692.3
+  },
+  {
+    "word": "som",
+    "startMs": 807.7,
+    "endMs": 923.1
+  },
+  {
+    "word": "jevnt",
+    "startMs": 1000.0,
+    "endMs": 1384.6
+  },
+  {
+    "word": "over",
+    "startMs": 1461.5,
+    "endMs": 1692.3
+  },
+  {
+    "word": "gir",
+    "startMs": 1730.8,
+    "endMs": 1923.1
+  },
+  {
+    "word": "pluss,",
+    "startMs": 2000.0,
+    "endMs": 2461.5
+  },
+  {
+    "word": "er",
+    "startMs": 2576.9,
+    "endMs": 2692.3
+  },
+  {
+    "word": "enkel",
+    "startMs": 2846.2,
+    "endMs": 3230.8
+  },
+  {
+    "word": "rydding,",
+    "startMs": 3307.7,
+    "endMs": 3923.1
+  },
+  {
+    "word": "nedvask",
+    "startMs": 4000.0,
+    "endMs": 4615.4
+  },
+  {
+    "word": "og",
+    "startMs": 4692.3,
+    "endMs": 4846.2
+  },
+  {
+    "word": "lys",
+    "startMs": 4923.1,
+    "endMs": 5153.8
+  },
+  {
+    "word": "maling",
+    "startMs": 5230.8,
+    "endMs": 5615.4
+  },
+  {
+    "word": "av",
+    "startMs": 5692.3,
+    "endMs": 5769.2
+  },
+  {
+    "word": "slitte",
+    "startMs": 5846.2,
+    "endMs": 6076.9
+  },
+  {
+    "word": "flater,",
+    "startMs": 6153.8,
+    "endMs": 6846.2
+  },
+  {
+    "word": "rundt",
+    "startMs": 6923.1,
+    "endMs": 7230.8
+  },
+  {
+    "word": "sekstifem",
+    "startMs": 7307.7,
+    "endMs": 7769.2
+  },
+  {
+    "word": "tusen",
+    "startMs": 7923.1,
+    "endMs": 8230.8
+  },
+  {
+    "word": "inn",
+    "startMs": 8461.5,
+    "endMs": 8615.4
+  },
+  {
+    "word": "og",
+    "startMs": 8692.3,
+    "endMs": 8769.2
+  },
+  {
+    "word": "nitti",
+    "startMs": 8807.7,
+    "endMs": 9076.9
+  },
+  {
+    "word": "tusen",
+    "startMs": 9230.8,
+    "endMs": 9461.5
+  },
+  {
+    "word": "ut.",
+    "startMs": 9692.3,
+    "endMs": 10307.7
+  }
+]

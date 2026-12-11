@@ -1,0 +1,47 @@
+[
+  {
+    "word": "Helt",
+    "startMs": 0.0,
+    "endMs": 307.7
+  },
+  {
+    "word": "gratis",
+    "startMs": 384.6,
+    "endMs": 846.2
+  },
+  {
+    "word": "og",
+    "startMs": 923.1,
+    "endMs": 1153.8
+  },
+  {
+    "word": "uten",
+    "startMs": 1230.8,
+    "endMs": 1538.5
+  },
+  {
+    "word": "forpliktelser",
+    "startMs": 1615.4,
+    "endMs": 2307.7
+  },
+  {
+    "word": "på",
+    "startMs": 2461.5,
+    "endMs": 2692.3
+  },
+  {
+    "word": "vurderboligen",
+    "startMs": 2769.2,
+    "endMs": 3615.4
+  },
+  {
+    "word": "punktum",
+    "startMs": 3692.3,
+    "endMs": 4076.9
+  },
+  {
+    "word": "no.",
+    "startMs": 4230.8,
+    "endMs": 4692.3
+  }
+]

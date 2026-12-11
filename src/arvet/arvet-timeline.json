@@ -1,0 +1,1720 @@
+{
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "totalFrames": 4396,
+  "totalDurationSec": 73.267,
+  "voice": "elevenlabs:3XGVM0BScQbNxcC3uOPZ:eleven_v4:no",
+  "bgmFile": "audio/arvet/bgm-editorial.wav",
+  "scenes": [
+    {
+      "id": "arvet-1-hook",
+      "index": 0,
+      "sceneNumber": 1,
+      "title": "Hook — Arvet foreldrehjem: 0 kr arveavgift, men 2 dyre feil",
+      "startFrame": 0,
+      "durationFrames": 624,
+      "endFrame": 624,
+      "voFile": "audio/arvet/vo/scene-1.wav",
+      "voLeadInFrames": 8,
+      "voStartFrame": 8,
+      "voDurationSec": 10.154,
+      "voDurationFrames": 610,
+      "text": "Har familien arvet et foreldrehjem? Norge har null kroner i arveavgift, men to vanlige feil i oppgjøret kan likevel koste dere over hundre tusen kroner.",
+      "words": [
+        {
+          "word": "Har",
+          "spoken": "Har",
+          "startMs": 0.0,
+          "endMs": 148.1,
+          "localStartFrame": 8,
+          "localEndFrame": 17,
+          "startFrame": 8,
+          "endFrame": 17
+        },
+        {
+          "word": "familien",
+          "spoken": "familien",
+          "startMs": 222.2,
+          "endMs": 740.7,
+          "localStartFrame": 21,
+          "localEndFrame": 52,
+          "startFrame": 21,
+          "endFrame": 52
+        },
+        {
+          "word": "arvet",
+          "spoken": "arvet",
+          "startMs": 888.9,
+          "endMs": 1259.3,
+          "localStartFrame": 61,
+          "localEndFrame": 84,
+          "startFrame": 61,
+          "endFrame": 84
+        },
+        {
+          "word": "et",
+          "spoken": "et",
+          "startMs": 1333.3,
+          "endMs": 1407.4,
+          "localStartFrame": 88,
+          "localEndFrame": 92,
+          "startFrame": 88,
+          "endFrame": 92
+        },
+        {
+          "word": "foreldrehjem?",
+          "spoken": "foreldrehjem?",
+          "startMs": 1518.5,
+          "endMs": 2333.3,
+          "localStartFrame": 99,
+          "localEndFrame": 148,
+          "startFrame": 99,
+          "endFrame": 148
+        },
+        {
+          "word": "Norge",
+          "spoken": "Norge",
+          "startMs": 2592.6,
+          "endMs": 2888.9,
+          "localStartFrame": 164,
+          "localEndFrame": 181,
+          "startFrame": 164,
+          "endFrame": 181
+        },
+        {
+          "word": "har",
+          "spoken": "har",
+          "startMs": 2963.0,
+          "endMs": 3111.1,
+          "localStartFrame": 186,
+          "localEndFrame": 195,
+          "startFrame": 186,
+          "endFrame": 195
+        },
+        {
+          "word": "0 kr",
+          "spoken": "null kroner",
+          "startMs": 3333.3,
+          "endMs": 4000.0,
+          "localStartFrame": 208,
+          "localEndFrame": 248,
+          "startFrame": 208,
+          "endFrame": 248
+        },
+        {
+          "word": "i",
+          "spoken": "i",
+          "startMs": 4074.1,
+          "endMs": 4148.1,
+          "localStartFrame": 252,
+          "localEndFrame": 257,
+          "startFrame": 252,
+          "endFrame": 257
+        },
+        {
+          "word": "arveavgift,",
+          "spoken": "arveavgift,",
+          "startMs": 4222.2,
+          "endMs": 5037.0,
+          "localStartFrame": 261,
+          "localEndFrame": 310,
+          "startFrame": 261,
+          "endFrame": 310
+        },
+        {
+          "word": "men",
+          "spoken": "men",
+          "startMs": 5111.1,
+          "endMs": 5259.3,
+          "localStartFrame": 315,
+          "localEndFrame": 324,
+          "startFrame": 315,
+          "endFrame": 324
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "startMs": 5481.5,
+          "endMs": 5703.7,
+          "localStartFrame": 337,
+          "localEndFrame": 350,
+          "startFrame": 337,
+          "endFrame": 350
+        },
+        {
+          "word": "vanlige",
+          "spoken": "vanlige",
+          "startMs": 5777.8,
+          "endMs": 6148.1,
+          "localStartFrame": 355,
+          "localEndFrame": 377,
+          "startFrame": 355,
+          "endFrame": 377
+        },
+        {
+          "word": "feil",
+          "spoken": "feil",
+          "startMs": 6222.2,
+          "endMs": 6444.4,
+          "localStartFrame": 381,
+          "localEndFrame": 395,
+          "startFrame": 381,
+          "endFrame": 395
+        },
+        {
+          "word": "i",
+          "spoken": "i",
+          "startMs": 6481.5,
+          "endMs": 6518.5,
+          "localStartFrame": 397,
+          "localEndFrame": 401,
+          "startFrame": 397,
+          "endFrame": 401
+        },
+        {
+          "word": "oppgjøret",
+          "spoken": "oppgjøret",
+          "startMs": 6555.6,
+          "endMs": 6963.0,
+          "localStartFrame": 401,
+          "localEndFrame": 426,
+          "startFrame": 401,
+          "endFrame": 426
+        },
+        {
+          "word": "kan",
+          "spoken": "kan",
+          "startMs": 7111.1,
+          "endMs": 7259.3,
+          "localStartFrame": 435,
+          "localEndFrame": 444,
+          "startFrame": 435,
+          "endFrame": 444
+        },
+        {
+          "word": "likevel",
+          "spoken": "likevel",
+          "startMs": 7333.3,
+          "endMs": 7777.8,
+          "localStartFrame": 448,
+          "localEndFrame": 475,
+          "startFrame": 448,
+          "endFrame": 475
+        },
+        {
+          "word": "koste",
+          "spoken": "koste",
+          "startMs": 7851.9,
+          "endMs": 8074.1,
+          "localStartFrame": 479,
+          "localEndFrame": 492,
+          "startFrame": 479,
+          "endFrame": 492
+        },
+        {
+          "word": "dere",
+          "spoken": "dere",
+          "startMs": 8148.1,
+          "endMs": 8370.4,
+          "localStartFrame": 497,
+          "localEndFrame": 510,
+          "startFrame": 497,
+          "endFrame": 510
+        },
+        {
+          "word": "over 100 000 kr.",
+          "spoken": "over hundre tusen kroner.",
+          "startMs": 8444.4,
+          "endMs": 10222.2,
+          "localStartFrame": 515,
+          "localEndFrame": 621,
+          "startFrame": 515,
+          "endFrame": 621
+        }
+      ]
+    },
+    {
+      "id": "arvet-2-rules",
+      "index": 1,
+      "sceneNumber": 2,
+      "title": "Grunnreglene — 0 kr arveavgift, 0 kr skifteattest, 545 kr tinglysing",
+      "startFrame": 624,
+      "durationFrames": 654,
+      "endFrame": 1278,
+      "voFile": "audio/arvet/vo/scene-2.wav",
+      "voLeadInFrames": 7,
+      "voStartFrame": 631,
+      "voDurationSec": 10.675,
+      "voDurationFrames": 641,
+      "text": "Først den gode nyheten. Arveavgiften er borte, privat skifteattest hos tingretten koster null kroner, og tinglysing hos Kartverket koster bare fem hundre og førtifem kroner.",
+      "words": [
+        {
+          "word": "Først",
+          "spoken": "Først",
+          "startMs": 0.0,
+          "endMs": 370.4,
+          "localStartFrame": 7,
+          "localEndFrame": 29,
+          "startFrame": 631,
+          "endFrame": 653
+        },
+        {
+          "word": "den",
+          "spoken": "den",
+          "startMs": 518.5,
+          "endMs": 666.7,
+          "localStartFrame": 38,
+          "localEndFrame": 47,
+          "startFrame": 662,
+          "endFrame": 671
+        },
+        {
+          "word": "gode",
+          "spoken": "gode",
+          "startMs": 740.7,
+          "endMs": 1037.0,
+          "localStartFrame": 51,
+          "localEndFrame": 69,
+          "startFrame": 675,
+          "endFrame": 693
+        },
+        {
+          "word": "nyheten.",
+          "spoken": "nyheten.",
+          "startMs": 1111.1,
+          "endMs": 1555.6,
+          "localStartFrame": 74,
+          "localEndFrame": 100,
+          "startFrame": 698,
+          "endFrame": 724
+        },
+        {
+          "word": "Arveavgiften",
+          "spoken": "Arveavgiften",
+          "startMs": 1925.9,
+          "endMs": 2666.7,
+          "localStartFrame": 123,
+          "localEndFrame": 167,
+          "startFrame": 747,
+          "endFrame": 791
+        },
+        {
+          "word": "er",
+          "spoken": "er",
+          "startMs": 2740.7,
+          "endMs": 2814.8,
+          "localStartFrame": 171,
+          "localEndFrame": 176,
+          "startFrame": 795,
+          "endFrame": 800
+        },
+        {
+          "word": "borte,",
+          "spoken": "borte,",
+          "startMs": 2888.9,
+          "endMs": 3555.6,
+          "localStartFrame": 180,
+          "localEndFrame": 220,
+          "startFrame": 804,
+          "endFrame": 844
+        },
+        {
+          "word": "privat",
+          "spoken": "privat",
+          "startMs": 3666.7,
+          "endMs": 4000.0,
+          "localStartFrame": 227,
+          "localEndFrame": 247,
+          "startFrame": 851,
+          "endFrame": 871
+        },
+        {
+          "word": "skifteattest",
+          "spoken": "skifteattest",
+          "startMs": 4037.0,
+          "endMs": 4666.7,
+          "localStartFrame": 249,
+          "localEndFrame": 287,
+          "startFrame": 873,
+          "endFrame": 911
+        },
+        {
+          "word": "hos",
+          "spoken": "hos",
+          "startMs": 4740.7,
+          "endMs": 4814.8,
+          "localStartFrame": 291,
+          "localEndFrame": 296,
+          "startFrame": 915,
+          "endFrame": 920
+        },
+        {
+          "word": "tingretten",
+          "spoken": "tingretten",
+          "startMs": 4888.9,
+          "endMs": 5333.3,
+          "localStartFrame": 300,
+          "localEndFrame": 327,
+          "startFrame": 924,
+          "endFrame": 951
+        },
+        {
+          "word": "koster",
+          "spoken": "koster",
+          "startMs": 5407.4,
+          "endMs": 5777.8,
+          "localStartFrame": 331,
+          "localEndFrame": 354,
+          "startFrame": 955,
+          "endFrame": 978
+        },
+        {
+          "word": "0 kr,",
+          "spoken": "null kroner,",
+          "startMs": 5851.9,
+          "endMs": 6814.8,
+          "localStartFrame": 358,
+          "localEndFrame": 416,
+          "startFrame": 982,
+          "endFrame": 1040
+        },
+        {
+          "word": "og",
+          "spoken": "og",
+          "startMs": 6851.9,
+          "endMs": 6888.9,
+          "localStartFrame": 418,
+          "localEndFrame": 422,
+          "startFrame": 1042,
+          "endFrame": 1046
+        },
+        {
+          "word": "tinglysing",
+          "spoken": "tinglysing",
+          "startMs": 6963.0,
+          "endMs": 7481.5,
+          "localStartFrame": 425,
+          "localEndFrame": 456,
+          "startFrame": 1049,
+          "endFrame": 1080
+        },
+        {
+          "word": "hos",
+          "spoken": "hos",
+          "startMs": 7555.6,
+          "endMs": 7703.7,
+          "localStartFrame": 460,
+          "localEndFrame": 469,
+          "startFrame": 1084,
+          "endFrame": 1093
+        },
+        {
+          "word": "Kartverket",
+          "spoken": "Kartverket",
+          "startMs": 7740.7,
+          "endMs": 8296.3,
+          "localStartFrame": 471,
+          "localEndFrame": 505,
+          "startFrame": 1095,
+          "endFrame": 1129
+        },
+        {
+          "word": "koster",
+          "spoken": "koster",
+          "startMs": 8370.4,
+          "endMs": 8666.7,
+          "localStartFrame": 509,
+          "localEndFrame": 527,
+          "startFrame": 1133,
+          "endFrame": 1151
+        },
+        {
+          "word": "bare",
+          "spoken": "bare",
+          "startMs": 8777.8,
+          "endMs": 8888.9,
+          "localStartFrame": 534,
+          "localEndFrame": 540,
+          "startFrame": 1158,
+          "endFrame": 1164
+        },
+        {
+          "word": "545 kr.",
+          "spoken": "fem hundre og førtifem kroner.",
+          "startMs": 9037.0,
+          "endMs": 10740.7,
+          "localStartFrame": 549,
+          "localEndFrame": 651,
+          "startFrame": 1173,
+          "endFrame": 1275
+        }
+      ]
+    },
+    {
+      "id": "arvet-3-docfee",
+      "index": 2,
+      "sceneNumber": 3,
+      "title": "Felle #1 — Direkte dødsbosalg (545 kr) vs. utkjøp (125 000 kr)",
+      "startFrame": 1278,
+      "durationFrames": 912,
+      "endFrame": 2190,
+      "voFile": "audio/arvet/vo/scene-3.wav",
+      "voLeadInFrames": 7,
+      "voStartFrame": 1285,
+      "voDurationSec": 14.974,
+      "voDurationFrames": 899,
+      "text": "Men selger dere rett fra dødsboet, slipper dere dokumentavgift. Skal derimot ett søsken kjøpe ut to andre på en bolig til sju og en halv million, utløser det to komma fem prosent dokumentavgift på den utkjøpte delen, hundre og tjuefem tusen kroner.",
+      "words": [
+        {
+          "word": "Men",
+          "spoken": "Men",
+          "startMs": 0.0,
+          "endMs": 185.2,
+          "localStartFrame": 7,
+          "localEndFrame": 18,
+          "startFrame": 1285,
+          "endFrame": 1296
+        },
+        {
+          "word": "selger",
+          "spoken": "selger",
+          "startMs": 222.2,
+          "endMs": 641.7,
+          "localStartFrame": 20,
+          "localEndFrame": 46,
+          "startFrame": 1298,
+          "endFrame": 1324
+        },
+        {
+          "word": "dere",
+          "spoken": "dere",
+          "startMs": 666.7,
+          "endMs": 925.9,
+          "localStartFrame": 47,
+          "localEndFrame": 63,
+          "startFrame": 1325,
+          "endFrame": 1341
+        },
+        {
+          "word": "rett",
+          "spoken": "rett",
+          "startMs": 963.0,
+          "endMs": 1259.3,
+          "localStartFrame": 65,
+          "localEndFrame": 83,
+          "startFrame": 1343,
+          "endFrame": 1361
+        },
+        {
+          "word": "fra",
+          "spoken": "fra",
+          "startMs": 1333.3,
+          "endMs": 1407.4,
+          "localStartFrame": 87,
+          "localEndFrame": 91,
+          "startFrame": 1365,
+          "endFrame": 1369
+        },
+        {
+          "word": "dødsboet,",
+          "spoken": "dødsboet,",
+          "startMs": 1481.5,
+          "endMs": 2222.2,
+          "localStartFrame": 96,
+          "localEndFrame": 140,
+          "startFrame": 1374,
+          "endFrame": 1418
+        },
+        {
+          "word": "slipper",
+          "spoken": "slipper",
+          "startMs": 2259.3,
+          "endMs": 2592.6,
+          "localStartFrame": 143,
+          "localEndFrame": 163,
+          "startFrame": 1421,
+          "endFrame": 1441
+        },
+        {
+          "word": "dere",
+          "spoken": "dere",
+          "startMs": 2703.7,
+          "endMs": 2814.8,
+          "localStartFrame": 169,
+          "localEndFrame": 176,
+          "startFrame": 1447,
+          "endFrame": 1454
+        },
+        {
+          "word": "dokumentavgift.",
+          "spoken": "dokumentavgift.",
+          "startMs": 2851.9,
+          "endMs": 3888.9,
+          "localStartFrame": 178,
+          "localEndFrame": 240,
+          "startFrame": 1456,
+          "endFrame": 1518
+        },
+        {
+          "word": "Skal",
+          "spoken": "Skal",
+          "startMs": 4148.1,
+          "endMs": 4370.4,
+          "localStartFrame": 256,
+          "localEndFrame": 269,
+          "startFrame": 1534,
+          "endFrame": 1547
+        },
+        {
+          "word": "derimot",
+          "spoken": "derimot",
+          "startMs": 4444.4,
+          "endMs": 4888.9,
+          "localStartFrame": 274,
+          "localEndFrame": 300,
+          "startFrame": 1552,
+          "endFrame": 1578
+        },
+        {
+          "word": "ett",
+          "spoken": "ett",
+          "startMs": 5000.0,
+          "endMs": 5111.1,
+          "localStartFrame": 307,
+          "localEndFrame": 314,
+          "startFrame": 1585,
+          "endFrame": 1592
+        },
+        {
+          "word": "søsken",
+          "spoken": "søsken",
+          "startMs": 5185.2,
+          "endMs": 5555.6,
+          "localStartFrame": 318,
+          "localEndFrame": 340,
+          "startFrame": 1596,
+          "endFrame": 1618
+        },
+        {
+          "word": "kjøpe",
+          "spoken": "kjøpe",
+          "startMs": 5629.6,
+          "endMs": 5851.9,
+          "localStartFrame": 345,
+          "localEndFrame": 358,
+          "startFrame": 1623,
+          "endFrame": 1636
+        },
+        {
+          "word": "ut",
+          "spoken": "ut",
+          "startMs": 5963.0,
+          "endMs": 6074.1,
+          "localStartFrame": 365,
+          "localEndFrame": 371,
+          "startFrame": 1643,
+          "endFrame": 1649
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "startMs": 6185.2,
+          "endMs": 6296.3,
+          "localStartFrame": 378,
+          "localEndFrame": 385,
+          "startFrame": 1656,
+          "endFrame": 1663
+        },
+        {
+          "word": "andre",
+          "spoken": "andre",
+          "startMs": 6370.4,
+          "endMs": 6740.7,
+          "localStartFrame": 389,
+          "localEndFrame": 411,
+          "startFrame": 1667,
+          "endFrame": 1689
+        },
+        {
+          "word": "på",
+          "spoken": "på",
+          "startMs": 6814.8,
+          "endMs": 6963.0,
+          "localStartFrame": 416,
+          "localEndFrame": 425,
+          "startFrame": 1694,
+          "endFrame": 1703
+        },
+        {
+          "word": "en",
+          "spoken": "en",
+          "startMs": 7000.0,
+          "endMs": 7037.0,
+          "localStartFrame": 427,
+          "localEndFrame": 431,
+          "startFrame": 1705,
+          "endFrame": 1709
+        },
+        {
+          "word": "bolig",
+          "spoken": "bolig",
+          "startMs": 7111.1,
+          "endMs": 7333.3,
+          "localStartFrame": 434,
+          "localEndFrame": 447,
+          "startFrame": 1712,
+          "endFrame": 1725
+        },
+        {
+          "word": "til",
+          "spoken": "til",
+          "startMs": 7407.4,
+          "endMs": 7555.6,
+          "localStartFrame": 451,
+          "localEndFrame": 460,
+          "startFrame": 1729,
+          "endFrame": 1738
+        },
+        {
+          "word": "7,5 mill. kr,",
+          "spoken": "sju og en halv million,",
+          "startMs": 7703.7,
+          "endMs": 8963.0,
+          "localStartFrame": 469,
+          "localEndFrame": 545,
+          "startFrame": 1747,
+          "endFrame": 1823
+        },
+        {
+          "word": "utløser",
+          "spoken": "utløser",
+          "startMs": 9074.1,
+          "endMs": 9407.4,
+          "localStartFrame": 551,
+          "localEndFrame": 571,
+          "startFrame": 1829,
+          "endFrame": 1849
+        },
+        {
+          "word": "det",
+          "spoken": "det",
+          "startMs": 9518.5,
+          "endMs": 9629.6,
+          "localStartFrame": 578,
+          "localEndFrame": 585,
+          "startFrame": 1856,
+          "endFrame": 1863
+        },
+        {
+          "word": "2,5 %",
+          "spoken": "to komma fem prosent",
+          "startMs": 9703.7,
+          "endMs": 10888.9,
+          "localStartFrame": 589,
+          "localEndFrame": 660,
+          "startFrame": 1867,
+          "endFrame": 1938
+        },
+        {
+          "word": "dokumentavgift",
+          "spoken": "dokumentavgift",
+          "startMs": 10925.9,
+          "endMs": 11703.7,
+          "localStartFrame": 663,
+          "localEndFrame": 709,
+          "startFrame": 1941,
+          "endFrame": 1987
+        },
+        {
+          "word": "på",
+          "spoken": "på",
+          "startMs": 11777.8,
+          "endMs": 11851.9,
+          "localStartFrame": 714,
+          "localEndFrame": 718,
+          "startFrame": 1992,
+          "endFrame": 1996
+        },
+        {
+          "word": "den",
+          "spoken": "den",
+          "startMs": 11963.0,
+          "endMs": 12074.1,
+          "localStartFrame": 725,
+          "localEndFrame": 731,
+          "startFrame": 2003,
+          "endFrame": 2009
+        },
+        {
+          "word": "utkjøpte",
+          "spoken": "utkjøpte",
+          "startMs": 12148.1,
+          "endMs": 12592.6,
+          "localStartFrame": 736,
+          "localEndFrame": 763,
+          "startFrame": 2014,
+          "endFrame": 2041
+        },
+        {
+          "word": "delen,",
+          "spoken": "delen,",
+          "startMs": 12666.7,
+          "endMs": 13259.3,
+          "localStartFrame": 767,
+          "localEndFrame": 803,
+          "startFrame": 2045,
+          "endFrame": 2081
+        },
+        {
+          "word": "125 000 kr.",
+          "spoken": "hundre og tjuefem tusen kroner.",
+          "startMs": 13296.3,
+          "endMs": 15037.0,
+          "localStartFrame": 805,
+          "localEndFrame": 909,
+          "startFrame": 2083,
+          "endFrame": 2187
+        }
+      ]
+    },
+    {
+      "id": "arvet-4-etakst",
+      "index": 3,
+      "sceneNumber": 4,
+      "title": "Felle #2 — Skriftlig E-takst rett etter dødsfallet (Skatteloven § 9-7)",
+      "startFrame": 2190,
+      "durationFrames": 823,
+      "endFrame": 3013,
+      "voFile": "audio/arvet/vo/scene-4.wav",
+      "voLeadInFrames": 7,
+      "voStartFrame": 2197,
+      "voDurationSec": 13.491,
+      "voDurationFrames": 810,
+      "text": "Feil nummer to er å vente med skriftlig verdivurdering. En fersk E-takst rett etter dødsfallet dokumenterer inngangsverdien overfor Skatteetaten etter skatteloven paragraf ni sju, og hindrer krangel mellom søsken.",
+      "words": [
+        {
+          "word": "Feil",
+          "spoken": "Feil",
+          "startMs": 0.0,
+          "endMs": 222.2,
+          "localStartFrame": 7,
+          "localEndFrame": 20,
+          "startFrame": 2197,
+          "endFrame": 2210
+        },
+        {
+          "word": "nummer",
+          "spoken": "nummer",
+          "startMs": 296.3,
+          "endMs": 518.5,
+          "localStartFrame": 25,
+          "localEndFrame": 38,
+          "startFrame": 2215,
+          "endFrame": 2228
+        },
+        {
+          "word": "to",
+          "spoken": "to",
+          "startMs": 592.6,
+          "endMs": 814.8,
+          "localStartFrame": 43,
+          "localEndFrame": 56,
+          "startFrame": 2233,
+          "endFrame": 2246
+        },
+        {
+          "word": "er",
+          "spoken": "er",
+          "startMs": 1037.0,
+          "endMs": 1111.1,
+          "localStartFrame": 69,
+          "localEndFrame": 74,
+          "startFrame": 2259,
+          "endFrame": 2264
+        },
+        {
+          "word": "å",
+          "spoken": "å",
+          "startMs": 1185.2,
+          "endMs": 1333.3,
+          "localStartFrame": 78,
+          "localEndFrame": 87,
+          "startFrame": 2268,
+          "endFrame": 2277
+        },
+        {
+          "word": "vente",
+          "spoken": "vente",
+          "startMs": 1518.5,
+          "endMs": 1777.8,
+          "localStartFrame": 98,
+          "localEndFrame": 114,
+          "startFrame": 2288,
+          "endFrame": 2304
+        },
+        {
+          "word": "med",
+          "spoken": "med",
+          "startMs": 1851.9,
+          "endMs": 1925.9,
+          "localStartFrame": 118,
+          "localEndFrame": 123,
+          "startFrame": 2308,
+          "endFrame": 2313
+        },
+        {
+          "word": "skriftlig",
+          "spoken": "skriftlig",
+          "startMs": 2000.0,
+          "endMs": 2370.4,
+          "localStartFrame": 127,
+          "localEndFrame": 149,
+          "startFrame": 2317,
+          "endFrame": 2339
+        },
+        {
+          "word": "verdivurdering.",
+          "spoken": "verdivurdering.",
+          "startMs": 2444.4,
+          "endMs": 3555.6,
+          "localStartFrame": 154,
+          "localEndFrame": 220,
+          "startFrame": 2344,
+          "endFrame": 2410
+        },
+        {
+          "word": "En",
+          "spoken": "En",
+          "startMs": 3629.6,
+          "endMs": 3777.8,
+          "localStartFrame": 225,
+          "localEndFrame": 234,
+          "startFrame": 2415,
+          "endFrame": 2424
+        },
+        {
+          "word": "fersk",
+          "spoken": "fersk",
+          "startMs": 3888.9,
+          "endMs": 4148.1,
+          "localStartFrame": 240,
+          "localEndFrame": 256,
+          "startFrame": 2430,
+          "endFrame": 2446
+        },
+        {
+          "word": "E-takst",
+          "spoken": "E-takst",
+          "startMs": 4222.2,
+          "endMs": 4814.8,
+          "localStartFrame": 260,
+          "localEndFrame": 296,
+          "startFrame": 2450,
+          "endFrame": 2486
+        },
+        {
+          "word": "rett",
+          "spoken": "rett",
+          "startMs": 4963.0,
+          "endMs": 5185.2,
+          "localStartFrame": 305,
+          "localEndFrame": 318,
+          "startFrame": 2495,
+          "endFrame": 2508
+        },
+        {
+          "word": "etter",
+          "spoken": "etter",
+          "startMs": 5259.3,
+          "endMs": 5407.4,
+          "localStartFrame": 323,
+          "localEndFrame": 331,
+          "startFrame": 2513,
+          "endFrame": 2521
+        },
+        {
+          "word": "dødsfallet",
+          "spoken": "dødsfallet",
+          "startMs": 5481.5,
+          "endMs": 6000.0,
+          "localStartFrame": 336,
+          "localEndFrame": 367,
+          "startFrame": 2526,
+          "endFrame": 2557
+        },
+        {
+          "word": "dokumenterer",
+          "spoken": "dokumenterer",
+          "startMs": 6148.1,
+          "endMs": 6814.8,
+          "localStartFrame": 376,
+          "localEndFrame": 416,
+          "startFrame": 2566,
+          "endFrame": 2606
+        },
+        {
+          "word": "inngangsverdien",
+          "spoken": "inngangsverdien",
+          "startMs": 6963.0,
+          "endMs": 7777.8,
+          "localStartFrame": 425,
+          "localEndFrame": 474,
+          "startFrame": 2615,
+          "endFrame": 2664
+        },
+        {
+          "word": "overfor",
+          "spoken": "overfor",
+          "startMs": 7851.9,
+          "endMs": 8148.1,
+          "localStartFrame": 478,
+          "localEndFrame": 496,
+          "startFrame": 2668,
+          "endFrame": 2686
+        },
+        {
+          "word": "Skatteetaten",
+          "spoken": "Skatteetaten",
+          "startMs": 8222.2,
+          "endMs": 8963.0,
+          "localStartFrame": 500,
+          "localEndFrame": 545,
+          "startFrame": 2690,
+          "endFrame": 2735
+        },
+        {
+          "word": "etter",
+          "spoken": "etter",
+          "startMs": 9111.1,
+          "endMs": 9333.3,
+          "localStartFrame": 554,
+          "localEndFrame": 567,
+          "startFrame": 2744,
+          "endFrame": 2757
+        },
+        {
+          "word": "Skatteloven § 9-7,",
+          "spoken": "skatteloven paragraf ni sju,",
+          "startMs": 9370.4,
+          "endMs": 11481.5,
+          "localStartFrame": 569,
+          "localEndFrame": 696,
+          "startFrame": 2759,
+          "endFrame": 2886
+        },
+        {
+          "word": "og",
+          "spoken": "og",
+          "startMs": 11555.6,
+          "endMs": 11629.6,
+          "localStartFrame": 700,
+          "localEndFrame": 705,
+          "startFrame": 2890,
+          "endFrame": 2895
+        },
+        {
+          "word": "hindrer",
+          "spoken": "hindrer",
+          "startMs": 11777.8,
+          "endMs": 12074.1,
+          "localStartFrame": 714,
+          "localEndFrame": 731,
+          "startFrame": 2904,
+          "endFrame": 2921
+        },
+        {
+          "word": "krangel",
+          "spoken": "krangel",
+          "startMs": 12222.2,
+          "endMs": 12592.6,
+          "localStartFrame": 740,
+          "localEndFrame": 763,
+          "startFrame": 2930,
+          "endFrame": 2953
+        },
+        {
+          "word": "mellom",
+          "spoken": "mellom",
+          "startMs": 12629.6,
+          "endMs": 12814.8,
+          "localStartFrame": 765,
+          "localEndFrame": 776,
+          "startFrame": 2955,
+          "endFrame": 2966
+        },
+        {
+          "word": "søsken.",
+          "spoken": "søsken.",
+          "startMs": 12888.9,
+          "endMs": 13555.6,
+          "localStartFrame": 780,
+          "localEndFrame": 820,
+          "startFrame": 2970,
+          "endFrame": 3010
+        }
+      ]
+    },
+    {
+      "id": "arvet-5-split",
+      "index": 4,
+      "sceneNumber": 5,
+      "title": "Regnestykket — 7,5 mill. kr delt på 3 arvinger = 2 452 317 kr hver",
+      "startFrame": 3013,
+      "durationFrames": 480,
+      "endFrame": 3493,
+      "voFile": "audio/arvet/vo/scene-5.wav",
+      "voLeadInFrames": 7,
+      "voStartFrame": 3020,
+      "voDurationSec": 7.779,
+      "voDurationFrames": 467,
+      "text": "På sju komma fem millioner sitter tre arvinger typisk igjen med rundt to komma fire fem millioner hver etter megler og oppgjør.",
+      "words": [
+        {
+          "word": "På",
+          "spoken": "På",
+          "startMs": 0.0,
+          "endMs": 148.1,
+          "localStartFrame": 7,
+          "localEndFrame": 16,
+          "startFrame": 3020,
+          "endFrame": 3029
+        },
+        {
+          "word": "7,5 mill. kr",
+          "spoken": "sju komma fem millioner",
+          "startMs": 222.2,
+          "endMs": 1481.5,
+          "localStartFrame": 20,
+          "localEndFrame": 96,
+          "startFrame": 3033,
+          "endFrame": 3109
+        },
+        {
+          "word": "sitter",
+          "spoken": "sitter",
+          "startMs": 1777.8,
+          "endMs": 2074.1,
+          "localStartFrame": 114,
+          "localEndFrame": 131,
+          "startFrame": 3127,
+          "endFrame": 3144
+        },
+        {
+          "word": "tre",
+          "spoken": "tre",
+          "startMs": 2185.2,
+          "endMs": 2296.3,
+          "localStartFrame": 138,
+          "localEndFrame": 145,
+          "startFrame": 3151,
+          "endFrame": 3158
+        },
+        {
+          "word": "arvinger",
+          "spoken": "arvinger",
+          "startMs": 2370.4,
+          "endMs": 2814.8,
+          "localStartFrame": 149,
+          "localEndFrame": 176,
+          "startFrame": 3162,
+          "endFrame": 3189
+        },
+        {
+          "word": "typisk",
+          "spoken": "typisk",
+          "startMs": 2963.0,
+          "endMs": 3407.4,
+          "localStartFrame": 185,
+          "localEndFrame": 211,
+          "startFrame": 3198,
+          "endFrame": 3224
+        },
+        {
+          "word": "igjen",
+          "spoken": "igjen",
+          "startMs": 3444.4,
+          "endMs": 3629.6,
+          "localStartFrame": 214,
+          "localEndFrame": 225,
+          "startFrame": 3227,
+          "endFrame": 3238
+        },
+        {
+          "word": "med",
+          "spoken": "med",
+          "startMs": 3703.7,
+          "endMs": 3777.8,
+          "localStartFrame": 229,
+          "localEndFrame": 234,
+          "startFrame": 3242,
+          "endFrame": 3247
+        },
+        {
+          "word": "rundt",
+          "spoken": "rundt",
+          "startMs": 3814.8,
+          "endMs": 4111.1,
+          "localStartFrame": 236,
+          "localEndFrame": 254,
+          "startFrame": 3249,
+          "endFrame": 3267
+        },
+        {
+          "word": "2,45 mill. kr",
+          "spoken": "to komma fire fem millioner",
+          "startMs": 4222.2,
+          "endMs": 5777.8,
+          "localStartFrame": 260,
+          "localEndFrame": 354,
+          "startFrame": 3273,
+          "endFrame": 3367
+        },
+        {
+          "word": "hver",
+          "spoken": "hver",
+          "startMs": 5851.9,
+          "endMs": 6074.1,
+          "localStartFrame": 358,
+          "localEndFrame": 371,
+          "startFrame": 3371,
+          "endFrame": 3384
+        },
+        {
+          "word": "etter",
+          "spoken": "etter",
+          "startMs": 6222.2,
+          "endMs": 6444.4,
+          "localStartFrame": 380,
+          "localEndFrame": 394,
+          "startFrame": 3393,
+          "endFrame": 3407
+        },
+        {
+          "word": "megler",
+          "spoken": "megler",
+          "startMs": 6518.5,
+          "endMs": 6963.0,
+          "localStartFrame": 398,
+          "localEndFrame": 425,
+          "startFrame": 3411,
+          "endFrame": 3438
+        },
+        {
+          "word": "og",
+          "spoken": "og",
+          "startMs": 7037.0,
+          "endMs": 7111.1,
+          "localStartFrame": 429,
+          "localEndFrame": 434,
+          "startFrame": 3442,
+          "endFrame": 3447
+        },
+        {
+          "word": "oppgjør.",
+          "spoken": "oppgjør.",
+          "startMs": 7185.2,
+          "endMs": 7851.9,
+          "localStartFrame": 438,
+          "localEndFrame": 478,
+          "startFrame": 3451,
+          "endFrame": 3491
+        }
+      ]
+    },
+    {
+      "id": "arvet-6-calculator",
+      "index": 5,
+      "sceneNumber": 6,
+      "title": "Kalkulator — Regn ut fordelingen på vurderboligen.no",
+      "startFrame": 3493,
+      "durationFrames": 516,
+      "endFrame": 4009,
+      "voFile": "audio/arvet/vo/scene-6.wav",
+      "voLeadInFrames": 7,
+      "voStartFrame": 3500,
+      "voDurationSec": 8.38,
+      "voDurationFrames": 503,
+      "text": "Regn ut deres eksakte fordeling gratis på vurderboligen punktum no, og bestill en nøytral verdivurdering hele familien kan stole på.",
+      "words": [
+        {
+          "word": "Regn",
+          "spoken": "Regn",
+          "startMs": 0.0,
+          "endMs": 222.2,
+          "localStartFrame": 7,
+          "localEndFrame": 20,
+          "startFrame": 3500,
+          "endFrame": 3513
+        },
+        {
+          "word": "ut",
+          "spoken": "ut",
+          "startMs": 296.3,
+          "endMs": 463.0,
+          "localStartFrame": 25,
+          "localEndFrame": 35,
+          "startFrame": 3518,
+          "endFrame": 3528
+        },
+        {
+          "word": "deres",
+          "spoken": "deres",
+          "startMs": 518.5,
+          "endMs": 740.7,
+          "localStartFrame": 38,
+          "localEndFrame": 51,
+          "startFrame": 3531,
+          "endFrame": 3544
+        },
+        {
+          "word": "eksakte",
+          "spoken": "eksakte",
+          "startMs": 814.8,
+          "endMs": 1407.4,
+          "localStartFrame": 56,
+          "localEndFrame": 91,
+          "startFrame": 3549,
+          "endFrame": 3584
+        },
+        {
+          "word": "fordeling",
+          "spoken": "fordeling",
+          "startMs": 1518.5,
+          "endMs": 1851.9,
+          "localStartFrame": 98,
+          "localEndFrame": 118,
+          "startFrame": 3591,
+          "endFrame": 3611
+        },
+        {
+          "word": "gratis",
+          "spoken": "gratis",
+          "startMs": 2074.1,
+          "endMs": 2592.6,
+          "localStartFrame": 131,
+          "localEndFrame": 163,
+          "startFrame": 3624,
+          "endFrame": 3656
+        },
+        {
+          "word": "på",
+          "spoken": "på",
+          "startMs": 2740.7,
+          "endMs": 2963.0,
+          "localStartFrame": 171,
+          "localEndFrame": 185,
+          "startFrame": 3664,
+          "endFrame": 3678
+        },
+        {
+          "word": "vurderboligen.no,",
+          "spoken": "vurderboligen punktum no,",
+          "startMs": 3000.0,
+          "endMs": 4592.6,
+          "localStartFrame": 187,
+          "localEndFrame": 283,
+          "startFrame": 3680,
+          "endFrame": 3776
+        },
+        {
+          "word": "og",
+          "spoken": "og",
+          "startMs": 4740.7,
+          "endMs": 4814.8,
+          "localStartFrame": 291,
+          "localEndFrame": 296,
+          "startFrame": 3784,
+          "endFrame": 3789
+        },
+        {
+          "word": "bestill",
+          "spoken": "bestill",
+          "startMs": 4888.9,
+          "endMs": 5185.2,
+          "localStartFrame": 300,
+          "localEndFrame": 318,
+          "startFrame": 3793,
+          "endFrame": 3811
+        },
+        {
+          "word": "en",
+          "spoken": "en",
+          "startMs": 5259.3,
+          "endMs": 5333.3,
+          "localStartFrame": 323,
+          "localEndFrame": 327,
+          "startFrame": 3816,
+          "endFrame": 3820
+        },
+        {
+          "word": "nøytral",
+          "spoken": "nøytral",
+          "startMs": 5370.4,
+          "endMs": 5851.9,
+          "localStartFrame": 329,
+          "localEndFrame": 358,
+          "startFrame": 3822,
+          "endFrame": 3851
+        },
+        {
+          "word": "verdivurdering",
+          "spoken": "verdivurdering",
+          "startMs": 5925.9,
+          "endMs": 6518.5,
+          "localStartFrame": 363,
+          "localEndFrame": 398,
+          "startFrame": 3856,
+          "endFrame": 3891
+        },
+        {
+          "word": "hele",
+          "spoken": "hele",
+          "startMs": 6740.7,
+          "endMs": 7037.0,
+          "localStartFrame": 411,
+          "localEndFrame": 429,
+          "startFrame": 3904,
+          "endFrame": 3922
+        },
+        {
+          "word": "familien",
+          "spoken": "familien",
+          "startMs": 7111.1,
+          "endMs": 7481.5,
+          "localStartFrame": 434,
+          "localEndFrame": 456,
+          "startFrame": 3927,
+          "endFrame": 3949
+        },
+        {
+          "word": "kan",
+          "spoken": "kan",
+          "startMs": 7555.6,
+          "endMs": 7703.7,
+          "localStartFrame": 460,
+          "localEndFrame": 469,
+          "startFrame": 3953,
+          "endFrame": 3962
+        },
+        {
+          "word": "stole",
+          "spoken": "stole",
+          "startMs": 7740.7,
+          "endMs": 8000.0,
+          "localStartFrame": 471,
+          "localEndFrame": 487,
+          "startFrame": 3964,
+          "endFrame": 3980
+        },
+        {
+          "word": "på.",
+          "spoken": "på.",
+          "startMs": 8037.0,
+          "endMs": 8444.4,
+          "localStartFrame": 489,
+          "localEndFrame": 514,
+          "startFrame": 3982,
+          "endFrame": 4007
+        }
+      ]
+    },
+    {
+      "id": "arvet-7-endcard",
+      "index": 6,
+      "sceneNumber": 7,
+      "title": "CTA — Helt gratis, uten e-post, og uforpliktende",
+      "startFrame": 4009,
+      "durationFrames": 387,
+      "endFrame": 4396,
+      "voFile": "audio/arvet/vo/scene-7.wav",
+      "voLeadInFrames": 8,
+      "voStartFrame": 4017,
+      "voDurationSec": 5.262,
+      "voDurationFrames": 316,
+      "text": "Helt gratis, uten e-post, og uforpliktende på vurderboligen punktum no.",
+      "words": [
+        {
+          "word": "Helt",
+          "spoken": "Helt",
+          "startMs": 0.0,
+          "endMs": 296.3,
+          "localStartFrame": 8,
+          "localEndFrame": 26,
+          "startFrame": 4017,
+          "endFrame": 4035
+        },
+        {
+          "word": "gratis,",
+          "spoken": "gratis,",
+          "startMs": 555.6,
+          "endMs": 1037.0,
+          "localStartFrame": 41,
+          "localEndFrame": 70,
+          "startFrame": 4050,
+          "endFrame": 4079
+        },
+        {
+          "word": "uten",
+          "spoken": "uten",
+          "startMs": 1185.2,
+          "endMs": 1333.3,
+          "localStartFrame": 79,
+          "localEndFrame": 88,
+          "startFrame": 4088,
+          "endFrame": 4097
+        },
+        {
+          "word": "e-post,",
+          "spoken": "e-post,",
+          "startMs": 1407.4,
+          "endMs": 1925.9,
+          "localStartFrame": 92,
+          "localEndFrame": 124,
+          "startFrame": 4101,
+          "endFrame": 4133
+        },
+        {
+          "word": "og",
+          "spoken": "og",
+          "startMs": 2000.0,
+          "endMs": 2222.2,
+          "localStartFrame": 128,
+          "localEndFrame": 141,
+          "startFrame": 4137,
+          "endFrame": 4150
+        },
+        {
+          "word": "uforpliktende",
+          "spoken": "uforpliktende",
+          "startMs": 2296.3,
+          "endMs": 2963.0,
+          "localStartFrame": 146,
+          "localEndFrame": 186,
+          "startFrame": 4155,
+          "endFrame": 4195
+        },
+        {
+          "word": "på",
+          "spoken": "på",
+          "startMs": 3111.1,
+          "endMs": 3333.3,
+          "localStartFrame": 195,
+          "localEndFrame": 208,
+          "startFrame": 4204,
+          "endFrame": 4217
+        },
+        {
+          "word": "vurderboligen.no.",
+          "spoken": "vurderboligen punktum no.",
+          "startMs": 3481.5,
+          "endMs": 5333.3,
+          "localStartFrame": 217,
+          "localEndFrame": 328,
+          "startFrame": 4226,
+          "endFrame": 4337
+        }
+      ]
+    }
+  ],
+  "sfxCues": [
+    {
+      "file": "audio/arvet/sfx/impact-thud.wav",
+      "frame": 24,
+      "volume": 0.54,
+      "label": "Brass key land"
+    },
+    {
+      "file": "audio/arvet/sfx/alert-buzz.wav",
+      "frame": 386,
+      "volume": 0.42,
+      "label": "Two costly mistakes alert"
+    },
+    {
+      "file": "audio/arvet/sfx/whoosh-fast.wav",
+      "frame": 618,
+      "volume": 0.46,
+      "label": "Whip to legal rules"
+    },
+    {
+      "file": "audio/arvet/sfx/pop.wav",
+      "frame": 654,
+      "volume": 0.34,
+      "label": "0 kr arveavgift pop"
+    },
+    {
+      "file": "audio/arvet/sfx/pop.wav",
+      "frame": 885,
+      "volume": 0.34,
+      "label": "0 kr skifteattest pop"
+    },
+    {
+      "file": "audio/arvet/sfx/pop.wav",
+      "frame": 1081,
+      "volume": 0.34,
+      "label": "545 kr tinglysing pop"
+    },
+    {
+      "file": "audio/arvet/sfx/whoosh-fast.wav",
+      "frame": 1272,
+      "volume": 0.46,
+      "label": "Cut to 545 vs 125k graph"
+    },
+    {
+      "file": "audio/arvet/sfx/pop.wav",
+      "frame": 1314,
+      "volume": 0.34,
+      "label": "545 kr direct sale wafer"
+    },
+    {
+      "file": "audio/arvet/sfx/slice.wav",
+      "frame": 1679,
+      "volume": 0.48,
+      "label": "2.5% buyout bar climb"
+    },
+    {
+      "file": "audio/arvet/sfx/tick.wav",
+      "frame": 1733,
+      "volume": 0.24,
+      "label": "125k column scale tick"
+    },
+    {
+      "file": "audio/arvet/sfx/tick.wav",
+      "frame": 1788,
+      "volume": 0.24,
+      "label": "125k column scale tick"
+    },
+    {
+      "file": "audio/arvet/sfx/tick.wav",
+      "frame": 1843,
+      "volume": 0.24,
+      "label": "125k column scale tick"
+    },
+    {
+      "file": "audio/arvet/sfx/tick.wav",
+      "frame": 1897,
+      "volume": 0.24,
+      "label": "125k column scale tick"
+    },
+    {
+      "file": "audio/arvet/sfx/tick.wav",
+      "frame": 1952,
+      "volume": 0.24,
+      "label": "125k column scale tick"
+    },
+    {
+      "file": "audio/arvet/sfx/tick.wav",
+      "frame": 2007,
+      "volume": 0.24,
+      "label": "125k column scale tick"
+    },
+    {
+      "file": "audio/arvet/sfx/impact-thud.wav",
+      "frame": 2044,
+      "volume": 0.52,
+      "label": "125 000 kr crest lock"
+    },
+    {
+      "file": "audio/arvet/sfx/whoosh-fast.wav",
+      "frame": 2184,
+      "volume": 0.46,
+      "label": "Pivot to E-takst dossier"
+    },
+    {
+      "file": "audio/arvet/sfx/brass-stamp.wav",
+      "frame": 2519,
+      "volume": 0.62,
+      "label": "Brass E-takst seal stamp"
+    },
+    {
+      "file": "audio/arvet/sfx/ui-tap.wav",
+      "frame": 2749,
+      "volume": 0.46,
+      "label": "Section 9-7 verified chime"
+    },
+    {
+      "file": "audio/arvet/sfx/whoosh-fast.wav",
+      "frame": 3007,
+      "volume": 0.46,
+      "label": "Cut to 7.5M split pillars"
+    },
+    {
+      "file": "audio/arvet/sfx/slice.wav",
+      "frame": 3137,
+      "volume": 0.48,
+      "label": "Trim broker/fee slice"
+    },
+    {
+      "file": "audio/arvet/sfx/pop.wav",
+      "frame": 3224,
+      "volume": 0.34,
+      "label": "Heir pillar 1"
+    },
+    {
+      "file": "audio/arvet/sfx/pop.wav",
+      "frame": 3272,
+      "volume": 0.34,
+      "label": "Heir pillar 2"
+    },
+    {
+      "file": "audio/arvet/sfx/pop.wav",
+      "frame": 3320,
+      "volume": 0.34,
+      "label": "Heir pillar 3"
+    },
+    {
+      "file": "audio/arvet/sfx/tick.wav",
+      "frame": 3358,
+      "volume": 0.24,
+      "label": "2 452 317 kr odometer tick"
+    },
+    {
+      "file": "audio/arvet/sfx/tick.wav",
+      "frame": 3382,
+      "volume": 0.24,
+      "label": "2 452 317 kr odometer tick"
+    },
+    {
+      "file": "audio/arvet/sfx/tick.wav",
+      "frame": 3406,
+      "volume": 0.24,
+      "label": "2 452 317 kr odometer tick"
+    },
+    {
+      "file": "audio/arvet/sfx/tick.wav",
+      "frame": 3430,
+      "volume": 0.24,
+      "label": "2 452 317 kr odometer tick"
+    },
+    {
+      "file": "audio/arvet/sfx/whoosh-fast.wav",
+      "frame": 3487,
+      "volume": 0.48,
+      "label": "Rise 3D smartphone"
+    },
+    {
+      "file": "audio/arvet/sfx/tick.wav",
+      "frame": 3689,
+      "volume": 0.28,
+      "label": "Toggle section 9-7 check"
+    },
+    {
+      "file": "audio/arvet/sfx/ui-tap.wav",
+      "frame": 3843,
+      "volume": 0.54,
+      "label": "Tap free valuation CTA"
+    },
+    {
+      "file": "audio/arvet/sfx/riser-clean.wav",
+      "frame": 3981,
+      "volume": 0.42,
+      "label": "End card riser"
+    },
+    {
+      "file": "audio/arvet/sfx/ui-tap.wav",
+      "frame": 4061,
+      "volume": 0.44,
+      "label": "End card resolve chime"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "word": "Gratis,",
+    "startMs": 0.0,
+    "endMs": 714.3
+  },
+  {
+    "word": "uten",
+    "startMs": 785.7,
+    "endMs": 1000.0
+  },
+  {
+    "word": "e-post,",
+    "startMs": 1071.4,
+    "endMs": 1571.4
+  },
+  {
+    "word": "og",
+    "startMs": 1678.6,
+    "endMs": 1785.7
+  },
+  {
+    "word": "helt",
+    "startMs": 1821.4,
+    "endMs": 2142.9
+  },
+  {
+    "word": "uforpliktende",
+    "startMs": 2214.3,
+    "endMs": 2785.7
+  },
+  {
+    "word": "på",
+    "startMs": 2928.6,
+    "endMs": 3142.9
+  },
+  {
+    "word": "vurderboligen",
+    "startMs": 3285.7,
+    "endMs": 4142.9
+  },
+  {
+    "word": "punktum",
+    "startMs": 4250.0,
+    "endMs": 4500.0
+  },
+  {
+    "word": "no.",
+    "startMs": 4642.9,
+    "endMs": 5071.4
+  }
+]

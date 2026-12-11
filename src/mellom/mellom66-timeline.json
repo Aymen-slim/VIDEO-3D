@@ -1,0 +1,1134 @@
+{
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "totalFrames": 2601,
+  "totalDurationSec": 43.35,
+  "voice": "elevenlabs:3XGVM0BScQbNxcC3uOPZ:eleven_v4:no:tempo-1.12",
+  "bgmFile": "audio/mellom66/bgm-editorial.wav",
+  "scenes": [
+    {
+      "id": "mellom66-1-hook",
+      "index": 0,
+      "sceneNumber": 1,
+      "title": "Hook — Kjøpe ny bolig før du har solgt den gamle? 85 107 kr / 3 mnd",
+      "startFrame": 0,
+      "durationFrames": 237,
+      "endFrame": 237,
+      "voFile": "audio/mellom66/vo/scene-1.wav",
+      "voLeadInFrames": 6,
+      "voStartFrame": 6,
+      "voDurationSec": 3.775,
+      "voDurationFrames": 227,
+      "text": "Ny bolig før den gamle er solgt? Tre måneder koster åttifem tusen kroner.",
+      "words": [
+        {
+          "word": "Ny",
+          "spoken": "Ny",
+          "startMs": 0.0,
+          "endMs": 158.66794382570725,
+          "localStartFrame": 6,
+          "localEndFrame": 16,
+          "startFrame": 6,
+          "endFrame": 16
+        },
+        {
+          "word": "bolig",
+          "spoken": "bolig",
+          "startMs": 264.3972129732154,
+          "endMs": 476.0038314771217,
+          "localStartFrame": 22,
+          "localEndFrame": 35,
+          "startFrame": 22,
+          "endFrame": 35
+        },
+        {
+          "word": "før",
+          "spoken": "før",
+          "startMs": 581.7331006246299,
+          "endMs": 740.401044450337,
+          "localStartFrame": 41,
+          "localEndFrame": 50,
+          "startFrame": 41,
+          "endFrame": 50
+        },
+        {
+          "word": "den",
+          "spoken": "den",
+          "startMs": 793.2656790240912,
+          "endMs": 846.2043537022903,
+          "localStartFrame": 54,
+          "localEndFrame": 58,
+          "startFrame": 54,
+          "endFrame": 58
+        },
+        {
+          "word": "gamle",
+          "spoken": "gamle",
+          "startMs": 899.0689882760443,
+          "endMs": 1057.7369321017516,
+          "localStartFrame": 60,
+          "localEndFrame": 69,
+          "startFrame": 60,
+          "endFrame": 69
+        },
+        {
+          "word": "er",
+          "spoken": "er",
+          "startMs": 1110.6015666755056,
+          "endMs": 1163.4662012492597,
+          "localStartFrame": 73,
+          "localEndFrame": 77,
+          "startFrame": 73,
+          "endFrame": 77
+        },
+        {
+          "word": "solgt?",
+          "spoken": "solgt?",
+          "startMs": 1216.404875927459,
+          "endMs": 1639.4700327263815,
+          "localStartFrame": 79,
+          "localEndFrame": 104,
+          "startFrame": 79,
+          "endFrame": 104
+        },
+        {
+          "word": "Tre",
+          "spoken": "Tre",
+          "startMs": 1798.1379765520885,
+          "endMs": 1956.805920377796,
+          "localStartFrame": 114,
+          "localEndFrame": 123,
+          "startFrame": 114,
+          "endFrame": 123
+        },
+        {
+          "word": "måneder",
+          "spoken": "måneder",
+          "startMs": 2009.6705549515502,
+          "endMs": 2274.0677679247656,
+          "localStartFrame": 127,
+          "localEndFrame": 142,
+          "startFrame": 127,
+          "endFrame": 142
+        },
+        {
+          "word": "koster",
+          "spoken": "koster",
+          "startMs": 2379.8710771767187,
+          "endMs": 2644.268290149934,
+          "localStartFrame": 149,
+          "localEndFrame": 165,
+          "startFrame": 149,
+          "endFrame": 165
+        },
+        {
+          "word": "85 107 kr.",
+          "spoken": "åttifem tusen kroner.",
+          "startMs": 2697.206964828133,
+          "endMs": 3807.8085315036383,
+          "localStartFrame": 168,
+          "localEndFrame": 234,
+          "startFrame": 168,
+          "endFrame": 234
+        }
+      ]
+    },
+    {
+      "id": "mellom66-2a-value",
+      "index": 1,
+      "sceneNumber": 2,
+      "title": "Boligverdi — 6,2 mill. (struktur, del 1)",
+      "startFrame": 237,
+      "durationFrames": 237,
+      "endFrame": 474,
+      "voFile": "audio/mellom66/vo/scene-2.wav",
+      "voLeadInFrames": 6,
+      "voStartFrame": 243,
+      "voDurationSec": 3.764,
+      "voDurationFrames": 226,
+      "text": "Boligverdi: seks komma to millioner. Slik er lånet bygget opp.",
+      "words": [
+        {
+          "word": "Boligverdi:",
+          "spoken": "Boligverdi:",
+          "startMs": 0.0,
+          "endMs": 909.0354830198477,
+          "localStartFrame": 6,
+          "localEndFrame": 61,
+          "startFrame": 243,
+          "endFrame": 298
+        },
+        {
+          "word": "6,2 mill.",
+          "spoken": "seks komma to millioner.",
+          "startMs": 939.3253530439362,
+          "endMs": 2363.543163196182,
+          "localStartFrame": 62,
+          "localEndFrame": 148,
+          "startFrame": 299,
+          "endFrame": 385
+        },
+        {
+          "word": "Slik",
+          "spoken": "Slik",
+          "startMs": 2484.787488866834,
+          "endMs": 2727.1912946338402,
+          "localStartFrame": 155,
+          "localEndFrame": 170,
+          "startFrame": 392,
+          "endFrame": 407
+        },
+        {
+          "word": "er",
+          "spoken": "er",
+          "startMs": 2787.771034682017,
+          "endMs": 2848.3507747301946,
+          "localStartFrame": 173,
+          "localEndFrame": 177,
+          "startFrame": 410,
+          "endFrame": 414
+        },
+        {
+          "word": "lånet",
+          "spoken": "lånet",
+          "startMs": 2909.015360352669,
+          "endMs": 3151.4191661196755,
+          "localStartFrame": 181,
+          "localEndFrame": 195,
+          "startFrame": 418,
+          "endFrame": 432
+        },
+        {
+          "word": "bygget",
+          "spoken": "bygget",
+          "startMs": 3211.9989061678525,
+          "endMs": 3393.8229718866814,
+          "localStartFrame": 199,
+          "localEndFrame": 210,
+          "startFrame": 436,
+          "endFrame": 447
+        },
+        {
+          "word": "opp.",
+          "spoken": "opp.",
+          "startMs": 3454.402711934859,
+          "endMs": 3818.0508433725167,
+          "localStartFrame": 213,
+          "localEndFrame": 235,
+          "startFrame": 450,
+          "endFrame": 472
+        }
+      ]
+    },
+    {
+      "id": "mellom66-2b-split",
+      "index": 2,
+      "sceneNumber": 3,
+      "title": "Lånestrukturen — 2,6 mill. restlån, 3,6 mill. bundet egenkapital (6,8 %)",
+      "startFrame": 474,
+      "durationFrames": 237,
+      "endFrame": 711,
+      "voFile": "audio/mellom66/vo/scene-3.wav",
+      "voLeadInFrames": 6,
+      "voStartFrame": 480,
+      "voDurationSec": 3.762,
+      "voDurationFrames": 226,
+      "text": "Restlån to komma seks millioner. Resten, tre komma seks, er bundet egenkapital.",
+      "words": [
+        {
+          "word": "Restlån",
+          "spoken": "Restlån",
+          "startMs": 0.0,
+          "endMs": 380.2855018368414,
+          "localStartFrame": 6,
+          "localEndFrame": 29,
+          "startFrame": 480,
+          "endFrame": 503
+        },
+        {
+          "word": "2,6 mill.",
+          "spoken": "to komma seks millioner.",
+          "startMs": 522.9092033482784,
+          "endMs": 1616.3132127423048,
+          "localStartFrame": 37,
+          "localEndFrame": 103,
+          "startFrame": 511,
+          "endFrame": 577
+        },
+        {
+          "word": "Resten,",
+          "spoken": "Resten,",
+          "startMs": 1663.8322621492885,
+          "endMs": 2044.1177639861298,
+          "localStartFrame": 106,
+          "localEndFrame": 129,
+          "startFrame": 580,
+          "endFrame": 603
+        },
+        {
+          "word": "3,6 mill.,",
+          "spoken": "tre komma seks,",
+          "startMs": 2091.7033666835996,
+          "endMs": 2590.853045328386,
+          "localStartFrame": 132,
+          "localEndFrame": 161,
+          "startFrame": 606,
+          "endFrame": 635
+        },
+        {
+          "word": "er",
+          "spoken": "er",
+          "startMs": 2662.1316194388614,
+          "endMs": 2804.755320950299,
+          "localStartFrame": 166,
+          "localEndFrame": 174,
+          "startFrame": 640,
+          "endFrame": 648
+        },
+        {
+          "word": "bundet",
+          "spoken": "bundet",
+          "startMs": 2899.793419764266,
+          "endMs": 3137.5217733801564,
+          "localStartFrame": 180,
+          "localEndFrame": 194,
+          "startFrame": 654,
+          "endFrame": 668
+        },
+        {
+          "word": "egenkapital.",
+          "spoken": "egenkapital.",
+          "startMs": 3185.04082278714,
+          "endMs": 3803.054678239872,
+          "localStartFrame": 197,
+          "localEndFrame": 234,
+          "startFrame": 671,
+          "endFrame": 708
+        }
+      ]
+    },
+    {
+      "id": "mellom66-3a-cost",
+      "index": 3,
+      "sceneNumber": 4,
+      "title": "Månedskostnaden — 15 912 kr mellomfinansiering",
+      "startFrame": 711,
+      "durationFrames": 237,
+      "endFrame": 948,
+      "voFile": "audio/mellom66/vo/scene-4.wav",
+      "voLeadInFrames": 6,
+      "voStartFrame": 717,
+      "voDurationSec": 3.76,
+      "voDurationFrames": 226,
+      "text": "Mellomfinansieringen koster femten tusen ni hundre kroner i måneden.",
+      "words": [
+        {
+          "word": "Mellomfinansieringen",
+          "spoken": "Mellomfinansieringen",
+          "startMs": 0.0,
+          "endMs": 956.4560717693217,
+          "localStartFrame": 6,
+          "localEndFrame": 63,
+          "startFrame": 717,
+          "endFrame": 774
+        },
+        {
+          "word": "koster",
+          "spoken": "koster",
+          "startMs": 1020.2852757375002,
+          "endMs": 1339.0742091226268,
+          "localStartFrame": 67,
+          "localEndFrame": 86,
+          "startFrame": 778,
+          "endFrame": 797
+        },
+        {
+          "word": "15 912 kr",
+          "spoken": "femten tusen ni hundre kroner",
+          "startMs": 1466.6433454450425,
+          "endMs": 3060.766555598559,
+          "localStartFrame": 94,
+          "localEndFrame": 190,
+          "startFrame": 805,
+          "endFrame": 901
+        },
+        {
+          "word": "i",
+          "spoken": "i",
+          "startMs": 3124.506487952796,
+          "endMs": 3188.246420307033,
+          "localStartFrame": 193,
+          "localEndFrame": 197,
+          "startFrame": 904,
+          "endFrame": 908
+        },
+        {
+          "word": "måneden.",
+          "spoken": "måneden.",
+          "startMs": 3252.075624275212,
+          "endMs": 3825.913558691228,
+          "localStartFrame": 201,
+          "localEndFrame": 236,
+          "startFrame": 912,
+          "endFrame": 947
+        }
+      ]
+    },
+    {
+      "id": "mellom66-3b-net",
+      "index": 4,
+      "sceneNumber": 5,
+      "title": "Månedskostnaden — 28 369 kr/mnd netto etter 22 % fradrag",
+      "startFrame": 948,
+      "durationFrames": 237,
+      "endFrame": 1185,
+      "voFile": "audio/mellom66/vo/scene-5.wav",
+      "voLeadInFrames": 6,
+      "voStartFrame": 954,
+      "voDurationSec": 3.77,
+      "voDurationFrames": 227,
+      "text": "Med skattefradrag blir det tjueåtte tusen tre hundre og sekstini kroner netto.",
+      "words": [
+        {
+          "word": "Med",
+          "spoken": "Med",
+          "startMs": 0.0,
+          "endMs": 161.0139987542242,
+          "localStartFrame": 6,
+          "localEndFrame": 16,
+          "startFrame": 954,
+          "endFrame": 964
+        },
+        {
+          "word": "skattefradrag",
+          "spoken": "skattefradrag",
+          "startMs": 214.66028671993396,
+          "endMs": 804.9948589140262,
+          "localStartFrame": 19,
+          "localEndFrame": 54,
+          "startFrame": 967,
+          "endFrame": 1002
+        },
+        {
+          "word": "blir",
+          "spoken": "blir",
+          "startMs": 858.7162817368308,
+          "endMs": 966.0088576682502,
+          "localStartFrame": 58,
+          "localEndFrame": 64,
+          "startFrame": 1006,
+          "endFrame": 1012
+        },
+        {
+          "word": "det",
+          "spoken": "det",
+          "startMs": 1019.6551456339599,
+          "endMs": 1073.3765684567645,
+          "localStartFrame": 67,
+          "localEndFrame": 71,
+          "startFrame": 1015,
+          "endFrame": 1019
+        },
+        {
+          "word": "28 369 kr",
+          "spoken": "tjueåtte tusen tre hundre og sekstini kroner",
+          "startMs": 1180.6691443881843,
+          "endMs": 3220.054570513199,
+          "localStartFrame": 77,
+          "localEndFrame": 199,
+          "startFrame": 1025,
+          "endFrame": 1147
+        },
+        {
+          "word": "netto.",
+          "spoken": "netto.",
+          "startMs": 3381.0685692674233,
+          "endMs": 3810.389142707291,
+          "localStartFrame": 209,
+          "localEndFrame": 235,
+          "startFrame": 1157,
+          "endFrame": 1183
+        }
+      ]
+    },
+    {
+      "id": "mellom66-4a-three",
+      "index": 5,
+      "sceneNumber": 6,
+      "title": "3 mnd. overlapp — 85 107 kr",
+      "startFrame": 1185,
+      "durationFrames": 237,
+      "endFrame": 1422,
+      "voFile": "audio/mellom66/vo/scene-6.wav",
+      "voLeadInFrames": 6,
+      "voStartFrame": 1191,
+      "voDurationSec": 3.773,
+      "voDurationFrames": 227,
+      "text": "Tre måneders overlapp gir åttifem tusen kroner i mellomfinansiering.",
+      "words": [
+        {
+          "word": "Tre",
+          "spoken": "Tre",
+          "startMs": 0.0,
+          "endMs": 187.92774964592672,
+          "localStartFrame": 6,
+          "localEndFrame": 17,
+          "startFrame": 1191,
+          "endFrame": 1202
+        },
+        {
+          "word": "måneders",
+          "spoken": "måneders",
+          "startMs": 250.54110160448556,
+          "endMs": 626.3966008963389,
+          "localStartFrame": 21,
+          "localEndFrame": 44,
+          "startFrame": 1206,
+          "endFrame": 1229
+        },
+        {
+          "word": "overlapp",
+          "spoken": "overlapp",
+          "startMs": 689.009952854898,
+          "endMs": 1127.4788041053102,
+          "localStartFrame": 47,
+          "localEndFrame": 74,
+          "startFrame": 1232,
+          "endFrame": 1259
+        },
+        {
+          "word": "gir",
+          "spoken": "gir",
+          "startMs": 1190.092156063869,
+          "endMs": 1440.7209514386047,
+          "localStartFrame": 77,
+          "localEndFrame": 92,
+          "startFrame": 1262,
+          "endFrame": 1277
+        },
+        {
+          "word": "85 107 kr",
+          "spoken": "åttifem tusen kroner",
+          "startMs": 1482.2001047668937,
+          "endMs": 2630.813107502474,
+          "localStartFrame": 95,
+          "localEndFrame": 164,
+          "startFrame": 1280,
+          "endFrame": 1349
+        },
+        {
+          "word": "i",
+          "spoken": "i",
+          "startMs": 2693.4264594610327,
+          "endMs": 2756.1275051898415,
+          "localStartFrame": 168,
+          "localEndFrame": 172,
+          "startFrame": 1353,
+          "endFrame": 1357
+        },
+        {
+          "word": "mellomfinansiering.",
+          "spoken": "mellomfinansiering.",
+          "startMs": 2818.7408571484007,
+          "endMs": 3820.905263566343,
+          "localStartFrame": 175,
+          "localEndFrame": 235,
+          "startFrame": 1360,
+          "endFrame": 1420
+        }
+      ]
+    },
+    {
+      "id": "mellom66-4b-six",
+      "index": 6,
+      "sceneNumber": 7,
+      "title": "6 mnd. overlapp — 170 214 kr",
+      "startFrame": 1422,
+      "durationFrames": 237,
+      "endFrame": 1659,
+      "voFile": "audio/mellom66/vo/scene-7.wav",
+      "voLeadInFrames": 6,
+      "voStartFrame": 1428,
+      "voDurationSec": 3.762,
+      "voDurationFrames": 226,
+      "text": "Seks måneder dobler regningen til hundre og sytti tusen kroner.",
+      "words": [
+        {
+          "word": "Seks",
+          "spoken": "Seks",
+          "startMs": 0.0,
+          "endMs": 283.7788174061603,
+          "localStartFrame": 6,
+          "localEndFrame": 23,
+          "startFrame": 1428,
+          "endFrame": 1445
+        },
+        {
+          "word": "måneder",
+          "spoken": "måneder",
+          "startMs": 354.69868986958295,
+          "endMs": 780.4165797550584,
+          "localStartFrame": 27,
+          "localEndFrame": 53,
+          "startFrame": 1449,
+          "endFrame": 1475
+        },
+        {
+          "word": "dobler",
+          "spoken": "dobler",
+          "startMs": 993.275524697796,
+          "endMs": 1347.9742145673788,
+          "localStartFrame": 66,
+          "localEndFrame": 87,
+          "startFrame": 1488,
+          "endFrame": 1509
+        },
+        {
+          "word": "regningen",
+          "spoken": "regningen",
+          "startMs": 1418.9934145832713,
+          "endMs": 1844.6119769162767,
+          "localStartFrame": 91,
+          "localEndFrame": 117,
+          "startFrame": 1513,
+          "endFrame": 1539
+        },
+        {
+          "word": "til",
+          "spoken": "til",
+          "startMs": 1915.6311769321692,
+          "endMs": 2057.4709218590147,
+          "localStartFrame": 121,
+          "localEndFrame": 129,
+          "startFrame": 1543,
+          "endFrame": 1551
+        },
+        {
+          "word": "170 214 kr.",
+          "spoken": "hundre og sytti tusen kroner.",
+          "startMs": 2128.490121874907,
+          "endMs": 3831.1630263118686,
+          "localStartFrame": 134,
+          "localEndFrame": 236,
+          "startFrame": 1556,
+          "endFrame": 1658
+        }
+      ]
+    },
+    {
+      "id": "mellom66-5a-calipers",
+      "index": 7,
+      "sceneNumber": 8,
+      "title": "Bankens stresstest — −10 til 15 % på salgsprisen",
+      "startFrame": 1659,
+      "durationFrames": 237,
+      "endFrame": 1896,
+      "voFile": "audio/mellom66/vo/scene-8.wav",
+      "voLeadInFrames": 6,
+      "voStartFrame": 1665,
+      "voDurationSec": 3.771,
+      "voDurationFrames": 227,
+      "text": "Banken stresstester salgsprisen ned ti til femten prosent.",
+      "words": [
+        {
+          "word": "Banken",
+          "spoken": "Banken",
+          "startMs": 0.0,
+          "endMs": 396.109390175331,
+          "localStartFrame": 6,
+          "localEndFrame": 30,
+          "startFrame": 1665,
+          "endFrame": 1689
+        },
+        {
+          "word": "stresstester",
+          "spoken": "stresstester",
+          "startMs": 462.09681541685836,
+          "endMs": 1188.2357511629095,
+          "localStartFrame": 34,
+          "localEndFrame": 77,
+          "startFrame": 1693,
+          "endFrame": 1736
+        },
+        {
+          "word": "salgsprisen",
+          "spoken": "salgsprisen",
+          "startMs": 1254.2231764044368,
+          "endMs": 1848.3872616674334,
+          "localStartFrame": 81,
+          "localEndFrame": 117,
+          "startFrame": 1740,
+          "endFrame": 1776
+        },
+        {
+          "word": "ned",
+          "spoken": "ned",
+          "startMs": 1947.3683995297245,
+          "endMs": 2046.441956755099,
+          "localStartFrame": 123,
+          "localEndFrame": 129,
+          "startFrame": 1782,
+          "endFrame": 1788
+        },
+        {
+          "word": "10–15 %.",
+          "spoken": "ti til femten prosent.",
+          "startMs": 2178.4168072381535,
+          "endMs": 3828.8417931810045,
+          "localStartFrame": 137,
+          "localEndFrame": 236,
+          "startFrame": 1796,
+          "endFrame": 1895
+        }
+      ]
+    },
+    {
+      "id": "mellom66-5b-etakst",
+      "index": 8,
+      "sceneNumber": 9,
+      "title": "E-takst — fersk takst kreves før finansieringsbevis",
+      "startFrame": 1896,
+      "durationFrames": 231,
+      "endFrame": 2127,
+      "voFile": "audio/mellom66/vo/scene-9.wav",
+      "voLeadInFrames": 6,
+      "voStartFrame": 1902,
+      "voDurationSec": 3.655,
+      "voDurationFrames": 220,
+      "text": "Og banken krever fersk E-takst før finansieringsbeviset.",
+      "words": [
+        {
+          "word": "Og",
+          "spoken": "Og",
+          "startMs": 0.0,
+          "endMs": 107.1,
+          "localStartFrame": 6,
+          "localEndFrame": 12,
+          "startFrame": 1902,
+          "endFrame": 1908
+        },
+        {
+          "word": "banken",
+          "spoken": "banken",
+          "startMs": 142.9,
+          "endMs": 500.0,
+          "localStartFrame": 15,
+          "localEndFrame": 36,
+          "startFrame": 1911,
+          "endFrame": 1932
+        },
+        {
+          "word": "krever",
+          "spoken": "krever",
+          "startMs": 571.4,
+          "endMs": 928.6,
+          "localStartFrame": 40,
+          "localEndFrame": 62,
+          "startFrame": 1936,
+          "endFrame": 1958
+        },
+        {
+          "word": "fersk",
+          "spoken": "fersk",
+          "startMs": 1000.0,
+          "endMs": 1285.7,
+          "localStartFrame": 66,
+          "localEndFrame": 83,
+          "startFrame": 1962,
+          "endFrame": 1979
+        },
+        {
+          "word": "E-takst",
+          "spoken": "E-takst",
+          "startMs": 1428.6,
+          "endMs": 2071.4,
+          "localStartFrame": 92,
+          "localEndFrame": 130,
+          "startFrame": 1988,
+          "endFrame": 2026
+        },
+        {
+          "word": "før",
+          "spoken": "før",
+          "startMs": 2142.9,
+          "endMs": 2357.1,
+          "localStartFrame": 135,
+          "localEndFrame": 147,
+          "startFrame": 2031,
+          "endFrame": 2043
+        },
+        {
+          "word": "finansieringsbeviset.",
+          "spoken": "finansieringsbeviset.",
+          "startMs": 2428.6,
+          "endMs": 3714.3,
+          "localStartFrame": 152,
+          "localEndFrame": 229,
+          "startFrame": 2048,
+          "endFrame": 2125
+        }
+      ]
+    },
+    {
+      "id": "mellom66-6-phone",
+      "index": 9,
+      "sceneNumber": 10,
+      "title": "Kalkulator — Test dine egne tall i mellomfinansieringskalkulatoren",
+      "startFrame": 2127,
+      "durationFrames": 237,
+      "endFrame": 2364,
+      "voFile": "audio/mellom66/vo/scene-10.wav",
+      "voLeadInFrames": 6,
+      "voStartFrame": 2133,
+      "voDurationSec": 3.77,
+      "voDurationFrames": 227,
+      "text": "Test dine egne tall i kalkulatoren på vurderboligen punktum no.",
+      "words": [
+        {
+          "word": "Test",
+          "spoken": "Test",
+          "startMs": 0.0,
+          "endMs": 242.86426687363175,
+          "localStartFrame": 6,
+          "localEndFrame": 21,
+          "startFrame": 2133,
+          "endFrame": 2148
+        },
+        {
+          "word": "dine",
+          "spoken": "dine",
+          "startMs": 303.559081906104,
+          "endMs": 485.7285337472635,
+          "localStartFrame": 24,
+          "localEndFrame": 35,
+          "startFrame": 2151,
+          "endFrame": 2162
+        },
+        {
+          "word": "egne",
+          "spoken": "egne",
+          "startMs": 607.2031705559508,
+          "endMs": 850.0674374295826,
+          "localStartFrame": 42,
+          "localEndFrame": 57,
+          "startFrame": 2169,
+          "endFrame": 2184
+        },
+        {
+          "word": "tall",
+          "spoken": "tall",
+          "startMs": 910.7622524620549,
+          "endMs": 1092.9317043032145,
+          "localStartFrame": 61,
+          "localEndFrame": 72,
+          "startFrame": 2188,
+          "endFrame": 2199
+        },
+        {
+          "word": "i",
+          "spoken": "i",
+          "startMs": 1153.6265193356865,
+          "endMs": 1214.4063411119016,
+          "localStartFrame": 75,
+          "localEndFrame": 79,
+          "startFrame": 2202,
+          "endFrame": 2206
+        },
+        {
+          "word": "kalkulatoren",
+          "spoken": "kalkulatoren",
+          "startMs": 1275.1011561443738,
+          "endMs": 1882.304326700325,
+          "localStartFrame": 83,
+          "localEndFrame": 119,
+          "startFrame": 2210,
+          "endFrame": 2246
+        },
+        {
+          "word": "på",
+          "spoken": "på",
+          "startMs": 1942.9991417327967,
+          "endMs": 2125.1685935739565,
+          "localStartFrame": 123,
+          "localEndFrame": 134,
+          "startFrame": 2250,
+          "endFrame": 2261
+        },
+        {
+          "word": "vurderboligen.no.",
+          "spoken": "vurderboligen punktum no.",
+          "startMs": 2185.863408606429,
+          "endMs": 3825.303468433122,
+          "localStartFrame": 137,
+          "localEndFrame": 236,
+          "startFrame": 2264,
+          "endFrame": 2363
+        }
+      ]
+    },
+    {
+      "id": "mellom66-7-endcard",
+      "index": 10,
+      "sceneNumber": 11,
+      "title": "CTA — Helt gratis og uten forpliktelser",
+      "startFrame": 2364,
+      "durationFrames": 237,
+      "endFrame": 2601,
+      "voFile": "audio/mellom66/vo/scene-11.wav",
+      "voLeadInFrames": 6,
+      "voStartFrame": 2370,
+      "voDurationSec": 3.546,
+      "voDurationFrames": 213,
+      "text": "Helt gratis og uten forpliktelser på vurderboligen punktum no.",
+      "words": [
+        {
+          "word": "Helt",
+          "spoken": "Helt",
+          "startMs": 0.0,
+          "endMs": 232.50160294947287,
+          "localStartFrame": 6,
+          "localEndFrame": 20,
+          "startFrame": 2370,
+          "endFrame": 2384
+        },
+        {
+          "word": "gratis",
+          "spoken": "gratis",
+          "startMs": 290.6066587793377,
+          "endMs": 639.399753018554,
+          "localStartFrame": 23,
+          "localEndFrame": 44,
+          "startFrame": 2387,
+          "endFrame": 2408
+        },
+        {
+          "word": "og",
+          "spoken": "og",
+          "startMs": 697.5048088484186,
+          "endMs": 871.9013559680268,
+          "localStartFrame": 48,
+          "localEndFrame": 58,
+          "startFrame": 2412,
+          "endFrame": 2422
+        },
+        {
+          "word": "uten",
+          "spoken": "uten",
+          "startMs": 1017.2453751727026,
+          "endMs": 1162.589394377378,
+          "localStartFrame": 67,
+          "localEndFrame": 76,
+          "startFrame": 2431,
+          "endFrame": 2440
+        },
+        {
+          "word": "forpliktelser",
+          "spoken": "forpliktelser",
+          "startMs": 1220.694450207243,
+          "endMs": 1685.6976561061888,
+          "localStartFrame": 79,
+          "localEndFrame": 107,
+          "startFrame": 2443,
+          "endFrame": 2471
+        },
+        {
+          "word": "på",
+          "spoken": "på",
+          "startMs": 1801.9891473959324,
+          "endMs": 1976.38569451554,
+          "localStartFrame": 114,
+          "localEndFrame": 125,
+          "startFrame": 2478,
+          "endFrame": 2489
+        },
+        {
+          "word": "vurderboligen.no.",
+          "spoken": "vurderboligen punktum no.",
+          "startMs": 2092.59580617527,
+          "endMs": 3603.9782947918648,
+          "localStartFrame": 132,
+          "localEndFrame": 222,
+          "startFrame": 2496,
+          "endFrame": 2586
+        }
+      ]
+    }
+  ],
+  "sfxCues": [
+    {
+      "file": "audio/mellom66/sfx/impact-thud.wav",
+      "frame": 24,
+      "volume": 0.54,
+      "label": "Bridge lock 85 107 kr"
+    },
+    {
+      "file": "audio/mellom66/sfx/alert-buzz.wav",
+      "frame": 146,
+      "volume": 0.42,
+      "label": "3 mnd cost alert"
+    },
+    {
+      "file": "audio/mellom66/sfx/whoosh-fast.wav",
+      "frame": 231,
+      "volume": 0.46,
+      "label": "Push onto 6,2 mill. home"
+    },
+    {
+      "file": "audio/mellom66/sfx/pop.wav",
+      "frame": 343,
+      "volume": 0.34,
+      "label": "6 200 000 kr price plaque"
+    },
+    {
+      "file": "audio/mellom66/sfx/slice.wav",
+      "frame": 545,
+      "volume": 0.48,
+      "label": "Brass cutting plane slice"
+    },
+    {
+      "file": "audio/mellom66/sfx/pop.wav",
+      "frame": 604,
+      "volume": 0.34,
+      "label": "Restlån 2,6 mill."
+    },
+    {
+      "file": "audio/mellom66/sfx/pop.wav",
+      "frame": 658,
+      "volume": 0.34,
+      "label": "Bundet egenkapital 3,6 mill."
+    },
+    {
+      "file": "audio/mellom66/sfx/whoosh-fast.wav",
+      "frame": 705,
+      "volume": 0.46,
+      "label": "Cut to stacked NOK column"
+    },
+    {
+      "file": "audio/mellom66/sfx/pop.wav",
+      "frame": 735,
+      "volume": 0.34,
+      "label": "Terracotta 15 912 kr segment"
+    },
+    {
+      "file": "audio/mellom66/sfx/tick.wav",
+      "frame": 810,
+      "volume": 0.24,
+      "label": "Pine 8 957 kr segment"
+    },
+    {
+      "file": "audio/mellom66/sfx/tick.wav",
+      "frame": 867,
+      "volume": 0.24,
+      "label": "Stone 3 500 kr segment"
+    },
+    {
+      "file": "audio/mellom66/sfx/slice.wav",
+      "frame": 1028,
+      "volume": 0.48,
+      "label": "22 % fradrag lift −7 014 kr"
+    },
+    {
+      "file": "audio/mellom66/sfx/impact-thud.wav",
+      "frame": 1132,
+      "volume": 0.52,
+      "label": "28 369 kr/mnd netto lock"
+    },
+    {
+      "file": "audio/mellom66/sfx/whoosh-fast.wav",
+      "frame": 1179,
+      "volume": 0.46,
+      "label": "Cut to six month monoliths"
+    },
+    {
+      "file": "audio/mellom66/sfx/pop.wav",
+      "frame": 1209,
+      "volume": 0.32,
+      "label": "MND 1 monolith"
+    },
+    {
+      "file": "audio/mellom66/sfx/pop.wav",
+      "frame": 1231,
+      "volume": 0.32,
+      "label": "MND 2 monolith"
+    },
+    {
+      "file": "audio/mellom66/sfx/pop.wav",
+      "frame": 1253,
+      "volume": 0.32,
+      "label": "MND 3 monolith"
+    },
+    {
+      "file": "audio/mellom66/sfx/impact-thud.wav",
+      "frame": 1355,
+      "volume": 0.5,
+      "label": "85 107 kr 3 mnd plaque"
+    },
+    {
+      "file": "audio/mellom66/sfx/alert-buzz.wav",
+      "frame": 1502,
+      "volume": 0.44,
+      "label": "6 mnd surge alert"
+    },
+    {
+      "file": "audio/mellom66/sfx/impact-thud.wav",
+      "frame": 1602,
+      "volume": 0.54,
+      "label": "170 214 kr lock"
+    },
+    {
+      "file": "audio/mellom66/sfx/whoosh-fast.wav",
+      "frame": 1653,
+      "volume": 0.46,
+      "label": "Cut to brass caliper"
+    },
+    {
+      "file": "audio/mellom66/sfx/slice.wav",
+      "frame": 1744,
+      "volume": 0.48,
+      "label": "Caliper shave −15 %"
+    },
+    {
+      "file": "audio/mellom66/sfx/brass-stamp.wav",
+      "frame": 1997,
+      "volume": 0.62,
+      "label": "E-takst kreves stamp"
+    },
+    {
+      "file": "audio/mellom66/sfx/ui-tap.wav",
+      "frame": 2080,
+      "volume": 0.46,
+      "label": "Finansieringsbevis chime"
+    },
+    {
+      "file": "audio/mellom66/sfx/whoosh-fast.wav",
+      "frame": 2121,
+      "volume": 0.48,
+      "label": "Dive into 3D smartphone"
+    },
+    {
+      "file": "audio/mellom66/sfx/tick.wav",
+      "frame": 2217,
+      "volume": 0.28,
+      "label": "Calculator inputs lock"
+    },
+    {
+      "file": "audio/mellom66/sfx/ui-tap.wav",
+      "frame": 2288,
+      "volume": 0.54,
+      "label": "Tap CTA to step 5"
+    },
+    {
+      "file": "audio/mellom66/sfx/riser-clean.wav",
+      "frame": 2336,
+      "volume": 0.42,
+      "label": "End card riser"
+    },
+    {
+      "file": "audio/mellom66/sfx/ui-tap.wav",
+      "frame": 2416,
+      "volume": 0.44,
+      "label": "End card resolve chime"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+[
+  {
+    "word": "Test",
+    "startMs": 0.0,
+    "endMs": 285.7
+  },
+  {
+    "word": "dine",
+    "startMs": 321.4,
+    "endMs": 500.0
+  },
+  {
+    "word": "egne",
+    "startMs": 571.4,
+    "endMs": 857.1
+  },
+  {
+    "word": "tall",
+    "startMs": 928.6,
+    "endMs": 1142.9
+  },
+  {
+    "word": "i",
+    "startMs": 1214.3,
+    "endMs": 1357.1
+  },
+  {
+    "word": "mellomfinansieringskalkulatoren",
+    "startMs": 1392.9,
+    "endMs": 3000.0
+  },
+  {
+    "word": "på",
+    "startMs": 3071.4,
+    "endMs": 3285.7
+  },
+  {
+    "word": "vurderboligen",
+    "startMs": 3321.4,
+    "endMs": 4142.9
+  },
+  {
+    "word": "punktum",
+    "startMs": 4250.0,
+    "endMs": 4428.6
+  },
+  {
+    "word": "no,",
+    "startMs": 4571.4,
+    "endMs": 4928.6
+  },
+  {
+    "word": "og",
+    "startMs": 5071.4,
+    "endMs": 5142.9
+  },
+  {
+    "word": "få",
+    "startMs": 5178.6,
+    "endMs": 5285.7
+  },
+  {
+    "word": "gratis",
+    "startMs": 5357.1,
+    "endMs": 5785.7
+  },
+  {
+    "word": "lokal",
+    "startMs": 5857.1,
+    "endMs": 6142.9
+  },
+  {
+    "word": "prisvurdering",
+    "startMs": 6214.3,
+    "endMs": 6928.6
+  },
+  {
+    "word": "og",
+    "startMs": 7000.0,
+    "endMs": 7071.4
+  },
+  {
+    "word": "forventet",
+    "startMs": 7142.9,
+    "endMs": 7571.4
+  },
+  {
+    "word": "salgstid",
+    "startMs": 7642.9,
+    "endMs": 8142.9
+  },
+  {
+    "word": "før",
+    "startMs": 8285.7,
+    "endMs": 8500.0
+  },
+  {
+    "word": "du",
+    "startMs": 8571.4,
+    "endMs": 8642.9
+  },
+  {
+    "word": "byr.",
+    "startMs": 8714.3,
+    "endMs": 9142.9
+  }
+]

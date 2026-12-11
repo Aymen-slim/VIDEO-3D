@@ -1,0 +1,700 @@
+{
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "totalFrames": 2106,
+  "totalDurationSec": 35.1,
+  "voice": "elevenlabs:3XGVM0BScQbNxcC3uOPZ:eleven_v4:no:tempo-1.12",
+  "bgmFile": "audio/oppussing35/bgm-editorial.wav",
+  "scenes": [
+    {
+      "id": "oppussing35-1-hook",
+      "index": 0,
+      "sceneNumber": 1,
+      "title": "Hook — Skal du pusse opp før du selger?",
+      "startFrame": 0,
+      "durationFrames": 234,
+      "endFrame": 234,
+      "voFile": "audio/oppussing35/vo/scene-1.wav",
+      "voLeadInFrames": 6,
+      "voStartFrame": 6,
+      "voDurationSec": 1.938,
+      "voDurationFrames": 117,
+      "text": "Skal du pusse opp før du selger?",
+      "words": [
+        {
+          "word": "Skal",
+          "spoken": "Skal",
+          "startMs": 0.0,
+          "endMs": 178.6,
+          "localStartFrame": 6,
+          "localEndFrame": 17,
+          "startFrame": 6,
+          "endFrame": 17
+        },
+        {
+          "word": "du",
+          "spoken": "du",
+          "startMs": 214.3,
+          "endMs": 357.1,
+          "localStartFrame": 19,
+          "localEndFrame": 27,
+          "startFrame": 19,
+          "endFrame": 27
+        },
+        {
+          "word": "pusse",
+          "spoken": "pusse",
+          "startMs": 500.0,
+          "endMs": 785.7,
+          "localStartFrame": 36,
+          "localEndFrame": 53,
+          "startFrame": 36,
+          "endFrame": 53
+        },
+        {
+          "word": "opp",
+          "spoken": "opp",
+          "startMs": 892.9,
+          "endMs": 1000.0,
+          "localStartFrame": 60,
+          "localEndFrame": 66,
+          "startFrame": 60,
+          "endFrame": 66
+        },
+        {
+          "word": "før",
+          "spoken": "før",
+          "startMs": 1071.4,
+          "endMs": 1214.3,
+          "localStartFrame": 70,
+          "localEndFrame": 79,
+          "startFrame": 70,
+          "endFrame": 79
+        },
+        {
+          "word": "du",
+          "spoken": "du",
+          "startMs": 1285.7,
+          "endMs": 1357.1,
+          "localStartFrame": 83,
+          "localEndFrame": 87,
+          "startFrame": 83,
+          "endFrame": 87
+        },
+        {
+          "word": "selger?",
+          "spoken": "selger?",
+          "startMs": 1428.6,
+          "endMs": 2000.0,
+          "localStartFrame": 92,
+          "localEndFrame": 126,
+          "startFrame": 92,
+          "endFrame": 126
+        }
+      ]
+    },
+    {
+      "id": "oppussing35-2-kitchen",
+      "index": 1,
+      "sceneNumber": 2,
+      "title": "Kjøkken — 350 000 kr",
+      "startFrame": 234,
+      "durationFrames": 234,
+      "endFrame": 468,
+      "voFile": "audio/oppussing35/vo/scene-2.wav",
+      "voLeadInFrames": 6,
+      "voStartFrame": 240,
+      "voDurationSec": 2.863,
+      "voDurationFrames": 172,
+      "text": "Kjøkken til tre hundre og femti tusen kroner.",
+      "words": [
+        {
+          "word": "Kjøkken",
+          "spoken": "Kjøkken",
+          "startMs": 0.0,
+          "endMs": 428.6,
+          "localStartFrame": 6,
+          "localEndFrame": 32,
+          "startFrame": 240,
+          "endFrame": 266
+        },
+        {
+          "word": "til",
+          "spoken": "til",
+          "startMs": 571.4,
+          "endMs": 785.7,
+          "localStartFrame": 40,
+          "localEndFrame": 53,
+          "startFrame": 274,
+          "endFrame": 287
+        },
+        {
+          "word": "350 000 kr.",
+          "spoken": "tre hundre og femti tusen kroner.",
+          "startMs": 857.1,
+          "endMs": 2928.6,
+          "localStartFrame": 57,
+          "localEndFrame": 182,
+          "startFrame": 291,
+          "endFrame": 416
+        }
+      ]
+    },
+    {
+      "id": "oppussing35-3-bath",
+      "index": 2,
+      "sceneNumber": 3,
+      "title": "Bad — 280 000 kr",
+      "startFrame": 468,
+      "durationFrames": 234,
+      "endFrame": 702,
+      "voFile": "audio/oppussing35/vo/scene-3.wav",
+      "voLeadInFrames": 6,
+      "voStartFrame": 474,
+      "voDurationSec": 2.655,
+      "voDurationFrames": 160,
+      "text": "Bad til to hundre og åtti tusen kroner.",
+      "words": [
+        {
+          "word": "Bad",
+          "spoken": "Bad",
+          "startMs": 0.0,
+          "endMs": 285.7,
+          "localStartFrame": 6,
+          "localEndFrame": 23,
+          "startFrame": 474,
+          "endFrame": 491
+        },
+        {
+          "word": "til",
+          "spoken": "til",
+          "startMs": 428.6,
+          "endMs": 642.9,
+          "localStartFrame": 32,
+          "localEndFrame": 45,
+          "startFrame": 500,
+          "endFrame": 513
+        },
+        {
+          "word": "280 000 kr.",
+          "spoken": "to hundre og åtti tusen kroner.",
+          "startMs": 714.3,
+          "endMs": 2714.3,
+          "localStartFrame": 49,
+          "localEndFrame": 169,
+          "startFrame": 517,
+          "endFrame": 637
+        }
+      ]
+    },
+    {
+      "id": "oppussing35-4-total",
+      "index": 3,
+      "sceneNumber": 4,
+      "title": "Til sammen — 630 000 kr",
+      "startFrame": 702,
+      "durationFrames": 234,
+      "endFrame": 936,
+      "voFile": "audio/oppussing35/vo/scene-4.wav",
+      "voLeadInFrames": 6,
+      "voStartFrame": 708,
+      "voDurationSec": 2.945,
+      "voDurationFrames": 177,
+      "text": "Til sammen seks hundre og tretti tusen kroner.",
+      "words": [
+        {
+          "word": "Til",
+          "spoken": "Til",
+          "startMs": 0.0,
+          "endMs": 142.9,
+          "localStartFrame": 6,
+          "localEndFrame": 15,
+          "startFrame": 708,
+          "endFrame": 717
+        },
+        {
+          "word": "sammen",
+          "spoken": "sammen",
+          "startMs": 214.3,
+          "endMs": 500.0,
+          "localStartFrame": 19,
+          "localEndFrame": 36,
+          "startFrame": 721,
+          "endFrame": 738
+        },
+        {
+          "word": "630 000 kr.",
+          "spoken": "seks hundre og tretti tusen kroner.",
+          "startMs": 714.3,
+          "endMs": 3000.0,
+          "localStartFrame": 49,
+          "localEndFrame": 186,
+          "startFrame": 751,
+          "endFrame": 888
+        }
+      ]
+    },
+    {
+      "id": "oppussing35-5-value",
+      "index": 4,
+      "sceneNumber": 5,
+      "title": "Verdiøkning — +400 000 kr",
+      "startFrame": 936,
+      "durationFrames": 234,
+      "endFrame": 1170,
+      "voFile": "audio/oppussing35/vo/scene-5.wav",
+      "voLeadInFrames": 6,
+      "voStartFrame": 942,
+      "voDurationSec": 3.007,
+      "voDurationFrames": 181,
+      "text": "Men verdien øker bare med fire hundre tusen.",
+      "words": [
+        {
+          "word": "Men",
+          "spoken": "Men",
+          "startMs": 0.0,
+          "endMs": 214.3,
+          "localStartFrame": 6,
+          "localEndFrame": 19,
+          "startFrame": 942,
+          "endFrame": 955
+        },
+        {
+          "word": "verdien",
+          "spoken": "verdien",
+          "startMs": 357.1,
+          "endMs": 857.1,
+          "localStartFrame": 27,
+          "localEndFrame": 57,
+          "startFrame": 963,
+          "endFrame": 993
+        },
+        {
+          "word": "øker",
+          "spoken": "øker",
+          "startMs": 1000.0,
+          "endMs": 1214.3,
+          "localStartFrame": 66,
+          "localEndFrame": 79,
+          "startFrame": 1002,
+          "endFrame": 1015
+        },
+        {
+          "word": "bare",
+          "spoken": "bare",
+          "startMs": 1285.7,
+          "endMs": 1500.0,
+          "localStartFrame": 83,
+          "localEndFrame": 96,
+          "startFrame": 1019,
+          "endFrame": 1032
+        },
+        {
+          "word": "med",
+          "spoken": "med",
+          "startMs": 1607.1,
+          "endMs": 1714.3,
+          "localStartFrame": 102,
+          "localEndFrame": 109,
+          "startFrame": 1038,
+          "endFrame": 1045
+        },
+        {
+          "word": "400 000 kr.",
+          "spoken": "fire hundre tusen.",
+          "startMs": 1785.7,
+          "endMs": 3000.0,
+          "localStartFrame": 113,
+          "localEndFrame": 186,
+          "startFrame": 1049,
+          "endFrame": 1122
+        }
+      ]
+    },
+    {
+      "id": "oppussing35-6-loss",
+      "index": 5,
+      "sceneNumber": 6,
+      "title": "Netto tap — −230 000 kr",
+      "startFrame": 1170,
+      "durationFrames": 234,
+      "endFrame": 1404,
+      "voFile": "audio/oppussing35/vo/scene-6.wav",
+      "voLeadInFrames": 6,
+      "voStartFrame": 1176,
+      "voDurationSec": 2.725,
+      "voDurationFrames": 164,
+      "text": "Da taper du to hundre og tretti tusen kroner.",
+      "words": [
+        {
+          "word": "Da",
+          "spoken": "Da",
+          "startMs": 0.0,
+          "endMs": 142.9,
+          "localStartFrame": 6,
+          "localEndFrame": 15,
+          "startFrame": 1176,
+          "endFrame": 1185
+        },
+        {
+          "word": "taper",
+          "spoken": "taper",
+          "startMs": 214.3,
+          "endMs": 428.6,
+          "localStartFrame": 19,
+          "localEndFrame": 32,
+          "startFrame": 1189,
+          "endFrame": 1202
+        },
+        {
+          "word": "du",
+          "spoken": "du",
+          "startMs": 500.0,
+          "endMs": 642.9,
+          "localStartFrame": 36,
+          "localEndFrame": 45,
+          "startFrame": 1206,
+          "endFrame": 1215
+        },
+        {
+          "word": "230 000 kr.",
+          "spoken": "to hundre og tretti tusen kroner.",
+          "startMs": 714.3,
+          "endMs": 2785.7,
+          "localStartFrame": 49,
+          "localEndFrame": 173,
+          "startFrame": 1219,
+          "endFrame": 1343
+        }
+      ]
+    },
+    {
+      "id": "oppussing35-7-ceiling",
+      "index": 6,
+      "sceneNumber": 7,
+      "title": "Nabolagets tak — 5,8 mill.",
+      "startFrame": 1404,
+      "durationFrames": 234,
+      "endFrame": 1638,
+      "voFile": "audio/oppussing35/vo/scene-7.wav",
+      "voLeadInFrames": 6,
+      "voStartFrame": 1410,
+      "voDurationSec": 3.217,
+      "voDurationFrames": 193,
+      "text": "Taket i nabolaget er fem komma åtte millioner.",
+      "words": [
+        {
+          "word": "Taket",
+          "spoken": "Taket",
+          "startMs": 0.0,
+          "endMs": 428.6,
+          "localStartFrame": 6,
+          "localEndFrame": 32,
+          "startFrame": 1410,
+          "endFrame": 1436
+        },
+        {
+          "word": "i",
+          "spoken": "i",
+          "startMs": 500.0,
+          "endMs": 571.4,
+          "localStartFrame": 36,
+          "localEndFrame": 40,
+          "startFrame": 1440,
+          "endFrame": 1444
+        },
+        {
+          "word": "nabolaget",
+          "spoken": "nabolaget",
+          "startMs": 642.9,
+          "endMs": 1214.3,
+          "localStartFrame": 45,
+          "localEndFrame": 79,
+          "startFrame": 1449,
+          "endFrame": 1483
+        },
+        {
+          "word": "er",
+          "spoken": "er",
+          "startMs": 1285.7,
+          "endMs": 1500.0,
+          "localStartFrame": 83,
+          "localEndFrame": 96,
+          "startFrame": 1487,
+          "endFrame": 1500
+        },
+        {
+          "word": "5,8 mill.",
+          "spoken": "fem komma åtte millioner.",
+          "startMs": 1642.9,
+          "endMs": 3285.7,
+          "localStartFrame": 105,
+          "localEndFrame": 203,
+          "startFrame": 1509,
+          "endFrame": 1607
+        }
+      ]
+    },
+    {
+      "id": "oppussing35-8-over",
+      "index": 7,
+      "sceneNumber": 8,
+      "title": "Etter oppussing — 6,03 mill., 230 000 over taket",
+      "startFrame": 1638,
+      "durationFrames": 234,
+      "endFrame": 1872,
+      "voFile": "audio/oppussing35/vo/scene-8.wav",
+      "voLeadInFrames": 6,
+      "voStartFrame": 1644,
+      "voDurationSec": 3.22,
+      "voDurationFrames": 194,
+      "text": "Etter oppussing er boligen seks komma null tre.",
+      "words": [
+        {
+          "word": "Etter",
+          "spoken": "Etter",
+          "startMs": 0.0,
+          "endMs": 285.7,
+          "localStartFrame": 6,
+          "localEndFrame": 23,
+          "startFrame": 1644,
+          "endFrame": 1661
+        },
+        {
+          "word": "oppussing",
+          "spoken": "oppussing",
+          "startMs": 392.9,
+          "endMs": 857.1,
+          "localStartFrame": 30,
+          "localEndFrame": 57,
+          "startFrame": 1668,
+          "endFrame": 1695
+        },
+        {
+          "word": "er",
+          "spoken": "er",
+          "startMs": 928.6,
+          "endMs": 1071.4,
+          "localStartFrame": 62,
+          "localEndFrame": 70,
+          "startFrame": 1700,
+          "endFrame": 1708
+        },
+        {
+          "word": "boligen",
+          "spoken": "boligen",
+          "startMs": 1142.9,
+          "endMs": 1571.4,
+          "localStartFrame": 75,
+          "localEndFrame": 100,
+          "startFrame": 1713,
+          "endFrame": 1738
+        },
+        {
+          "word": "6,03 mill.",
+          "spoken": "seks komma null tre.",
+          "startMs": 1714.3,
+          "endMs": 3214.3,
+          "localStartFrame": 109,
+          "localEndFrame": 199,
+          "startFrame": 1747,
+          "endFrame": 1837
+        }
+      ]
+    },
+    {
+      "id": "oppussing35-9-cta",
+      "index": 8,
+      "sceneNumber": 9,
+      "title": "CTA — Vurder boligen først, gratis på vurderboligen.no",
+      "startFrame": 1872,
+      "durationFrames": 234,
+      "endFrame": 2106,
+      "voFile": "audio/oppussing35/vo/scene-9.wav",
+      "voLeadInFrames": 6,
+      "voStartFrame": 1878,
+      "voDurationSec": 3.497,
+      "voDurationFrames": 210,
+      "text": "Vurder boligen først. Gratis på vurderboligen punktum no.",
+      "words": [
+        {
+          "word": "Vurder",
+          "spoken": "Vurder",
+          "startMs": 0.0,
+          "endMs": 354.9569749838269,
+          "localStartFrame": 6,
+          "localEndFrame": 27,
+          "startFrame": 1878,
+          "endFrame": 1899
+        },
+        {
+          "word": "boligen",
+          "spoken": "boligen",
+          "startMs": 414.0888648901387,
+          "endMs": 769.0458398739656,
+          "localStartFrame": 31,
+          "localEndFrame": 52,
+          "startFrame": 1903,
+          "endFrame": 1924
+        },
+        {
+          "word": "først.",
+          "spoken": "først.",
+          "startMs": 798.6117848271215,
+          "endMs": 1360.6131922560178,
+          "localStartFrame": 54,
+          "localEndFrame": 88,
+          "startFrame": 1926,
+          "endFrame": 1960
+        },
+        {
+          "word": "Gratis",
+          "spoken": "Gratis",
+          "startMs": 1567.6576247010871,
+          "endMs": 1774.7020571461567,
+          "localStartFrame": 100,
+          "localEndFrame": 112,
+          "startFrame": 1972,
+          "endFrame": 1984
+        },
+        {
+          "word": "på",
+          "spoken": "på",
+          "startMs": 1833.8339470524684,
+          "endMs": 2011.3124345443816,
+          "localStartFrame": 116,
+          "localEndFrame": 127,
+          "startFrame": 1988,
+          "endFrame": 1999
+        },
+        {
+          "word": "vurderboligen.no.",
+          "spoken": "vurderboligen punktum no.",
+          "startMs": 2070.444324450694,
+          "endMs": 3549.3212965193347,
+          "localStartFrame": 130,
+          "localEndFrame": 219,
+          "startFrame": 2002,
+          "endFrame": 2091
+        }
+      ]
+    }
+  ],
+  "sfxCues": [
+    {
+      "file": "audio/oppussing35/sfx/impact-thud.wav",
+      "frame": 26,
+      "volume": 0.5,
+      "label": "Hero home lands"
+    },
+    {
+      "file": "audio/oppussing35/sfx/pop.wav",
+      "frame": 74,
+      "volume": 0.34,
+      "label": "5 400 000 kr price tag"
+    },
+    {
+      "file": "audio/oppussing35/sfx/whoosh-fast.wav",
+      "frame": 228,
+      "volume": 0.44,
+      "label": "Cut to cost column"
+    },
+    {
+      "file": "audio/oppussing35/sfx/pop.wav",
+      "frame": 308,
+      "volume": 0.34,
+      "label": "Kjøkken 350 000 kr"
+    },
+    {
+      "file": "audio/oppussing35/sfx/tick.wav",
+      "frame": 290,
+      "volume": 0.24,
+      "label": "Kjøkken slab settle"
+    },
+    {
+      "file": "audio/oppussing35/sfx/pop.wav",
+      "frame": 538,
+      "volume": 0.34,
+      "label": "Bad 280 000 kr"
+    },
+    {
+      "file": "audio/oppussing35/sfx/tick.wav",
+      "frame": 524,
+      "volume": 0.24,
+      "label": "Bad slab settle"
+    },
+    {
+      "file": "audio/oppussing35/sfx/impact-thud.wav",
+      "frame": 763,
+      "volume": 0.52,
+      "label": "630 000 kr total lock"
+    },
+    {
+      "file": "audio/oppussing35/sfx/whoosh-fast.wav",
+      "frame": 930,
+      "volume": 0.44,
+      "label": "Cut to cost vs value"
+    },
+    {
+      "file": "audio/oppussing35/sfx/pop.wav",
+      "frame": 982,
+      "volume": 0.32,
+      "label": "Cost column 630 000"
+    },
+    {
+      "file": "audio/oppussing35/sfx/pop.wav",
+      "frame": 1032,
+      "volume": 0.32,
+      "label": "Value column +400 000"
+    },
+    {
+      "file": "audio/oppussing35/sfx/slice.wav",
+      "frame": 1226,
+      "volume": 0.46,
+      "label": "Gap bracket −230 000"
+    },
+    {
+      "file": "audio/oppussing35/sfx/alert-buzz.wav",
+      "frame": 1238,
+      "volume": 0.4,
+      "label": "Netto tap alert"
+    },
+    {
+      "file": "audio/oppussing35/sfx/whoosh-fast.wav",
+      "frame": 1398,
+      "volume": 0.44,
+      "label": "Cut to neighbourhood ceiling"
+    },
+    {
+      "file": "audio/oppussing35/sfx/impact-thud.wav",
+      "frame": 1469,
+      "volume": 0.5,
+      "label": "5,8 mill. ceiling beam"
+    },
+    {
+      "file": "audio/oppussing35/sfx/slice.wav",
+      "frame": 1699,
+      "volume": 0.48,
+      "label": "Monolith breaks the ceiling"
+    },
+    {
+      "file": "audio/oppussing35/sfx/impact-thud.wav",
+      "frame": 1760,
+      "volume": 0.54,
+      "label": "230 000 over taket"
+    },
+    {
+      "file": "audio/oppussing35/sfx/riser-clean.wav",
+      "frame": 1844,
+      "volume": 0.4,
+      "label": "End card riser"
+    },
+    {
+      "file": "audio/oppussing35/sfx/ui-tap.wav",
+      "frame": 2010,
+      "volume": 0.44,
+      "label": "End card CTA chime"
+    }
+  ]
+}

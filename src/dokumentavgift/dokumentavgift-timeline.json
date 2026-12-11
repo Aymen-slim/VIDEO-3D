@@ -1,0 +1,928 @@
+{
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "totalFrames": 2353,
+  "totalDurationSec": 39.217,
+  "voice": "elevenlabs:VID-17_dokumentavgift-forklart__VO.mp3:1.00x",
+  "bgmFile": "audio/dokumentavgift/bgm-editorial.wav",
+  "scenes": [
+    {
+      "id": "dok-1-hook",
+      "index": 0,
+      "sceneNumber": 1,
+      "title": "Hook — Hvorfor betaler kjøper 125 000 kr på én bolig og 0 kr på naboleiligheten?",
+      "startFrame": 0,
+      "durationFrames": 440,
+      "endFrame": 440,
+      "voFile": "audio/dokumentavgift/vo/scene-1.wav",
+      "voLeadInFrames": 0,
+      "voStartFrame": 0,
+      "voDurationSec": 7.33,
+      "voDurationFrames": 440,
+      "text": "Hvorfor betaler kjøper 125 000 kroner til staten på én bolig, og 0 kroner på naboleiligheten?",
+      "words": [
+        {
+          "word": "Hvorfor",
+          "spoken": "Hvorfor",
+          "startMs": 0.0,
+          "endMs": 420.0,
+          "localStartFrame": 0,
+          "localEndFrame": 25,
+          "startFrame": 0,
+          "endFrame": 25
+        },
+        {
+          "word": "betaler",
+          "spoken": "betaler",
+          "startMs": 420.0,
+          "endMs": 840.0,
+          "localStartFrame": 25,
+          "localEndFrame": 50,
+          "startFrame": 25,
+          "endFrame": 50
+        },
+        {
+          "word": "kjøper",
+          "spoken": "kjøper",
+          "startMs": 840.0,
+          "endMs": 1340.0,
+          "localStartFrame": 50,
+          "localEndFrame": 80,
+          "startFrame": 50,
+          "endFrame": 80
+        },
+        {
+          "word": "125 000 kr",
+          "spoken": "125 000 kr",
+          "startMs": 1340.0,
+          "endMs": 3240.0,
+          "localStartFrame": 80,
+          "localEndFrame": 194,
+          "startFrame": 80,
+          "endFrame": 194
+        },
+        {
+          "word": "til",
+          "spoken": "til",
+          "startMs": 3240.0,
+          "endMs": 3360.0,
+          "localStartFrame": 194,
+          "localEndFrame": 202,
+          "startFrame": 194,
+          "endFrame": 202
+        },
+        {
+          "word": "staten",
+          "spoken": "staten",
+          "startMs": 3360.0,
+          "endMs": 3780.0,
+          "localStartFrame": 202,
+          "localEndFrame": 227,
+          "startFrame": 202,
+          "endFrame": 227
+        },
+        {
+          "word": "på",
+          "spoken": "på",
+          "startMs": 3780.0,
+          "endMs": 3940.0,
+          "localStartFrame": 227,
+          "localEndFrame": 236,
+          "startFrame": 227,
+          "endFrame": 236
+        },
+        {
+          "word": "én",
+          "spoken": "én",
+          "startMs": 3940.0,
+          "endMs": 4340.0,
+          "localStartFrame": 236,
+          "localEndFrame": 260,
+          "startFrame": 236,
+          "endFrame": 260
+        },
+        {
+          "word": "bolig,",
+          "spoken": "bolig,",
+          "startMs": 4340.0,
+          "endMs": 4740.0,
+          "localStartFrame": 260,
+          "localEndFrame": 284,
+          "startFrame": 260,
+          "endFrame": 284
+        },
+        {
+          "word": "og",
+          "spoken": "og",
+          "startMs": 4980.0,
+          "endMs": 5240.0,
+          "localStartFrame": 299,
+          "localEndFrame": 314,
+          "startFrame": 299,
+          "endFrame": 314
+        },
+        {
+          "word": "0 kr",
+          "spoken": "0 kr",
+          "startMs": 5240.0,
+          "endMs": 6040.0,
+          "localStartFrame": 314,
+          "localEndFrame": 362,
+          "startFrame": 314,
+          "endFrame": 362
+        },
+        {
+          "word": "på",
+          "spoken": "på",
+          "startMs": 6040.0,
+          "endMs": 6160.0,
+          "localStartFrame": 362,
+          "localEndFrame": 370,
+          "startFrame": 362,
+          "endFrame": 370
+        },
+        {
+          "word": "naboleiligheten?",
+          "spoken": "naboleiligheten?",
+          "startMs": 6160.0,
+          "endMs": 6880.0,
+          "localStartFrame": 370,
+          "localEndFrame": 413,
+          "startFrame": 370,
+          "endFrame": 413
+        }
+      ]
+    },
+    {
+      "id": "dok-2-answer",
+      "index": 1,
+      "sceneNumber": 2,
+      "title": "Svaret — Dokumentavgiften",
+      "startFrame": 440,
+      "durationFrames": 164,
+      "endFrame": 604,
+      "voFile": "audio/dokumentavgift/vo/scene-2.wav",
+      "voLeadInFrames": 0,
+      "voStartFrame": 440,
+      "voDurationSec": 2.73,
+      "voDurationFrames": 164,
+      "text": "Svaret er dokumentavgiften.",
+      "words": [
+        {
+          "word": "Svaret",
+          "spoken": "Svaret",
+          "startMs": 230.0,
+          "endMs": 670.0,
+          "localStartFrame": 14,
+          "localEndFrame": 40,
+          "startFrame": 454,
+          "endFrame": 480
+        },
+        {
+          "word": "er",
+          "spoken": "er",
+          "startMs": 670.0,
+          "endMs": 970.0,
+          "localStartFrame": 40,
+          "localEndFrame": 58,
+          "startFrame": 480,
+          "endFrame": 498
+        },
+        {
+          "word": "dokumentavgiften.",
+          "spoken": "dokumentavgiften.",
+          "startMs": 970.0,
+          "endMs": 2350.0,
+          "localStartFrame": 58,
+          "localEndFrame": 141,
+          "startFrame": 498,
+          "endFrame": 581
+        }
+      ]
+    },
+    {
+      "id": "dok-3-selveier",
+      "index": 2,
+      "sceneNumber": 3,
+      "title": "Selveier — 5 mill. kr × 2,5 % i dokumentavgift",
+      "startFrame": 604,
+      "durationFrames": 439,
+      "endFrame": 1043,
+      "voFile": "audio/dokumentavgift/vo/scene-3.wav",
+      "voLeadInFrames": 0,
+      "voStartFrame": 604,
+      "voDurationSec": 7.31,
+      "voDurationFrames": 439,
+      "text": "Kjøper du en selveierbolig til 5 millioner kroner, må du betale 2,5 prosent i dokumentavgift til staten.",
+      "words": [
+        {
+          "word": "Kjøper",
+          "spoken": "Kjøper",
+          "startMs": 260.0,
+          "endMs": 620.0,
+          "localStartFrame": 16,
+          "localEndFrame": 37,
+          "startFrame": 620,
+          "endFrame": 641
+        },
+        {
+          "word": "du",
+          "spoken": "du",
+          "startMs": 620.0,
+          "endMs": 740.0,
+          "localStartFrame": 37,
+          "localEndFrame": 44,
+          "startFrame": 641,
+          "endFrame": 648
+        },
+        {
+          "word": "en",
+          "spoken": "en",
+          "startMs": 740.0,
+          "endMs": 820.0,
+          "localStartFrame": 44,
+          "localEndFrame": 49,
+          "startFrame": 648,
+          "endFrame": 653
+        },
+        {
+          "word": "selveierbolig",
+          "spoken": "selveierbolig",
+          "startMs": 820.0,
+          "endMs": 1660.0,
+          "localStartFrame": 49,
+          "localEndFrame": 100,
+          "startFrame": 653,
+          "endFrame": 704
+        },
+        {
+          "word": "til",
+          "spoken": "til",
+          "startMs": 1660.0,
+          "endMs": 1820.0,
+          "localStartFrame": 100,
+          "localEndFrame": 109,
+          "startFrame": 704,
+          "endFrame": 713
+        },
+        {
+          "word": "5 mill. kr,",
+          "spoken": "5 mill. kr,",
+          "startMs": 1820.0,
+          "endMs": 3160.0,
+          "localStartFrame": 109,
+          "localEndFrame": 190,
+          "startFrame": 713,
+          "endFrame": 794
+        },
+        {
+          "word": "må",
+          "spoken": "må",
+          "startMs": 3340.0,
+          "endMs": 3420.0,
+          "localStartFrame": 200,
+          "localEndFrame": 205,
+          "startFrame": 804,
+          "endFrame": 809
+        },
+        {
+          "word": "du",
+          "spoken": "du",
+          "startMs": 3420.0,
+          "endMs": 3460.0,
+          "localStartFrame": 205,
+          "localEndFrame": 209,
+          "startFrame": 809,
+          "endFrame": 813
+        },
+        {
+          "word": "betale",
+          "spoken": "betale",
+          "startMs": 3460.0,
+          "endMs": 3840.0,
+          "localStartFrame": 208,
+          "localEndFrame": 230,
+          "startFrame": 812,
+          "endFrame": 834
+        },
+        {
+          "word": "2,5 %",
+          "spoken": "2,5 %",
+          "startMs": 3840.0,
+          "endMs": 5340.0,
+          "localStartFrame": 230,
+          "localEndFrame": 320,
+          "startFrame": 834,
+          "endFrame": 924
+        },
+        {
+          "word": "i",
+          "spoken": "i",
+          "startMs": 5340.0,
+          "endMs": 5560.0,
+          "localStartFrame": 320,
+          "localEndFrame": 334,
+          "startFrame": 924,
+          "endFrame": 938
+        },
+        {
+          "word": "dokumentavgift",
+          "spoken": "dokumentavgift",
+          "startMs": 5560.0,
+          "endMs": 6400.0,
+          "localStartFrame": 334,
+          "localEndFrame": 384,
+          "startFrame": 938,
+          "endFrame": 988
+        },
+        {
+          "word": "til",
+          "spoken": "til",
+          "startMs": 6400.0,
+          "endMs": 6620.0,
+          "localStartFrame": 384,
+          "localEndFrame": 397,
+          "startFrame": 988,
+          "endFrame": 1001
+        },
+        {
+          "word": "staten.",
+          "spoken": "staten.",
+          "startMs": 6620.0,
+          "endMs": 7040.0,
+          "localStartFrame": 397,
+          "localEndFrame": 422,
+          "startFrame": 1001,
+          "endFrame": 1026
+        }
+      ]
+    },
+    {
+      "id": "dok-4-on-top",
+      "index": 3,
+      "sceneNumber": 4,
+      "title": "Oppå kjøpesummen — +125 000 kr rett oppå",
+      "startFrame": 1043,
+      "durationFrames": 248,
+      "endFrame": 1291,
+      "voFile": "audio/dokumentavgift/vo/scene-4.wav",
+      "voLeadInFrames": 0,
+      "voStartFrame": 1043,
+      "voDurationSec": 4.13,
+      "voDurationFrames": 248,
+      "text": "Det er 125 000 kroner rett oppå kjøpesummen.",
+      "words": [
+        {
+          "word": "Det",
+          "spoken": "Det",
+          "startMs": 310.0,
+          "endMs": 430.0,
+          "localStartFrame": 19,
+          "localEndFrame": 26,
+          "startFrame": 1062,
+          "endFrame": 1069
+        },
+        {
+          "word": "er",
+          "spoken": "er",
+          "startMs": 430.0,
+          "endMs": 690.0,
+          "localStartFrame": 26,
+          "localEndFrame": 41,
+          "startFrame": 1069,
+          "endFrame": 1084
+        },
+        {
+          "word": "125 000 kr",
+          "spoken": "125 000 kr",
+          "startMs": 690.0,
+          "endMs": 2450.0,
+          "localStartFrame": 41,
+          "localEndFrame": 147,
+          "startFrame": 1084,
+          "endFrame": 1190
+        },
+        {
+          "word": "rett",
+          "spoken": "rett",
+          "startMs": 2450.0,
+          "endMs": 2970.0,
+          "localStartFrame": 147,
+          "localEndFrame": 178,
+          "startFrame": 1190,
+          "endFrame": 1221
+        },
+        {
+          "word": "oppå",
+          "spoken": "oppå",
+          "startMs": 2970.0,
+          "endMs": 3230.0,
+          "localStartFrame": 178,
+          "localEndFrame": 194,
+          "startFrame": 1221,
+          "endFrame": 1237
+        },
+        {
+          "word": "kjøpesummen.",
+          "spoken": "kjøpesummen.",
+          "startMs": 3230.0,
+          "endMs": 3790.0,
+          "localStartFrame": 194,
+          "localEndFrame": 227,
+          "startFrame": 1237,
+          "endFrame": 1270
+        }
+      ]
+    },
+    {
+      "id": "dok-5-borettslag",
+      "index": 4,
+      "sceneNumber": 5,
+      "title": "Borettslag — 0 kr i dokumentavgift",
+      "startFrame": 1291,
+      "durationFrames": 264,
+      "endFrame": 1555,
+      "voFile": "audio/dokumentavgift/vo/scene-5.wav",
+      "voLeadInFrames": 0,
+      "voStartFrame": 1291,
+      "voDurationSec": 4.4,
+      "voDurationFrames": 264,
+      "text": "Kjøper du derimot borettslag, er dokumentavgiften 0 kroner.",
+      "words": [
+        {
+          "word": "Kjøper",
+          "spoken": "Kjøper",
+          "startMs": 240.0,
+          "endMs": 580.0,
+          "localStartFrame": 14,
+          "localEndFrame": 35,
+          "startFrame": 1305,
+          "endFrame": 1326
+        },
+        {
+          "word": "du",
+          "spoken": "du",
+          "startMs": 580.0,
+          "endMs": 700.0,
+          "localStartFrame": 35,
+          "localEndFrame": 42,
+          "startFrame": 1326,
+          "endFrame": 1333
+        },
+        {
+          "word": "derimot",
+          "spoken": "derimot",
+          "startMs": 700.0,
+          "endMs": 1060.0,
+          "localStartFrame": 42,
+          "localEndFrame": 64,
+          "startFrame": 1333,
+          "endFrame": 1355
+        },
+        {
+          "word": "borettslag,",
+          "spoken": "borettslag,",
+          "startMs": 1060.0,
+          "endMs": 1860.0,
+          "localStartFrame": 64,
+          "localEndFrame": 112,
+          "startFrame": 1355,
+          "endFrame": 1403
+        },
+        {
+          "word": "er",
+          "spoken": "er",
+          "startMs": 1860.0,
+          "endMs": 2280.0,
+          "localStartFrame": 112,
+          "localEndFrame": 137,
+          "startFrame": 1403,
+          "endFrame": 1428
+        },
+        {
+          "word": "dokumentavgiften",
+          "spoken": "dokumentavgiften",
+          "startMs": 2280.0,
+          "endMs": 3160.0,
+          "localStartFrame": 137,
+          "localEndFrame": 190,
+          "startFrame": 1428,
+          "endFrame": 1481
+        },
+        {
+          "word": "0 kr.",
+          "spoken": "0 kr.",
+          "startMs": 3160.0,
+          "endMs": 4120.0,
+          "localStartFrame": 190,
+          "localEndFrame": 247,
+          "startFrame": 1481,
+          "endFrame": 1538
+        }
+      ]
+    },
+    {
+      "id": "dok-6-seller-impact",
+      "index": 5,
+      "sceneNumber": 6,
+      "title": "Selgerinnsikt — Spiser direkte av kjøperens maksbud",
+      "startFrame": 1555,
+      "durationFrames": 381,
+      "endFrame": 1936,
+      "voFile": "audio/dokumentavgift/vo/scene-6.wav",
+      "voLeadInFrames": 0,
+      "voStartFrame": 1555,
+      "voDurationSec": 6.35,
+      "voDurationFrames": 381,
+      "text": "Som selger er dette viktig å vite, fordi dokumentavgiften spiser direkte av kjøperens maksbud.",
+      "words": [
+        {
+          "word": "Som",
+          "spoken": "Som",
+          "startMs": 320.0,
+          "endMs": 520.0,
+          "localStartFrame": 19,
+          "localEndFrame": 31,
+          "startFrame": 1574,
+          "endFrame": 1586
+        },
+        {
+          "word": "selger",
+          "spoken": "selger",
+          "startMs": 520.0,
+          "endMs": 960.0,
+          "localStartFrame": 31,
+          "localEndFrame": 58,
+          "startFrame": 1586,
+          "endFrame": 1613
+        },
+        {
+          "word": "er",
+          "spoken": "er",
+          "startMs": 960.0,
+          "endMs": 1160.0,
+          "localStartFrame": 58,
+          "localEndFrame": 70,
+          "startFrame": 1613,
+          "endFrame": 1625
+        },
+        {
+          "word": "dette",
+          "spoken": "dette",
+          "startMs": 1160.0,
+          "endMs": 1300.0,
+          "localStartFrame": 70,
+          "localEndFrame": 78,
+          "startFrame": 1625,
+          "endFrame": 1633
+        },
+        {
+          "word": "viktig",
+          "spoken": "viktig",
+          "startMs": 1300.0,
+          "endMs": 1680.0,
+          "localStartFrame": 78,
+          "localEndFrame": 101,
+          "startFrame": 1633,
+          "endFrame": 1656
+        },
+        {
+          "word": "å",
+          "spoken": "å",
+          "startMs": 1680.0,
+          "endMs": 1900.0,
+          "localStartFrame": 101,
+          "localEndFrame": 114,
+          "startFrame": 1656,
+          "endFrame": 1669
+        },
+        {
+          "word": "vite,",
+          "spoken": "vite,",
+          "startMs": 1900.0,
+          "endMs": 2120.0,
+          "localStartFrame": 114,
+          "localEndFrame": 127,
+          "startFrame": 1669,
+          "endFrame": 1682
+        },
+        {
+          "word": "fordi",
+          "spoken": "fordi",
+          "startMs": 2420.0,
+          "endMs": 2660.0,
+          "localStartFrame": 145,
+          "localEndFrame": 160,
+          "startFrame": 1700,
+          "endFrame": 1715
+        },
+        {
+          "word": "dokumentavgiften",
+          "spoken": "dokumentavgiften",
+          "startMs": 2660.0,
+          "endMs": 3660.0,
+          "localStartFrame": 160,
+          "localEndFrame": 220,
+          "startFrame": 1715,
+          "endFrame": 1775
+        },
+        {
+          "word": "spiser",
+          "spoken": "spiser",
+          "startMs": 3660.0,
+          "endMs": 4080.0,
+          "localStartFrame": 220,
+          "localEndFrame": 245,
+          "startFrame": 1775,
+          "endFrame": 1800
+        },
+        {
+          "word": "direkte",
+          "spoken": "direkte",
+          "startMs": 4080.0,
+          "endMs": 4740.0,
+          "localStartFrame": 245,
+          "localEndFrame": 284,
+          "startFrame": 1800,
+          "endFrame": 1839
+        },
+        {
+          "word": "av",
+          "spoken": "av",
+          "startMs": 4740.0,
+          "endMs": 5000.0,
+          "localStartFrame": 284,
+          "localEndFrame": 300,
+          "startFrame": 1839,
+          "endFrame": 1855
+        },
+        {
+          "word": "kjøperens",
+          "spoken": "kjøperens",
+          "startMs": 5000.0,
+          "endMs": 5500.0,
+          "localStartFrame": 300,
+          "localEndFrame": 330,
+          "startFrame": 1855,
+          "endFrame": 1885
+        },
+        {
+          "word": "maksbud.",
+          "spoken": "maksbud.",
+          "startMs": 5500.0,
+          "endMs": 5980.0,
+          "localStartFrame": 330,
+          "localEndFrame": 359,
+          "startFrame": 1885,
+          "endFrame": 1914
+        }
+      ]
+    },
+    {
+      "id": "dok-7-calculator",
+      "index": 6,
+      "sceneNumber": 7,
+      "title": "Kalkulator — Utforsk alle boligkostnader gratis på vurderboligen.no",
+      "startFrame": 1936,
+      "durationFrames": 297,
+      "endFrame": 2233,
+      "voFile": "audio/dokumentavgift/vo/scene-7.wav",
+      "voLeadInFrames": 0,
+      "voStartFrame": 1936,
+      "voDurationSec": 4.444,
+      "voDurationFrames": 267,
+      "text": "Utforsk alle boligkostnader gratis på vurderboligen.no.",
+      "words": [
+        {
+          "word": "Utforsk",
+          "spoken": "Utforsk",
+          "startMs": 250.0,
+          "endMs": 850.0,
+          "localStartFrame": 15,
+          "localEndFrame": 51,
+          "startFrame": 1951,
+          "endFrame": 1987
+        },
+        {
+          "word": "alle",
+          "spoken": "alle",
+          "startMs": 850.0,
+          "endMs": 1090.0,
+          "localStartFrame": 51,
+          "localEndFrame": 65,
+          "startFrame": 1987,
+          "endFrame": 2001
+        },
+        {
+          "word": "boligkostnader",
+          "spoken": "boligkostnader",
+          "startMs": 1090.0,
+          "endMs": 1870.0,
+          "localStartFrame": 65,
+          "localEndFrame": 112,
+          "startFrame": 2001,
+          "endFrame": 2048
+        },
+        {
+          "word": "gratis",
+          "spoken": "gratis",
+          "startMs": 1870.0,
+          "endMs": 2550.0,
+          "localStartFrame": 112,
+          "localEndFrame": 153,
+          "startFrame": 2048,
+          "endFrame": 2089
+        },
+        {
+          "word": "på",
+          "spoken": "på",
+          "startMs": 2550.0,
+          "endMs": 2810.0,
+          "localStartFrame": 153,
+          "localEndFrame": 169,
+          "startFrame": 2089,
+          "endFrame": 2105
+        },
+        {
+          "word": "vurderboligen.no.",
+          "spoken": "vurderboligen.no.",
+          "startMs": 2810.0,
+          "endMs": 4330.0,
+          "localStartFrame": 169,
+          "localEndFrame": 260,
+          "startFrame": 2105,
+          "endFrame": 2196
+        }
+      ]
+    },
+    {
+      "id": "dok-8-endcard",
+      "index": 7,
+      "sceneNumber": 8,
+      "title": "CTA — VurderBoligen.no Editorial End Card",
+      "startFrame": 2233,
+      "durationFrames": 120,
+      "endFrame": 2353,
+      "voFile": "audio/dokumentavgift/vo/scene-8.wav",
+      "voLeadInFrames": 0,
+      "voStartFrame": 2233,
+      "voDurationSec": 0.0,
+      "voDurationFrames": 0,
+      "text": "",
+      "words": []
+    }
+  ],
+  "sfxCues": [
+    {
+      "file": "audio/dokumentavgift/sfx/impact-thud.wav",
+      "frame": 82,
+      "volume": 0.54,
+      "label": "Selveier 125k monolith land"
+    },
+    {
+      "file": "audio/dokumentavgift/sfx/pop.wav",
+      "frame": 314,
+      "volume": 0.42,
+      "label": "Borettslag 0 kr medallion land"
+    },
+    {
+      "file": "audio/dokumentavgift/sfx/whoosh-fast.wav",
+      "frame": 434,
+      "volume": 0.46,
+      "label": "Whip to Skjøte dossier"
+    },
+    {
+      "file": "audio/dokumentavgift/sfx/brass-stamp.wav",
+      "frame": 496,
+      "volume": 0.62,
+      "label": "Brass Dokumentavgift seal stamp"
+    },
+    {
+      "file": "audio/dokumentavgift/sfx/whoosh-fast.wav",
+      "frame": 598,
+      "volume": 0.46,
+      "label": "Zoom to Selveier 5M formula"
+    },
+    {
+      "file": "audio/dokumentavgift/sfx/pop.wav",
+      "frame": 712,
+      "volume": 0.36,
+      "label": "5 mill. kr plinth settle"
+    },
+    {
+      "file": "audio/dokumentavgift/sfx/slice.wav",
+      "frame": 832,
+      "volume": 0.48,
+      "label": "2.5% caliper lock"
+    },
+    {
+      "file": "audio/dokumentavgift/sfx/tick.wav",
+      "frame": 854,
+      "volume": 0.24,
+      "label": "Formula calculation tick"
+    },
+    {
+      "file": "audio/dokumentavgift/sfx/tick.wav",
+      "frame": 890,
+      "volume": 0.24,
+      "label": "Formula calculation tick"
+    },
+    {
+      "file": "audio/dokumentavgift/sfx/tick.wav",
+      "frame": 926,
+      "volume": 0.24,
+      "label": "Formula calculation tick"
+    },
+    {
+      "file": "audio/dokumentavgift/sfx/tick.wav",
+      "frame": 962,
+      "volume": 0.24,
+      "label": "Formula calculation tick"
+    },
+    {
+      "file": "audio/dokumentavgift/sfx/whoosh-fast.wav",
+      "frame": 1037,
+      "volume": 0.46,
+      "label": "Cut to stacked cost block"
+    },
+    {
+      "file": "audio/dokumentavgift/sfx/impact-thud.wav",
+      "frame": 1125,
+      "volume": 0.54,
+      "label": "+125 000 kr block slams on top"
+    },
+    {
+      "file": "audio/dokumentavgift/sfx/alert-buzz.wav",
+      "frame": 1183,
+      "volume": 0.4,
+      "label": "On top of purchase price alert"
+    },
+    {
+      "file": "audio/dokumentavgift/sfx/whoosh-fast.wav",
+      "frame": 1285,
+      "volume": 0.46,
+      "label": "Cut to 125k vs 0 kr bars"
+    },
+    {
+      "file": "audio/dokumentavgift/sfx/pop.wav",
+      "frame": 1355,
+      "volume": 0.38,
+      "label": "Borettslag wafer reveal"
+    },
+    {
+      "file": "audio/dokumentavgift/sfx/ui-tap.wav",
+      "frame": 1479,
+      "volume": 0.48,
+      "label": "0 kr emerald confirmation"
+    },
+    {
+      "file": "audio/dokumentavgift/sfx/whoosh-fast.wav",
+      "frame": 1549,
+      "volume": 0.48,
+      "label": "Push to buyer max-bid beam"
+    },
+    {
+      "file": "audio/dokumentavgift/sfx/slice.wav",
+      "frame": 1715,
+      "volume": 0.5,
+      "label": "Laser slices max budget beam"
+    },
+    {
+      "file": "audio/dokumentavgift/sfx/alert-buzz.wav",
+      "frame": 1775,
+      "volume": 0.4,
+      "label": "Direct max-bid reduction alert"
+    },
+    {
+      "file": "audio/dokumentavgift/sfx/impact-thud.wav",
+      "frame": 1820,
+      "volume": 0.48,
+      "label": "125k slice detaches"
+    },
+    {
+      "file": "audio/dokumentavgift/sfx/whoosh-fast.wav",
+      "frame": 1930,
+      "volume": 0.48,
+      "label": "Rise 3D smartphone"
+    },
+    {
+      "file": "audio/dokumentavgift/sfx/ui-tap.wav",
+      "frame": 2131,
+      "volume": 0.54,
+      "label": "Tap calculator CTA"
+    },
+    {
+      "file": "audio/dokumentavgift/sfx/riser-clean.wav",
+      "frame": 2152,
+      "volume": 0.42,
+      "label": "End card riser"
+    },
+    {
+      "file": "audio/dokumentavgift/sfx/ui-tap.wav",
+      "frame": 2261,
+      "volume": 0.44,
+      "label": "End card resolve chime"
+    }
+  ]
+}

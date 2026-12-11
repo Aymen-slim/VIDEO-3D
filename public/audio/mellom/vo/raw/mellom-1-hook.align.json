@@ -1,0 +1,137 @@
+[
+  {
+    "word": "Vurderer",
+    "startMs": 0.0,
+    "endMs": 428.6
+  },
+  {
+    "word": "du",
+    "startMs": 500.0,
+    "endMs": 642.9
+  },
+  {
+    "word": "å",
+    "startMs": 714.3,
+    "endMs": 785.7
+  },
+  {
+    "word": "kjøpe",
+    "startMs": 821.4,
+    "endMs": 1071.4
+  },
+  {
+    "word": "ny",
+    "startMs": 1214.3,
+    "endMs": 1357.1
+  },
+  {
+    "word": "bolig",
+    "startMs": 1500.0,
+    "endMs": 1785.7
+  },
+  {
+    "word": "før",
+    "startMs": 1928.6,
+    "endMs": 2142.9
+  },
+  {
+    "word": "du",
+    "startMs": 2178.6,
+    "endMs": 2214.3
+  },
+  {
+    "word": "har",
+    "startMs": 2285.7,
+    "endMs": 2357.1
+  },
+  {
+    "word": "solgt",
+    "startMs": 2428.6,
+    "endMs": 2571.4
+  },
+  {
+    "word": "den",
+    "startMs": 2642.9,
+    "endMs": 2714.3
+  },
+  {
+    "word": "gamle?",
+    "startMs": 2785.7,
+    "endMs": 3321.4
+  },
+  {
+    "word": "Her",
+    "startMs": 3571.4,
+    "endMs": 3785.7
+  },
+  {
+    "word": "er",
+    "startMs": 3857.1,
+    "endMs": 3928.6
+  },
+  {
+    "word": "hva",
+    "startMs": 3964.3,
+    "endMs": 4142.9
+  },
+  {
+    "word": "tre",
+    "startMs": 4285.7,
+    "endMs": 4428.6
+  },
+  {
+    "word": "måneder",
+    "startMs": 4500.0,
+    "endMs": 4857.1
+  },
+  {
+    "word": "med",
+    "startMs": 4928.6,
+    "endMs": 5071.4
+  },
+  {
+    "word": "mellomfinansiering",
+    "startMs": 5107.1,
+    "endMs": 5928.6
+  },
+  {
+    "word": "faktisk",
+    "startMs": 6142.9,
+    "endMs": 6571.4
+  },
+  {
+    "word": "koster",
+    "startMs": 6642.9,
+    "endMs": 6928.6
+  },
+  {
+    "word": "deg",
+    "startMs": 7035.7,
+    "endMs": 7142.9
+  },
+  {
+    "word": "i",
+    "startMs": 7214.3,
+    "endMs": 7357.1
+  },
+  {
+    "word": "to",
+    "startMs": 7392.9,
+    "endMs": 7428.6
+  },
+  {
+    "word": "tusen",
+    "startMs": 7500.0,
+    "endMs": 7750.0
+  },
+  {
+    "word": "og",
+    "startMs": 7785.7,
+    "endMs": 7857.1
+  },
+  {
+    "word": "tjueseks.",
+    "startMs": 7892.9,
+    "endMs": 8642.9
+  }
+]

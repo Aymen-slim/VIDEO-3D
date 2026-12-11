@@ -1,0 +1,1094 @@
+{
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "totalFrames": 2195,
+  "totalDurationSec": 36.583,
+  "voice": "elevenlabs:VID-16_mellomfinansiering__VO.mp3:1.00x",
+  "bgmFile": "audio/mellom16/bgm-editorial.wav",
+  "scenes": [
+    {
+      "id": "m16-1-hook",
+      "index": 0,
+      "sceneNumber": 1,
+      "title": "Hook — Kjøpe ny bolig før du har solgt den gamle?",
+      "startFrame": 0,
+      "durationFrames": 219,
+      "endFrame": 219,
+      "voFile": "audio/mellom16/vo/scene-1.wav",
+      "voLeadInFrames": 0,
+      "voStartFrame": 0,
+      "voDurationSec": 3.65,
+      "voDurationFrames": 219,
+      "text": "Vurderer du å kjøpe ny bolig før du har solgt den gamle?",
+      "words": [
+        {
+          "word": "Vurderer",
+          "spoken": "Vurderer",
+          "startMs": 0.0,
+          "endMs": 440.0,
+          "localStartFrame": 0,
+          "localEndFrame": 26,
+          "startFrame": 0,
+          "endFrame": 26
+        },
+        {
+          "word": "du",
+          "spoken": "du",
+          "startMs": 440.0,
+          "endMs": 600.0,
+          "localStartFrame": 26,
+          "localEndFrame": 36,
+          "startFrame": 26,
+          "endFrame": 36
+        },
+        {
+          "word": "å",
+          "spoken": "å",
+          "startMs": 600.0,
+          "endMs": 780.0,
+          "localStartFrame": 36,
+          "localEndFrame": 47,
+          "startFrame": 36,
+          "endFrame": 47
+        },
+        {
+          "word": "kjøpe",
+          "spoken": "kjøpe",
+          "startMs": 780.0,
+          "endMs": 1180.0,
+          "localStartFrame": 47,
+          "localEndFrame": 71,
+          "startFrame": 47,
+          "endFrame": 71
+        },
+        {
+          "word": "ny",
+          "spoken": "ny",
+          "startMs": 1180.0,
+          "endMs": 1420.0,
+          "localStartFrame": 71,
+          "localEndFrame": 85,
+          "startFrame": 71,
+          "endFrame": 85
+        },
+        {
+          "word": "bolig",
+          "spoken": "bolig",
+          "startMs": 1420.0,
+          "endMs": 1860.0,
+          "localStartFrame": 85,
+          "localEndFrame": 112,
+          "startFrame": 85,
+          "endFrame": 112
+        },
+        {
+          "word": "før",
+          "spoken": "før",
+          "startMs": 1860.0,
+          "endMs": 2260.0,
+          "localStartFrame": 112,
+          "localEndFrame": 136,
+          "startFrame": 112,
+          "endFrame": 136
+        },
+        {
+          "word": "du",
+          "spoken": "du",
+          "startMs": 2260.0,
+          "endMs": 2400.0,
+          "localStartFrame": 136,
+          "localEndFrame": 144,
+          "startFrame": 136,
+          "endFrame": 144
+        },
+        {
+          "word": "har",
+          "spoken": "har",
+          "startMs": 2400.0,
+          "endMs": 2520.0,
+          "localStartFrame": 144,
+          "localEndFrame": 151,
+          "startFrame": 144,
+          "endFrame": 151
+        },
+        {
+          "word": "solgt",
+          "spoken": "solgt",
+          "startMs": 2520.0,
+          "endMs": 2840.0,
+          "localStartFrame": 151,
+          "localEndFrame": 170,
+          "startFrame": 151,
+          "endFrame": 170
+        },
+        {
+          "word": "den",
+          "spoken": "den",
+          "startMs": 2840.0,
+          "endMs": 2960.0,
+          "localStartFrame": 170,
+          "localEndFrame": 178,
+          "startFrame": 170,
+          "endFrame": 178
+        },
+        {
+          "word": "gamle?",
+          "spoken": "gamle?",
+          "startMs": 2960.0,
+          "endMs": 3260.0,
+          "localStartFrame": 178,
+          "localEndFrame": 196,
+          "startFrame": 178,
+          "endFrame": 196
+        }
+      ]
+    },
+    {
+      "id": "m16-2-warning",
+      "index": 1,
+      "sceneNumber": 2,
+      "title": "Regn nøye — Mellomfinansiering først",
+      "startFrame": 219,
+      "durationFrames": 204,
+      "endFrame": 423,
+      "voFile": "audio/mellom16/vo/scene-2.wav",
+      "voLeadInFrames": 0,
+      "voStartFrame": 219,
+      "voDurationSec": 3.4,
+      "voDurationFrames": 204,
+      "text": "Da må du regne nøye på mellomfinansiering først.",
+      "words": [
+        {
+          "word": "Da",
+          "spoken": "Da",
+          "startMs": 230.0,
+          "endMs": 450.0,
+          "localStartFrame": 14,
+          "localEndFrame": 27,
+          "startFrame": 233,
+          "endFrame": 246
+        },
+        {
+          "word": "må",
+          "spoken": "må",
+          "startMs": 450.0,
+          "endMs": 550.0,
+          "localStartFrame": 27,
+          "localEndFrame": 33,
+          "startFrame": 246,
+          "endFrame": 252
+        },
+        {
+          "word": "du",
+          "spoken": "du",
+          "startMs": 550.0,
+          "endMs": 650.0,
+          "localStartFrame": 33,
+          "localEndFrame": 39,
+          "startFrame": 252,
+          "endFrame": 258
+        },
+        {
+          "word": "regne",
+          "spoken": "regne",
+          "startMs": 650.0,
+          "endMs": 910.0,
+          "localStartFrame": 39,
+          "localEndFrame": 55,
+          "startFrame": 258,
+          "endFrame": 274
+        },
+        {
+          "word": "nøye",
+          "spoken": "nøye",
+          "startMs": 910.0,
+          "endMs": 1450.0,
+          "localStartFrame": 55,
+          "localEndFrame": 87,
+          "startFrame": 274,
+          "endFrame": 306
+        },
+        {
+          "word": "på",
+          "spoken": "på",
+          "startMs": 1450.0,
+          "endMs": 1630.0,
+          "localStartFrame": 87,
+          "localEndFrame": 98,
+          "startFrame": 306,
+          "endFrame": 317
+        },
+        {
+          "word": "mellomfinansiering",
+          "spoken": "mellomfinansiering",
+          "startMs": 1630.0,
+          "endMs": 2650.0,
+          "localStartFrame": 98,
+          "localEndFrame": 159,
+          "startFrame": 317,
+          "endFrame": 378
+        },
+        {
+          "word": "først.",
+          "spoken": "først.",
+          "startMs": 2650.0,
+          "endMs": 3130.0,
+          "localStartFrame": 159,
+          "localEndFrame": 188,
+          "startFrame": 378,
+          "endFrame": 407
+        }
+      ]
+    },
+    {
+      "id": "m16-3-salgstid",
+      "index": 2,
+      "sceneNumber": 3,
+      "title": "Omsetningstid — 55 dager i snitt i Norge",
+      "startFrame": 423,
+      "durationFrames": 226,
+      "endFrame": 649,
+      "voFile": "audio/mellom16/vo/scene-3.wav",
+      "voLeadInFrames": 0,
+      "voStartFrame": 423,
+      "voDurationSec": 3.77,
+      "voDurationFrames": 226,
+      "text": "I dag tar det i snitt 55 dager å selge bolig i Norge,",
+      "words": [
+        {
+          "word": "I",
+          "spoken": "I",
+          "startMs": 250.0,
+          "endMs": 370.0,
+          "localStartFrame": 15,
+          "localEndFrame": 22,
+          "startFrame": 438,
+          "endFrame": 445
+        },
+        {
+          "word": "dag",
+          "spoken": "dag",
+          "startMs": 370.0,
+          "endMs": 530.0,
+          "localStartFrame": 22,
+          "localEndFrame": 32,
+          "startFrame": 445,
+          "endFrame": 455
+        },
+        {
+          "word": "tar",
+          "spoken": "tar",
+          "startMs": 530.0,
+          "endMs": 790.0,
+          "localStartFrame": 32,
+          "localEndFrame": 47,
+          "startFrame": 455,
+          "endFrame": 470
+        },
+        {
+          "word": "det",
+          "spoken": "det",
+          "startMs": 790.0,
+          "endMs": 890.0,
+          "localStartFrame": 47,
+          "localEndFrame": 53,
+          "startFrame": 470,
+          "endFrame": 476
+        },
+        {
+          "word": "i",
+          "spoken": "i",
+          "startMs": 890.0,
+          "endMs": 970.0,
+          "localStartFrame": 53,
+          "localEndFrame": 58,
+          "startFrame": 476,
+          "endFrame": 481
+        },
+        {
+          "word": "snitt",
+          "spoken": "snitt",
+          "startMs": 970.0,
+          "endMs": 1250.0,
+          "localStartFrame": 58,
+          "localEndFrame": 75,
+          "startFrame": 481,
+          "endFrame": 498
+        },
+        {
+          "word": "55 dager",
+          "spoken": "55 dager",
+          "startMs": 1250.0,
+          "endMs": 2350.0,
+          "localStartFrame": 75,
+          "localEndFrame": 141,
+          "startFrame": 498,
+          "endFrame": 564
+        },
+        {
+          "word": "å",
+          "spoken": "å",
+          "startMs": 2350.0,
+          "endMs": 2570.0,
+          "localStartFrame": 141,
+          "localEndFrame": 154,
+          "startFrame": 564,
+          "endFrame": 577
+        },
+        {
+          "word": "selge",
+          "spoken": "selge",
+          "startMs": 2570.0,
+          "endMs": 2830.0,
+          "localStartFrame": 154,
+          "localEndFrame": 170,
+          "startFrame": 577,
+          "endFrame": 593
+        },
+        {
+          "word": "bolig",
+          "spoken": "bolig",
+          "startMs": 2830.0,
+          "endMs": 3150.0,
+          "localStartFrame": 170,
+          "localEndFrame": 189,
+          "startFrame": 593,
+          "endFrame": 612
+        },
+        {
+          "word": "i",
+          "spoken": "i",
+          "startMs": 3150.0,
+          "endMs": 3270.0,
+          "localStartFrame": 189,
+          "localEndFrame": 196,
+          "startFrame": 612,
+          "endFrame": 619
+        },
+        {
+          "word": "Norge,",
+          "spoken": "Norge,",
+          "startMs": 3270.0,
+          "endMs": 3510.0,
+          "localStartFrame": 196,
+          "localEndFrame": 211,
+          "startFrame": 619,
+          "endFrame": 634
+        }
+      ]
+    },
+    {
+      "id": "m16-4-two-loans",
+      "index": 3,
+      "sceneNumber": 4,
+      "title": "To lån samtidig — 4,5 % styringsrente",
+      "startFrame": 649,
+      "durationFrames": 344,
+      "endFrame": 993,
+      "voFile": "audio/mellom16/vo/scene-4.wav",
+      "voLeadInFrames": 0,
+      "voStartFrame": 649,
+      "voDurationSec": 5.74,
+      "voDurationFrames": 344,
+      "text": "og med en styringsrente på 4,5 %, er det dyrt å sitte på to lån samtidig.",
+      "words": [
+        {
+          "word": "og",
+          "spoken": "og",
+          "startMs": 160.0,
+          "endMs": 260.0,
+          "localStartFrame": 10,
+          "localEndFrame": 16,
+          "startFrame": 659,
+          "endFrame": 665
+        },
+        {
+          "word": "med",
+          "spoken": "med",
+          "startMs": 260.0,
+          "endMs": 360.0,
+          "localStartFrame": 16,
+          "localEndFrame": 22,
+          "startFrame": 665,
+          "endFrame": 671
+        },
+        {
+          "word": "en",
+          "spoken": "en",
+          "startMs": 360.0,
+          "endMs": 460.0,
+          "localStartFrame": 22,
+          "localEndFrame": 28,
+          "startFrame": 671,
+          "endFrame": 677
+        },
+        {
+          "word": "styringsrente",
+          "spoken": "styringsrente",
+          "startMs": 460.0,
+          "endMs": 1140.0,
+          "localStartFrame": 28,
+          "localEndFrame": 68,
+          "startFrame": 677,
+          "endFrame": 717
+        },
+        {
+          "word": "på",
+          "spoken": "på",
+          "startMs": 1140.0,
+          "endMs": 1400.0,
+          "localStartFrame": 68,
+          "localEndFrame": 84,
+          "startFrame": 717,
+          "endFrame": 733
+        },
+        {
+          "word": "4,5 %,",
+          "spoken": "4,5 %,",
+          "startMs": 1400.0,
+          "endMs": 2740.0,
+          "localStartFrame": 84,
+          "localEndFrame": 164,
+          "startFrame": 733,
+          "endFrame": 813
+        },
+        {
+          "word": "er",
+          "spoken": "er",
+          "startMs": 2740.0,
+          "endMs": 3200.0,
+          "localStartFrame": 164,
+          "localEndFrame": 192,
+          "startFrame": 813,
+          "endFrame": 841
+        },
+        {
+          "word": "det",
+          "spoken": "det",
+          "startMs": 3200.0,
+          "endMs": 3280.0,
+          "localStartFrame": 192,
+          "localEndFrame": 197,
+          "startFrame": 841,
+          "endFrame": 846
+        },
+        {
+          "word": "dyrt",
+          "spoken": "dyrt",
+          "startMs": 3280.0,
+          "endMs": 3860.0,
+          "localStartFrame": 197,
+          "localEndFrame": 232,
+          "startFrame": 846,
+          "endFrame": 881
+        },
+        {
+          "word": "å",
+          "spoken": "å",
+          "startMs": 3860.0,
+          "endMs": 3960.0,
+          "localStartFrame": 232,
+          "localEndFrame": 238,
+          "startFrame": 881,
+          "endFrame": 887
+        },
+        {
+          "word": "sitte",
+          "spoken": "sitte",
+          "startMs": 3960.0,
+          "endMs": 4180.0,
+          "localStartFrame": 238,
+          "localEndFrame": 251,
+          "startFrame": 887,
+          "endFrame": 900
+        },
+        {
+          "word": "på",
+          "spoken": "på",
+          "startMs": 4180.0,
+          "endMs": 4360.0,
+          "localStartFrame": 251,
+          "localEndFrame": 262,
+          "startFrame": 900,
+          "endFrame": 911
+        },
+        {
+          "word": "to lån",
+          "spoken": "to lån",
+          "startMs": 4360.0,
+          "endMs": 4920.0,
+          "localStartFrame": 262,
+          "localEndFrame": 295,
+          "startFrame": 911,
+          "endFrame": 944
+        },
+        {
+          "word": "samtidig.",
+          "spoken": "samtidig.",
+          "startMs": 4920.0,
+          "endMs": 5440.0,
+          "localStartFrame": 295,
+          "localEndFrame": 326,
+          "startFrame": 944,
+          "endFrame": 975
+        }
+      ]
+    },
+    {
+      "id": "m16-5-stress-test",
+      "index": 4,
+      "sceneNumber": 5,
+      "title": "Stresstest — Doble boligkostnader i 3–6 måneder",
+      "startFrame": 993,
+      "durationFrames": 452,
+      "endFrame": 1445,
+      "voFile": "audio/mellom16/vo/scene-5.wav",
+      "voLeadInFrames": 0,
+      "voStartFrame": 993,
+      "voDurationSec": 7.54,
+      "voDurationFrames": 452,
+      "text": "Spørsmålet er enkelt. Tåler økonomien din doble boligkostnader i 3 til 6 måneder hvis salget drar ut?",
+      "words": [
+        {
+          "word": "Spørsmålet",
+          "spoken": "Spørsmålet",
+          "startMs": 260.0,
+          "endMs": 800.0,
+          "localStartFrame": 16,
+          "localEndFrame": 48,
+          "startFrame": 1009,
+          "endFrame": 1041
+        },
+        {
+          "word": "er",
+          "spoken": "er",
+          "startMs": 800.0,
+          "endMs": 1100.0,
+          "localStartFrame": 48,
+          "localEndFrame": 66,
+          "startFrame": 1041,
+          "endFrame": 1059
+        },
+        {
+          "word": "enkelt.",
+          "spoken": "enkelt.",
+          "startMs": 1100.0,
+          "endMs": 1590.0,
+          "localStartFrame": 66,
+          "localEndFrame": 95,
+          "startFrame": 1059,
+          "endFrame": 1088
+        },
+        {
+          "word": "Tåler",
+          "spoken": "Tåler",
+          "startMs": 2100.0,
+          "endMs": 2560.0,
+          "localStartFrame": 126,
+          "localEndFrame": 154,
+          "startFrame": 1119,
+          "endFrame": 1147
+        },
+        {
+          "word": "økonomien",
+          "spoken": "økonomien",
+          "startMs": 2560.0,
+          "endMs": 3100.0,
+          "localStartFrame": 154,
+          "localEndFrame": 186,
+          "startFrame": 1147,
+          "endFrame": 1179
+        },
+        {
+          "word": "din",
+          "spoken": "din",
+          "startMs": 3100.0,
+          "endMs": 3260.0,
+          "localStartFrame": 186,
+          "localEndFrame": 196,
+          "startFrame": 1179,
+          "endFrame": 1189
+        },
+        {
+          "word": "doble",
+          "spoken": "doble",
+          "startMs": 3260.0,
+          "endMs": 3820.0,
+          "localStartFrame": 196,
+          "localEndFrame": 229,
+          "startFrame": 1189,
+          "endFrame": 1222
+        },
+        {
+          "word": "boligkostnader",
+          "spoken": "boligkostnader",
+          "startMs": 3820.0,
+          "endMs": 4620.0,
+          "localStartFrame": 229,
+          "localEndFrame": 277,
+          "startFrame": 1222,
+          "endFrame": 1270
+        },
+        {
+          "word": "i",
+          "spoken": "i",
+          "startMs": 4620.0,
+          "endMs": 4920.0,
+          "localStartFrame": 277,
+          "localEndFrame": 295,
+          "startFrame": 1270,
+          "endFrame": 1288
+        },
+        {
+          "word": "3–6 måneder",
+          "spoken": "3–6 måneder",
+          "startMs": 4920.0,
+          "endMs": 6160.0,
+          "localStartFrame": 295,
+          "localEndFrame": 370,
+          "startFrame": 1288,
+          "endFrame": 1363
+        },
+        {
+          "word": "hvis",
+          "spoken": "hvis",
+          "startMs": 6160.0,
+          "endMs": 6400.0,
+          "localStartFrame": 370,
+          "localEndFrame": 384,
+          "startFrame": 1363,
+          "endFrame": 1377
+        },
+        {
+          "word": "salget",
+          "spoken": "salget",
+          "startMs": 6400.0,
+          "endMs": 6780.0,
+          "localStartFrame": 384,
+          "localEndFrame": 407,
+          "startFrame": 1377,
+          "endFrame": 1400
+        },
+        {
+          "word": "drar",
+          "spoken": "drar",
+          "startMs": 6780.0,
+          "endMs": 6980.0,
+          "localStartFrame": 407,
+          "localEndFrame": 419,
+          "startFrame": 1400,
+          "endFrame": 1412
+        },
+        {
+          "word": "ut?",
+          "spoken": "ut?",
+          "startMs": 6980.0,
+          "endMs": 7220.0,
+          "localStartFrame": 419,
+          "localEndFrame": 433,
+          "startFrame": 1412,
+          "endFrame": 1426
+        }
+      ]
+    },
+    {
+      "id": "m16-6-plan-smart",
+      "index": 5,
+      "sceneNumber": 6,
+      "title": "Planlegg smart — Overtakelsesdato & boligverdi først",
+      "startFrame": 1445,
+      "durationFrames": 332,
+      "endFrame": 1777,
+      "voFile": "audio/mellom16/vo/scene-6.wav",
+      "voLeadInFrames": 0,
+      "voStartFrame": 1445,
+      "voDurationSec": 5.54,
+      "voDurationFrames": 332,
+      "text": "Planlegg overtakelsesdatoen smart, og skaff oversikt over boligens verdi først.",
+      "words": [
+        {
+          "word": "Planlegg",
+          "spoken": "Planlegg",
+          "startMs": 240.0,
+          "endMs": 640.0,
+          "localStartFrame": 14,
+          "localEndFrame": 38,
+          "startFrame": 1459,
+          "endFrame": 1483
+        },
+        {
+          "word": "overtakelsesdatoen",
+          "spoken": "overtakelsesdatoen",
+          "startMs": 640.0,
+          "endMs": 1840.0,
+          "localStartFrame": 38,
+          "localEndFrame": 110,
+          "startFrame": 1483,
+          "endFrame": 1555
+        },
+        {
+          "word": "smart,",
+          "spoken": "smart,",
+          "startMs": 1840.0,
+          "endMs": 2340.0,
+          "localStartFrame": 110,
+          "localEndFrame": 140,
+          "startFrame": 1555,
+          "endFrame": 1585
+        },
+        {
+          "word": "og",
+          "spoken": "og",
+          "startMs": 2340.0,
+          "endMs": 2800.0,
+          "localStartFrame": 140,
+          "localEndFrame": 168,
+          "startFrame": 1585,
+          "endFrame": 1613
+        },
+        {
+          "word": "skaff",
+          "spoken": "skaff",
+          "startMs": 2800.0,
+          "endMs": 3060.0,
+          "localStartFrame": 168,
+          "localEndFrame": 184,
+          "startFrame": 1613,
+          "endFrame": 1629
+        },
+        {
+          "word": "oversikt",
+          "spoken": "oversikt",
+          "startMs": 3060.0,
+          "endMs": 3680.0,
+          "localStartFrame": 184,
+          "localEndFrame": 221,
+          "startFrame": 1629,
+          "endFrame": 1666
+        },
+        {
+          "word": "over",
+          "spoken": "over",
+          "startMs": 3680.0,
+          "endMs": 3880.0,
+          "localStartFrame": 221,
+          "localEndFrame": 233,
+          "startFrame": 1666,
+          "endFrame": 1678
+        },
+        {
+          "word": "boligens",
+          "spoken": "boligens",
+          "startMs": 3880.0,
+          "endMs": 4420.0,
+          "localStartFrame": 233,
+          "localEndFrame": 265,
+          "startFrame": 1678,
+          "endFrame": 1710
+        },
+        {
+          "word": "verdi",
+          "spoken": "verdi",
+          "startMs": 4420.0,
+          "endMs": 4740.0,
+          "localStartFrame": 265,
+          "localEndFrame": 284,
+          "startFrame": 1710,
+          "endFrame": 1729
+        },
+        {
+          "word": "først.",
+          "spoken": "først.",
+          "startMs": 4740.0,
+          "endMs": 5300.0,
+          "localStartFrame": 284,
+          "localEndFrame": 318,
+          "startFrame": 1729,
+          "endFrame": 1763
+        }
+      ]
+    },
+    {
+      "id": "m16-7-calculator",
+      "index": 6,
+      "sceneNumber": 7,
+      "title": "Kalkulator — Test boligkalkulatorene gratis på vurderboligen.no",
+      "startFrame": 1777,
+      "durationFrames": 298,
+      "endFrame": 2075,
+      "voFile": "audio/mellom16/vo/scene-7.wav",
+      "voLeadInFrames": 0,
+      "voStartFrame": 1777,
+      "voDurationSec": 4.424,
+      "voDurationFrames": 265,
+      "text": "Test boligkalkulatorene våre gratis på vurderboligen.no.",
+      "words": [
+        {
+          "word": "Test",
+          "spoken": "Test",
+          "startMs": 180.0,
+          "endMs": 440.0,
+          "localStartFrame": 11,
+          "localEndFrame": 26,
+          "startFrame": 1788,
+          "endFrame": 1803
+        },
+        {
+          "word": "boligkalkulatorene",
+          "spoken": "boligkalkulatorene",
+          "startMs": 440.0,
+          "endMs": 1480.0,
+          "localStartFrame": 26,
+          "localEndFrame": 89,
+          "startFrame": 1803,
+          "endFrame": 1866
+        },
+        {
+          "word": "våre",
+          "spoken": "våre",
+          "startMs": 1480.0,
+          "endMs": 1720.0,
+          "localStartFrame": 89,
+          "localEndFrame": 103,
+          "startFrame": 1866,
+          "endFrame": 1880
+        },
+        {
+          "word": "gratis",
+          "spoken": "gratis",
+          "startMs": 1720.0,
+          "endMs": 2380.0,
+          "localStartFrame": 103,
+          "localEndFrame": 143,
+          "startFrame": 1880,
+          "endFrame": 1920
+        },
+        {
+          "word": "på",
+          "spoken": "på",
+          "startMs": 2380.0,
+          "endMs": 2620.0,
+          "localStartFrame": 143,
+          "localEndFrame": 157,
+          "startFrame": 1920,
+          "endFrame": 1934
+        },
+        {
+          "word": "vurderboligen.no.",
+          "spoken": "vurderboligen.no.",
+          "startMs": 2620.0,
+          "endMs": 4240.0,
+          "localStartFrame": 157,
+          "localEndFrame": 254,
+          "startFrame": 1934,
+          "endFrame": 2031
+        }
+      ]
+    },
+    {
+      "id": "m16-8-endcard",
+      "index": 7,
+      "sceneNumber": 8,
+      "title": "CTA — VurderBoligen.no Editorial End Card",
+      "startFrame": 2075,
+      "durationFrames": 120,
+      "endFrame": 2195,
+      "voFile": "audio/mellom16/vo/scene-8.wav",
+      "voLeadInFrames": 0,
+      "voStartFrame": 2075,
+      "voDurationSec": 0.0,
+      "voDurationFrames": 0,
+      "text": "",
+      "words": []
+    }
+  ],
+  "sfxCues": [
+    {
+      "file": "audio/mellom16/sfx/pop.wav",
+      "frame": 56,
+      "volume": 0.4,
+      "label": "New home reveal"
+    },
+    {
+      "file": "audio/mellom16/sfx/impact-thud.wav",
+      "frame": 132,
+      "volume": 0.52,
+      "label": "Brass bridge lock"
+    },
+    {
+      "file": "audio/mellom16/sfx/whoosh-fast.wav",
+      "frame": 213,
+      "volume": 0.46,
+      "label": "Cut to bridge loan dossier"
+    },
+    {
+      "file": "audio/mellom16/sfx/brass-stamp.wav",
+      "frame": 323,
+      "volume": 0.62,
+      "label": "Brass stamp on mellomfinansiering"
+    },
+    {
+      "file": "audio/mellom16/sfx/whoosh-fast.wav",
+      "frame": 417,
+      "volume": 0.46,
+      "label": "Cut to 55-day calendar bars"
+    },
+    {
+      "file": "audio/mellom16/sfx/tick.wav",
+      "frame": 475,
+      "volume": 0.24,
+      "label": "Day counter tick"
+    },
+    {
+      "file": "audio/mellom16/sfx/tick.wav",
+      "frame": 491,
+      "volume": 0.24,
+      "label": "Day counter tick"
+    },
+    {
+      "file": "audio/mellom16/sfx/tick.wav",
+      "frame": 507,
+      "volume": 0.24,
+      "label": "Day counter tick"
+    },
+    {
+      "file": "audio/mellom16/sfx/tick.wav",
+      "frame": 523,
+      "volume": 0.24,
+      "label": "Day counter tick"
+    },
+    {
+      "file": "audio/mellom16/sfx/tick.wav",
+      "frame": 539,
+      "volume": 0.24,
+      "label": "Day counter tick"
+    },
+    {
+      "file": "audio/mellom16/sfx/impact-thud.wav",
+      "frame": 555,
+      "volume": 0.48,
+      "label": "55 dager bar crest lock"
+    },
+    {
+      "file": "audio/mellom16/sfx/whoosh-fast.wav",
+      "frame": 643,
+      "volume": 0.46,
+      "label": "Zoom to 4.5% two-loans tower"
+    },
+    {
+      "file": "audio/mellom16/sfx/pop.wav",
+      "frame": 741,
+      "volume": 0.38,
+      "label": "4.5% policy rate highlight"
+    },
+    {
+      "file": "audio/mellom16/sfx/slice.wav",
+      "frame": 891,
+      "volume": 0.5,
+      "label": "Two loans yoke clamp"
+    },
+    {
+      "file": "audio/mellom16/sfx/alert-buzz.wav",
+      "frame": 925,
+      "volume": 0.42,
+      "label": "Dual loan warning ping"
+    },
+    {
+      "file": "audio/mellom16/sfx/whoosh-fast.wav",
+      "frame": 987,
+      "volume": 0.46,
+      "label": "Cut to 3-6 month stress test"
+    },
+    {
+      "file": "audio/mellom16/sfx/pop.wav",
+      "frame": 1111,
+      "volume": 0.36,
+      "label": "Stress test reveal"
+    },
+    {
+      "file": "audio/mellom16/sfx/tick.wav",
+      "frame": 1199,
+      "volume": 0.28,
+      "label": "Month 1 double cost stack"
+    },
+    {
+      "file": "audio/mellom16/sfx/tick.wav",
+      "frame": 1223,
+      "volume": 0.28,
+      "label": "Month 2 double cost stack"
+    },
+    {
+      "file": "audio/mellom16/sfx/tick.wav",
+      "frame": 1247,
+      "volume": 0.28,
+      "label": "Month 3 double cost stack"
+    },
+    {
+      "file": "audio/mellom16/sfx/tick.wav",
+      "frame": 1271,
+      "volume": 0.28,
+      "label": "Month 4 double cost stack"
+    },
+    {
+      "file": "audio/mellom16/sfx/tick.wav",
+      "frame": 1295,
+      "volume": 0.28,
+      "label": "Month 5 double cost stack"
+    },
+    {
+      "file": "audio/mellom16/sfx/tick.wav",
+      "frame": 1319,
+      "volume": 0.28,
+      "label": "Month 6 double cost stack"
+    },
+    {
+      "file": "audio/mellom16/sfx/impact-thud.wav",
+      "frame": 1339,
+      "volume": 0.52,
+      "label": "6-month double load lock"
+    },
+    {
+      "file": "audio/mellom16/sfx/whoosh-fast.wav",
+      "frame": 1439,
+      "volume": 0.46,
+      "label": "Cut to smart takeover plan"
+    },
+    {
+      "file": "audio/mellom16/sfx/ui-tap.wav",
+      "frame": 1527,
+      "volume": 0.46,
+      "label": "Takeover date aligned"
+    },
+    {
+      "file": "audio/mellom16/sfx/ui-tap.wav",
+      "frame": 1641,
+      "volume": 0.5,
+      "label": "Property valuation verified"
+    },
+    {
+      "file": "audio/mellom16/sfx/whoosh-fast.wav",
+      "frame": 1771,
+      "volume": 0.48,
+      "label": "Dive to 3D calculator smartphone"
+    },
+    {
+      "file": "audio/mellom16/sfx/ui-tap.wav",
+      "frame": 1972,
+      "volume": 0.54,
+      "label": "Tap calculator CTA"
+    },
+    {
+      "file": "audio/mellom16/sfx/riser-clean.wav",
+      "frame": 1995,
+      "volume": 0.42,
+      "label": "End card riser"
+    },
+    {
+      "file": "audio/mellom16/sfx/ui-tap.wav",
+      "frame": 2103,
+      "volume": 0.44,
+      "label": "End card resolve chime"
+    }
+  ]
+}

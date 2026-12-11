@@ -1,0 +1,227 @@
+[
+  {
+    "word": "Etter",
+    "startMs": 0.0,
+    "endMs": 285.7
+  },
+  {
+    "word": "tjueto",
+    "startMs": 321.4,
+    "endMs": 642.9
+  },
+  {
+    "word": "prosent",
+    "startMs": 785.7,
+    "endMs": 1071.4
+  },
+  {
+    "word": "skattefradrag",
+    "startMs": 1142.9,
+    "endMs": 1928.6
+  },
+  {
+    "word": "betaler",
+    "startMs": 2000.0,
+    "endMs": 2357.1
+  },
+  {
+    "word": "du",
+    "startMs": 2428.6,
+    "endMs": 2571.4
+  },
+  {
+    "word": "femten",
+    "startMs": 2642.9,
+    "endMs": 3000.0
+  },
+  {
+    "word": "tusen",
+    "startMs": 3142.9,
+    "endMs": 3357.1
+  },
+  {
+    "word": "ni",
+    "startMs": 3571.4,
+    "endMs": 3714.3
+  },
+  {
+    "word": "hundre",
+    "startMs": 3785.7,
+    "endMs": 4000.0
+  },
+  {
+    "word": "kroner",
+    "startMs": 4071.4,
+    "endMs": 4285.7
+  },
+  {
+    "word": "i",
+    "startMs": 4357.1,
+    "endMs": 4392.9
+  },
+  {
+    "word": "måneden",
+    "startMs": 4428.6,
+    "endMs": 4785.7
+  },
+  {
+    "word": "på",
+    "startMs": 4928.6,
+    "endMs": 5000.0
+  },
+  {
+    "word": "mellomfinansieringen,",
+    "startMs": 5071.4,
+    "endMs": 6428.6
+  },
+  {
+    "word": "nesten",
+    "startMs": 6535.7,
+    "endMs": 6857.1
+  },
+  {
+    "word": "ni",
+    "startMs": 7000.0,
+    "endMs": 7142.9
+  },
+  {
+    "word": "tusen",
+    "startMs": 7285.7,
+    "endMs": 7642.9
+  },
+  {
+    "word": "i",
+    "startMs": 7785.7,
+    "endMs": 7857.1
+  },
+  {
+    "word": "renter",
+    "startMs": 8000.0,
+    "endMs": 8214.3
+  },
+  {
+    "word": "på",
+    "startMs": 8285.7,
+    "endMs": 8357.1
+  },
+  {
+    "word": "det",
+    "startMs": 8392.9,
+    "endMs": 8428.6
+  },
+  {
+    "word": "gamle",
+    "startMs": 8500.0,
+    "endMs": 8714.3
+  },
+  {
+    "word": "lånet,",
+    "startMs": 8785.7,
+    "endMs": 9214.3
+  },
+  {
+    "word": "pluss",
+    "startMs": 9285.7,
+    "endMs": 9500.0
+  },
+  {
+    "word": "tre",
+    "startMs": 9714.3,
+    "endMs": 9857.1
+  },
+  {
+    "word": "tusen",
+    "startMs": 10000.0,
+    "endMs": 10214.3
+  },
+  {
+    "word": "fem",
+    "startMs": 10428.6,
+    "endMs": 10571.4
+  },
+  {
+    "word": "hundre",
+    "startMs": 10714.3,
+    "endMs": 10928.6
+  },
+  {
+    "word": "i",
+    "startMs": 11071.4,
+    "endMs": 11142.9
+  },
+  {
+    "word": "faste",
+    "startMs": 11214.3,
+    "endMs": 11500.0
+  },
+  {
+    "word": "bokostnader",
+    "startMs": 11571.4,
+    "endMs": 12214.3
+  },
+  {
+    "word": "uten",
+    "startMs": 12428.6,
+    "endMs": 12714.3
+  },
+  {
+    "word": "fradrag.",
+    "startMs": 12785.7,
+    "endMs": 13714.3
+  },
+  {
+    "word": "Totalt",
+    "startMs": 13857.1,
+    "endMs": 14142.9
+  },
+  {
+    "word": "tjueåtte",
+    "startMs": 14285.7,
+    "endMs": 14714.3
+  },
+  {
+    "word": "tusen",
+    "startMs": 14857.1,
+    "endMs": 15142.9
+  },
+  {
+    "word": "tre",
+    "startMs": 15357.1,
+    "endMs": 15500.0
+  },
+  {
+    "word": "hundre",
+    "startMs": 15571.4,
+    "endMs": 15785.7
+  },
+  {
+    "word": "og",
+    "startMs": 15857.1,
+    "endMs": 15928.6
+  },
+  {
+    "word": "sekstini",
+    "startMs": 16000.0,
+    "endMs": 16428.6
+  },
+  {
+    "word": "kroner",
+    "startMs": 16571.4,
+    "endMs": 16857.1
+  },
+  {
+    "word": "i",
+    "startMs": 17000.0,
+    "endMs": 17035.7
+  },
+  {
+    "word": "måneden",
+    "startMs": 17071.4,
+    "endMs": 17428.6
+  },
+  {
+    "word": "netto.",
+    "startMs": 17642.9,
+    "endMs": 18214.3
+  }
+]

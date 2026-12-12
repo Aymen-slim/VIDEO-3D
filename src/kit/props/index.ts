@@ -6,8 +6,12 @@ export { NordicBirch } from "./NordicBirch";
 export type { NordicBirchProps } from "./NordicBirch";
 export { MiniFenceRow } from "./MiniFenceRow";
 export type { MiniFenceRowProps } from "./MiniFenceRow";
-export { BorettslagBuilding } from "./BorettslagBuilding";
-export type { BorettslagBuildingProps } from "./BorettslagBuilding";
+export { BorettslagBuilding, buildBorettslagPlan } from "./BorettslagBuilding";
+export type {
+  BorettslagBuildingProps,
+  BorettslagPlan,
+  BorettslagWindowSlot,
+} from "./BorettslagBuilding";
 export { BrassKeyOnTray } from "./BrassKeyOnTray";
 export type { BrassKeyOnTrayProps } from "./BrassKeyOnTray";
 export { LecternPlaque } from "./LecternPlaque";

@@ -35,15 +35,21 @@ Import anything from `../kit` (TypeScript) or `editorial_audio_kit` (Python).
 
 ---
 
-## 3. Procedural Textures & Materials (`src/kit/textures.ts`)
+## 3. Procedural Geometry, Coupled PBR & Textures (`src/kit/geometry.ts`, `src/kit/materials.ts`, `src/kit/textures.ts`)
 
 | Name | File | Purpose |
 |---|---|---|
-| `getTaxEditorialTextures` | `src/kit/textures.ts` *(from `src/tax/taxTextures.ts`)* | Terrazzo & Nordic Oak PBR map sets |
+| `getBeveledBoxGeometry` | `src/kit/geometry.ts` | Cached machined solid block with exact outer bounds, beveled arrises, world-density UVs & crease normals |
+| `getMiteredFrameGeometry` | `src/kit/geometry.ts` | Closed 4-rail sculpted mitered frame (`gallery`, `liner`, `tray`) with along-rail `u` so brushed grains follow miters |
+| `getFlutedShaftGeometry` | `src/kit/geometry.ts` | Unit-height 4-sided concave cove-fluted architectural column shaft (zero per-frame geometry churn) |
+| `getGabledBlockGeometry` | `src/kit/geometry.ts` | Extruded beveled monolithic gabled volume with world-density box UVs |
+| `getRoundedPlaneGeometry`, `createRoundedRectShape`, `createChamferRectShape`, `applyWorldBoxUVs`, `computeCreaseNormals`, `getCachedGeometry` | `src/kit/geometry.ts` | Shared procedural modeling, UV projection, crease-angle normal & cache helpers |
+| `getKitPbrLibrary` | `src/kit/materials.ts` | Lazily generated seamless causal PBR map bundles (`map`, toroidal Sobel `normalMap`, `roughnessMap`) for terrazzo, pale/turned Nordic oak, brushed brass, dark bronze, brushed titanium, mineral stucco, matte lacquer, linen bookcloth, velvet, painted timber, birch bark, paper micro-tooth, birch leaf spray & scale ruler |
+| `getTaxEditorialTextures` | `src/kit/textures.ts` *(from `src/tax/taxTextures.ts`)* | Legacy shared Terrazzo & Nordic Oak PBR map sets |
 | `getStudioTextures` | `src/kit/textures.ts` *(from `src/three/textures.ts`)* | Lawn, driveway, timber, slate PBR maps |
-| `getContactShadowMap` | `src/kit/textures.ts` | Cached soft radial AO ground shadow texture |
-| `createEngravedPlaqueTexture` | `src/kit/textures.ts` | `640×250` crisp front lectern plaque (`eyebrow`, `headline`, `sub`, `accent`) |
-| `createBrassSealTexture` | `src/kit/textures.ts` | `512×512` circular embossed brass notary seal face |
+| `getContactShadowMap` | `src/kit/textures.ts` | Cached dual-stage soft radial AO ground shadow texture |
+| `createEngravedPlaqueTexture` | `src/kit/textures.ts` | `640×250` crisp archival front lectern plaque with inset hairline rule |
+| `createBrassSealTexture` | `src/kit/textures.ts` | `512×512` radial spun-brass notary seal face with guilloché dentil chapter ring |
 | `createKeyTagTexture` | `src/kit/textures.ts` | `512×256` brass-bordered architectural key fob tag |
 | `createRuleTabletTexture` | `src/kit/textures.ts` | `512×360` rule-monolith front tablet (`eyebrow`, `value`, `footer`, `accent`) |
 | `createBackplaneTexture` | `src/kit/textures.ts` | `1400×900` archival cotton-rag chart board with registration crosshairs |
@@ -57,9 +63,9 @@ Import anything from `../kit` (TypeScript) or `editorial_audio_kit` (Python).
 | Name | File | Purpose |
 |---|---|---|
 | `EditorialPromoShell` | `src/kit/stage/EditorialPromoShell.tsx` | Full 9:16 composition wrapper: `#EDF0E7` matte, seam wrapper, `ThreeCanvas`, navbar, captions, `AudioTrack` |
-| `DaylightStudioStage` | `src/kit/stage/index.ts` *(from `src/tax/Tax3DAssets.tsx`)* | Cyclorama, drafting grid floor, terrazzo + Nordic oak + brushed brass plinth |
-| `StudioIBL` | `src/kit/stage/StudioIBL.tsx` | Baked 4-lightformer `<Environment resolution={256} frames={1}>` (`environmentIntensity = 0.82`) |
-| `StudioLights` | `src/kit/stage/StudioLights.tsx` | `RectAreaLight` softboxes, candela rim `spotLight`, tightened `2048px` shadow sun |
+| `DaylightStudioStage` | `src/kit/stage/DaylightStudioStage.tsx` | Kit-scoped smooth cyclorama, multi-scale drafting grid floor with crosshairs, recessed shadow toe-kick, beveled seamless terrazzo + Nordic oak + brushed brass plinth with hairline metric scale inlay |
+| `StudioIBL` | `src/kit/stage/StudioIBL.tsx` | Baked asymmetric softbox dome + kicker strip + negative-fill flags (`resolution=256, frames=1`, `environmentIntensity = 0.82`) |
+| `StudioLights` | `src/kit/stage/StudioLights.tsx` | Calibrated ~2.9:1 key/fill `RectAreaLight` softboxes, candela rim `spotLight`, tightened `2048px` raking shadow sun with optional perceptual intensity props |
 | `SyncCamera` (+ `CamPose`) | `src/kit/stage/SyncCamera.tsx` | Deterministic perspective camera + `fov` sync |
 | `TaxPostProcessing` | `src/kit/stage/index.ts` *(from `src/tax/TaxPostProcessing.tsx`)* | `N8AO halfRes`, imperative `DepthOfField`, `Bloom (1.2)`, `Noise`, `Vignette`, `ACES_FILMIC` |
 
@@ -70,22 +76,22 @@ Import anything from `../kit` (TypeScript) or `editorial_audio_kit` (Python).
 | Name | File | Purpose |
 |---|---|---|
 | `NorwegianHouse` | `src/kit/props/index.ts` *(from `src/three/NorwegianHouse.tsx`)* | Classic Norwegian detached house (`enebolig`) with warm lit windows & porch |
-| `BorettslagBuilding` | `src/kit/props/BorettslagBuilding.tsx` | 3-story Scandinavian apartment building (*borettslag*) with oak bay & brass balconies |
+| `BorettslagBuilding`, `buildBorettslagPlan` | `src/kit/props/BorettslagBuilding.tsx` | Seeded plan-driven 3-story Scandinavian apartment building (*borettslag*) with recessed front/side window apertures, slatted vertical oak batten bay, entry alcove, return-wrapped balconies & parapet roof |
 | `ScandinavianPine` | `src/kit/props/index.ts` *(from `src/three/YardEnvironment.tsx`)* | Stylized Nordic spruce/pine tree |
-| `NordicBirch` | `src/kit/props/NordicBirch.tsx` | White-bark Scandinavian birch tree (*bjørk*) with sage-olive canopy |
+| `NordicBirch` | `src/kit/props/NordicBirch.tsx` | Seeded queue-grown silver birch (*bjørk*) with flared root collar, radius-normalized lenticel bark & crown-volume-normal blended leaf-sprig cards |
 | `StylizedNordicCar` | `src/kit/props/index.ts` *(from `src/three/YardEnvironment.tsx`)* | Minimalist electric vehicle on driveway (pass `position={[0, 0, 0]}`) |
 | `NordicStreetlamp` | `src/kit/props/index.ts` *(from `src/three/YardEnvironment.tsx`)* | Warm Nordic streetlamp |
-| `MiniFenceRow` | `src/kit/props/MiniFenceRow.tsx` | White Nordic picket fence section |
-| `BrassKeyOnTray` | `src/kit/props/BrassKeyOnTray.tsx` | Stepped oak & velvet presentation tray + sculpted brushed-brass house key & fob tag |
-| `LecternPlaque` | `src/kit/props/LecternPlaque.tsx` | Matte angled front plaque (`y = 1.24`, `tiltX = -0.36`, `roughness = 0.96`) |
-| `BrassBackplane` | `src/kit/props/BrassBackplane.tsx` | Pine & brushed-brass framed presentation board (`11.6 × 7.2` at `[0, 4.5, -2.35]`) |
-| `FlutedColumn` | `src/kit/props/FlutedColumn.tsx` | Unit-scaled fluted architectural column with brass mullions & glowing crest |
-| `BrassDeltaBracket` | `src/kit/props/FlutedColumn.tsx` | Vertical brushed-brass elevation caliper rod with top/bottom ticks |
-| `OakGalleryTable` | `src/kit/props/OakGalleryTable.tsx` | Nordic oak gallery desk with chamfered brass lip & 4 tapered legs |
-| `GlassHousePaperweight` | `src/kit/props/GlassHousePaperweight.tsx` | Frosted-glass house paperweight + triangular brass scale ruler & pen |
-| `DossierEaselAndStamp` | `src/kit/props/DossierEaselAndStamp.tsx` | Brass A-frame easel + archival dossier + plunging oak/brass stamp & revealed seal |
-| `ContactShadowPlane` | `src/kit/props/ContactShadowPlane.tsx` | Soft radial AO quad under props |
-| `LaserSparksBurst` | `src/kit/props/LaserSparksBurst.tsx` | Deterministic flying octahedron embers (`toneMapped={false}`) |
+| `MiniFenceRow` | `src/kit/props/MiniFenceRow.tsx` | Peaked chamfered Nordic *stakittgjerde* picket fence with mitered post caps |
+| `BrassKeyOnTray` | `src/kit/props/BrassKeyOnTray.tsx` | Mitered Nordic oak & recessed woven-velvet presentation tray + sculpted brushed-brass house key (flush emerald cloisonné crest, turned collar, continuous chamfered bitting) & fob tag |
+| `LecternPlaque` | `src/kit/props/LecternPlaque.tsx` | Mitered angled lectern plaque with recessed brass inner fillet & glare-calibrated matte face |
+| `BrassBackplane` | `src/kit/props/BrassBackplane.tsx` | Continuous 4-rail mitered brushed-brass & deep-pine gallery board with datum-grounded stanchions |
+| `FlutedColumn` | `src/kit/props/FlutedColumn.tsx` | Unit-scaled 4-sided concave fluted column with bracketed brass corner tension rods, stepped bronze/brass plinth & mitered crown diffuser |
+| `BrassDeltaBracket` | `src/kit/props/FlutedColumn.tsx` | Turned brushed-brass elevation caliper gauge with finial cones, pointed jaws & quarter-span graduations |
+| `OakGalleryTable` | `src/kit/props/OakGalleryTable.tsx` | Beveled quartersawn Nordic oak gallery desk with brass edge belt, structural apron rails & turned sabot legs (`y = 1.60`) |
+| `GlassHousePaperweight` | `src/kit/props/GlassHousePaperweight.tsx` | Monolithic beveled frosted-crystal gabled house paperweight with refracted brass hearth core, standing-seam roof, fluted brass tri-scale ruler & turned fountain pen |
+| `DossierEaselAndStamp` | `src/kit/props/DossierEaselAndStamp.tsx` | Grounded brass A-frame easel + woven-bookcloth dossier with L-shaped pinned brass corners, layered sheets, coin-edge brass seal & continuous `LatheGeometry` turned-oak/brass stamp |
+| `ContactShadowPlane` | `src/kit/props/ContactShadowPlane.tsx` | Dual-stage soft radial AO quad under props |
+| `LaserSparksBurst` | `src/kit/props/LaserSparksBurst.tsx` | Deterministic velocity-aligned ballistic glowing ember streaks (`toneMapped={false}`) |
 | `NorwayMap3D`, `NORWEGIAN_CITIES` | `src/kit/props/index.ts` *(from `src/three/NorwayMap3D.tsx`)* | 3D extruded Norway map with city markers |
 | `PerimeterLaser`, `PlotSubdivisionFX` | `src/kit/props/index.ts` *(from `src/three/LaserAndHologram.tsx`)* | Laser slice & subdivision VFX |
 | `RenovationProps` | `src/kit/props/index.ts` *(from `src/three/RenovationProps.tsx`)* | Renovation tools & props |

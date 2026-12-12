@@ -1,76 +1,112 @@
 import React, { useLayoutEffect, useMemo, useRef } from "react";
 import * as THREE from "three";
 import { RectAreaLightUniformsLib } from "three/addons/lights/RectAreaLightUniformsLib.js";
-import { SITE_PALETTE } from "../tokens";
 
-// Initialize LTC lookup tables once at module scope for physical RectAreaLight softboxes
+// Initialize LTC lookup tables once at module scope for physical RectAreaLight softboxes.
 RectAreaLightUniformsLib.init();
 
+export interface StudioLightsProps {
+  /** Low residual ambient lift (kept restrained so shadows sculpt forms crisply). */
+  ambientIntensity?: number;
+  /** Sky-to-sage hemisphere fill multiplier. */
+  hemiIntensity?: number;
+  /** Warm camera-right RectAreaLight softbox luminance (nits). */
+  keyIntensity?: number;
+  /** Cool camera-left RectAreaLight softbox luminance (nits). */
+  fillIntensity?: number;
+  /** Rear overhead rim SpotLight output (candela, decay=2). */
+  rimIntensity?: number;
+  /** Primary shadow-casting architectural raking sunlight multiplier. */
+  sunIntensity?: number;
+  /** Shadow darkness multiplier (0..1). */
+  shadowIntensity?: number;
+  /** PCF shadow filter softness radius. */
+  shadowRadius?: number;
+  /** Disable shadow casting for diagnostic lighting checks. */
+  castShadow?: boolean;
+}
+
 /**
- * Daylight Scandinavian Architectural Studio Lighting Rig:
- * - Warm key & cool fill RectAreaLight softboxes
- * - Candela rim SpotLight (decay=2)
- * - Tightened 2048px directional sunlight shadow frustum
+ * Daylight Scandinavian Architectural Studio Lighting Rig (~2.8:1 editorial key-to-fill):
+ * - Restrained ambient + warm-ivory/deep-sage hemisphere bounce (prevents bleached paper/plaques)
+ * - Warm key & subtle cool fill RectAreaLight physical softboxes
+ * - Sculptural candela rear rim SpotLight (decay=2)
+ * - Tightened 2048px raking directional sunlight shadow frustum (`[-11.5, 11.5]`)
  */
-export const StudioLights: React.FC = () => {
+export const StudioLights: React.FC<StudioLightsProps> = ({
+  ambientIntensity = 0.08,
+  hemiIntensity = 0.42,
+  keyIntensity = 2.65,
+  fillIntensity = 0.9,
+  rimIntensity = 235,
+  sunIntensity = 1.78,
+  shadowIntensity = 0.84,
+  shadowRadius = 2.1,
+  castShadow = true,
+}) => {
   const keySoftboxRef = useRef<THREE.RectAreaLight>(null);
   const fillSoftboxRef = useRef<THREE.RectAreaLight>(null);
   const spotTarget = useMemo(() => new THREE.Object3D(), []);
+  const sunRef = useRef<THREE.DirectionalLight>(null);
 
   useLayoutEffect(() => {
-    keySoftboxRef.current?.lookAt(0, 2.4, 0);
-    fillSoftboxRef.current?.lookAt(0, 2.4, 0);
-  }, []);
+    keySoftboxRef.current?.lookAt(0, 2.2, 0);
+    fillSoftboxRef.current?.lookAt(0, 2.2, 0);
+    if (sunRef.current) {
+      sunRef.current.shadow.intensity = shadowIntensity;
+    }
+  }, [shadowIntensity]);
 
   return (
     <>
       <primitive object={spotTarget} position={[0, 2.2, 0]} />
-      <ambientLight intensity={0.34} color="#FFFFFF" />
-      <hemisphereLight args={["#FFFFFF", SITE_PALETTE.sageMid, 0.58]} />
+      <ambientLight intensity={ambientIntensity} color="#F7F9F4" />
+      <hemisphereLight args={["#F8FAF5", "#768579", hemiIntensity]} />
 
       <rectAreaLight
         ref={keySoftboxRef}
-        color="#FFF3DC"
-        intensity={3.2}
-        width={11}
-        height={9}
-        position={[11, 8, 9]}
+        color="#FFF2DA"
+        intensity={keyIntensity}
+        width={10}
+        height={8.5}
+        position={[13.5, 8.2, 7.5]}
       />
       <rectAreaLight
         ref={fillSoftboxRef}
-        color="#DCECE3"
-        intensity={1.9}
-        width={13}
+        color="#D5E7DD"
+        intensity={fillIntensity}
+        width={12}
         height={8}
-        position={[-12, 7, 6]}
+        position={[-14.2, 6.8, 4.8]}
       />
 
       <spotLight
-        color="#FFFDF8"
-        intensity={180}
-        distance={34}
-        angle={0.56}
-        penumbra={0.78}
+        color="#FFFDF7"
+        intensity={rimIntensity}
+        distance={38}
+        angle={0.52}
+        penumbra={0.72}
         decay={2}
-        position={[-3, 14, -10]}
+        position={[-5.2, 14.5, -10.8]}
         target={spotTarget}
       />
 
       <directionalLight
-        position={[16, 26, 20]}
-        intensity={1.75}
-        color="#FFF8EC"
-        castShadow
+        ref={sunRef}
+        position={[19, 21, 14]}
+        intensity={sunIntensity}
+        color="#FFF6E8"
+        castShadow={castShadow}
         shadow-mapSize={[2048, 2048]}
-        shadow-radius={2.6}
-        shadow-camera-left={-12}
-        shadow-camera-right={12}
-        shadow-camera-top={12}
-        shadow-camera-bottom={-12}
-        shadow-camera-near={4}
-        shadow-camera-far={72}
-        shadow-bias={-0.00015}
-        shadow-normalBias={0.022}
+        shadow-radius={shadowRadius}
+        shadow-camera-left={-11.5}
+        shadow-camera-right={11.5}
+        shadow-camera-top={11.5}
+        shadow-camera-bottom={-11.5}
+        shadow-camera-near={6}
+        shadow-camera-far={68}
+        shadow-bias={-0.00018}
+        shadow-normalBias={0.024}
       />
     </>
   );

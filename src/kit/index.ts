@@ -1,5 +1,7 @@
 export * from "./tokens";
 export * from "./motion";
+export * from "./geometry";
+export * from "./materials";
 export * from "./textures";
 export * from "./stage";
 export * from "./props";

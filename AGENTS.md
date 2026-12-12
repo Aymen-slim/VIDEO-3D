@@ -103,3 +103,15 @@ npx remotion render <CompositionId> out/<CompositionId>.mp4 --codec=h264 --crf=1
 ffprobe -v error -show_entries format=duration:stream=codec_type,codec_name,width,height,r_frame_rate -of compact out/<CompositionId>.mp4
 ```
 Inspect keyframe stills before any full render.
+
+## Instagram Reel cover (always after finishing a video)
+- After rendering `out/<CompositionId>.mp4`, always generate a `9:16` Instagram
+  Reel cover image saved to `out/<CompositionId>-ig-cover.png` using the
+  `image-generator` subagent.
+- Match the VurderBoligen 3D Daylight Architectural Editorial style:
+  - Soft warm off-white / light sage-stone studio background (`#EDF0E7`).
+  - Centerpiece: tactile museum-scale 3D architectural diorama on a beveled
+    terrazzo + Nordic oak plinth reflecting the video's topic.
+  - Upper-third Norwegian editorial typography (`VURDERBOLIGEN.NO` eyebrow,
+    bold topic headline, short subtitle) in `#292823` with `#147A53` pine green
+    and `#B85A3F` terracotta accents; keep the bottom third uncluttered.

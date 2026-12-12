@@ -1,0 +1,1267 @@
+{
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "totalFrames": 2301,
+  "totalDurationSec": 38.35,
+  "voice": "elevenlabs:Manon - Serious & spontaneous French voice:m5U7XCsc8v988k2RJAqN:eleven_v4:fr:tempo=1.108",
+  "bgmFile": "audio/tunisia-web/bgm-iso.wav",
+  "scenes": [
+    {
+      "id": "beat-1-leak",
+      "index": 0,
+      "sceneNumber": 1,
+      "title": "Beat 1 — Le piège du site à 500 DT (8/10 perdus)",
+      "startFrame": 0,
+      "durationFrames": 437,
+      "endFrame": 437,
+      "voFile": "audio/tunisia-web/vo/beat-1.wav",
+      "voLeadInFrames": 8,
+      "voStartFrame": 8,
+      "voDurationSec": 7.006,
+      "voDurationFrames": 421,
+      "text": "Un site web à cinq cents dinars vous coûte en réalité des clients. Huit visiteurs sur dix quittent une page lente avant même de lire votre offre.",
+      "words": [
+        {
+          "word": "Un",
+          "spoken": "Un",
+          "startMs": 0.0,
+          "endMs": 144.4,
+          "localStartFrame": 8,
+          "localEndFrame": 17,
+          "startFrame": 8,
+          "endFrame": 17
+        },
+        {
+          "word": "site",
+          "spoken": "site",
+          "startMs": 252.8,
+          "endMs": 361.1,
+          "localStartFrame": 23,
+          "localEndFrame": 30,
+          "startFrame": 23,
+          "endFrame": 30
+        },
+        {
+          "word": "web",
+          "spoken": "web",
+          "startMs": 469.4,
+          "endMs": 577.8,
+          "localStartFrame": 36,
+          "localEndFrame": 43,
+          "startFrame": 36,
+          "endFrame": 43
+        },
+        {
+          "word": "à",
+          "spoken": "à",
+          "startMs": 650.0,
+          "endMs": 722.2,
+          "localStartFrame": 47,
+          "localEndFrame": 51,
+          "startFrame": 47,
+          "endFrame": 51
+        },
+        {
+          "word": "500 DT",
+          "spoken": "cinq cents dinars",
+          "startMs": 758.3,
+          "endMs": 1516.6,
+          "localStartFrame": 53,
+          "localEndFrame": 99,
+          "startFrame": 53,
+          "endFrame": 99
+        },
+        {
+          "word": "vous",
+          "spoken": "vous",
+          "startMs": 1588.9,
+          "endMs": 1733.3,
+          "localStartFrame": 103,
+          "localEndFrame": 112,
+          "startFrame": 103,
+          "endFrame": 112
+        },
+        {
+          "word": "coûte",
+          "spoken": "coûte",
+          "startMs": 1769.4,
+          "endMs": 1877.7,
+          "localStartFrame": 114,
+          "localEndFrame": 121,
+          "startFrame": 114,
+          "endFrame": 121
+        },
+        {
+          "word": "en",
+          "spoken": "en",
+          "startMs": 1950.0,
+          "endMs": 2022.2,
+          "localStartFrame": 125,
+          "localEndFrame": 129,
+          "startFrame": 125,
+          "endFrame": 129
+        },
+        {
+          "word": "réalité",
+          "spoken": "réalité",
+          "startMs": 2058.3,
+          "endMs": 2455.5,
+          "localStartFrame": 131,
+          "localEndFrame": 155,
+          "startFrame": 131,
+          "endFrame": 155
+        },
+        {
+          "word": "des",
+          "spoken": "des",
+          "startMs": 2527.7,
+          "endMs": 2599.9,
+          "localStartFrame": 160,
+          "localEndFrame": 164,
+          "startFrame": 160,
+          "endFrame": 164
+        },
+        {
+          "word": "clients.",
+          "spoken": "clients.",
+          "startMs": 2780.5,
+          "endMs": 3394.4,
+          "localStartFrame": 175,
+          "localEndFrame": 212,
+          "startFrame": 175,
+          "endFrame": 212
+        },
+        {
+          "word": "8 visiteurs sur 10",
+          "spoken": "Huit visiteurs sur dix",
+          "startMs": 3430.5,
+          "endMs": 4549.9,
+          "localStartFrame": 214,
+          "localEndFrame": 281,
+          "startFrame": 214,
+          "endFrame": 281
+        },
+        {
+          "word": "quittent",
+          "spoken": "quittent",
+          "startMs": 4586.0,
+          "endMs": 4766.6,
+          "localStartFrame": 283,
+          "localEndFrame": 294,
+          "startFrame": 283,
+          "endFrame": 294
+        },
+        {
+          "word": "une",
+          "spoken": "une",
+          "startMs": 4838.8,
+          "endMs": 4911.0,
+          "localStartFrame": 298,
+          "localEndFrame": 303,
+          "startFrame": 298,
+          "endFrame": 303
+        },
+        {
+          "word": "page",
+          "spoken": "page",
+          "startMs": 5019.3,
+          "endMs": 5127.7,
+          "localStartFrame": 309,
+          "localEndFrame": 316,
+          "startFrame": 309,
+          "endFrame": 316
+        },
+        {
+          "word": "lente",
+          "spoken": "lente",
+          "startMs": 5199.9,
+          "endMs": 5488.8,
+          "localStartFrame": 320,
+          "localEndFrame": 337,
+          "startFrame": 320,
+          "endFrame": 337
+        },
+        {
+          "word": "avant",
+          "spoken": "avant",
+          "startMs": 5561.0,
+          "endMs": 5849.9,
+          "localStartFrame": 342,
+          "localEndFrame": 359,
+          "startFrame": 342,
+          "endFrame": 359
+        },
+        {
+          "word": "même",
+          "spoken": "même",
+          "startMs": 5958.2,
+          "endMs": 6066.5,
+          "localStartFrame": 365,
+          "localEndFrame": 372,
+          "startFrame": 365,
+          "endFrame": 372
+        },
+        {
+          "word": "de",
+          "spoken": "de",
+          "startMs": 6102.7,
+          "endMs": 6138.8,
+          "localStartFrame": 374,
+          "localEndFrame": 378,
+          "startFrame": 374,
+          "endFrame": 378
+        },
+        {
+          "word": "lire",
+          "spoken": "lire",
+          "startMs": 6174.9,
+          "endMs": 6355.4,
+          "localStartFrame": 378,
+          "localEndFrame": 389,
+          "startFrame": 378,
+          "endFrame": 389
+        },
+        {
+          "word": "votre",
+          "spoken": "votre",
+          "startMs": 6427.6,
+          "endMs": 6572.1,
+          "localStartFrame": 394,
+          "localEndFrame": 402,
+          "startFrame": 394,
+          "endFrame": 402
+        },
+        {
+          "word": "offre.",
+          "spoken": "offre.",
+          "startMs": 6644.3,
+          "endMs": 7077.6,
+          "localStartFrame": 407,
+          "localEndFrame": 433,
+          "startFrame": 407,
+          "endFrame": 433
+        }
+      ]
+    },
+    {
+      "id": "beat-2-switch",
+      "index": 1,
+      "sceneNumber": 2,
+      "title": "Beat 2 — Système sur-mesure à partir de 2 000 DT",
+      "startFrame": 437,
+      "durationFrames": 415,
+      "endFrame": 852,
+      "voFile": "audio/tunisia-web/vo/beat-2.wav",
+      "voLeadInFrames": 7,
+      "voStartFrame": 444,
+      "voDurationSec": 6.651,
+      "voDurationFrames": 400,
+      "text": "Un vrai site professionnel, à partir de deux mille dinars, n'est pas une simple vitrine. C'est un système pensé pour vendre.",
+      "words": [
+        {
+          "word": "Un",
+          "spoken": "Un",
+          "startMs": 0.0,
+          "endMs": 144.4,
+          "localStartFrame": 7,
+          "localEndFrame": 16,
+          "startFrame": 444,
+          "endFrame": 453
+        },
+        {
+          "word": "vrai",
+          "spoken": "vrai",
+          "startMs": 216.7,
+          "endMs": 361.1,
+          "localStartFrame": 20,
+          "localEndFrame": 29,
+          "startFrame": 457,
+          "endFrame": 466
+        },
+        {
+          "word": "site",
+          "spoken": "site",
+          "startMs": 433.3,
+          "endMs": 577.8,
+          "localStartFrame": 33,
+          "localEndFrame": 42,
+          "startFrame": 470,
+          "endFrame": 479
+        },
+        {
+          "word": "professionnel,",
+          "spoken": "professionnel,",
+          "startMs": 650.0,
+          "endMs": 1516.6,
+          "localStartFrame": 46,
+          "localEndFrame": 98,
+          "startFrame": 483,
+          "endFrame": 535
+        },
+        {
+          "word": "à",
+          "spoken": "à",
+          "startMs": 1552.7,
+          "endMs": 1588.9,
+          "localStartFrame": 100,
+          "localEndFrame": 104,
+          "startFrame": 537,
+          "endFrame": 541
+        },
+        {
+          "word": "partir",
+          "spoken": "partir",
+          "startMs": 1661.1,
+          "endMs": 1950.0,
+          "localStartFrame": 107,
+          "localEndFrame": 124,
+          "startFrame": 544,
+          "endFrame": 561
+        },
+        {
+          "word": "de",
+          "spoken": "de",
+          "startMs": 2022.2,
+          "endMs": 2094.4,
+          "localStartFrame": 128,
+          "localEndFrame": 133,
+          "startFrame": 565,
+          "endFrame": 570
+        },
+        {
+          "word": "2 000 DT,",
+          "spoken": "deux mille dinars,",
+          "startMs": 2130.5,
+          "endMs": 3033.3,
+          "localStartFrame": 135,
+          "localEndFrame": 189,
+          "startFrame": 572,
+          "endFrame": 626
+        },
+        {
+          "word": "n'est",
+          "spoken": "n'est",
+          "startMs": 3105.5,
+          "endMs": 3249.9,
+          "localStartFrame": 193,
+          "localEndFrame": 202,
+          "startFrame": 630,
+          "endFrame": 639
+        },
+        {
+          "word": "pas",
+          "spoken": "pas",
+          "startMs": 3322.2,
+          "endMs": 3394.4,
+          "localStartFrame": 206,
+          "localEndFrame": 211,
+          "startFrame": 643,
+          "endFrame": 648
+        },
+        {
+          "word": "une",
+          "spoken": "une",
+          "startMs": 3466.6,
+          "endMs": 3611.0,
+          "localStartFrame": 215,
+          "localEndFrame": 224,
+          "startFrame": 652,
+          "endFrame": 661
+        },
+        {
+          "word": "simple",
+          "spoken": "simple",
+          "startMs": 3755.5,
+          "endMs": 3899.9,
+          "localStartFrame": 232,
+          "localEndFrame": 241,
+          "startFrame": 669,
+          "endFrame": 678
+        },
+        {
+          "word": "vitrine.",
+          "spoken": "vitrine.",
+          "startMs": 3936.0,
+          "endMs": 4694.3,
+          "localStartFrame": 243,
+          "localEndFrame": 289,
+          "startFrame": 680,
+          "endFrame": 726
+        },
+        {
+          "word": "C'est",
+          "spoken": "C'est",
+          "startMs": 4742.2,
+          "endMs": 4838.8,
+          "localStartFrame": 292,
+          "localEndFrame": 297,
+          "startFrame": 729,
+          "endFrame": 734
+        },
+        {
+          "word": "un",
+          "spoken": "un",
+          "startMs": 4911.0,
+          "endMs": 4983.2,
+          "localStartFrame": 302,
+          "localEndFrame": 306,
+          "startFrame": 739,
+          "endFrame": 743
+        },
+        {
+          "word": "système",
+          "spoken": "système",
+          "startMs": 5019.3,
+          "endMs": 5488.8,
+          "localStartFrame": 308,
+          "localEndFrame": 336,
+          "startFrame": 745,
+          "endFrame": 773
+        },
+        {
+          "word": "pensé",
+          "spoken": "pensé",
+          "startMs": 5561.0,
+          "endMs": 5922.1,
+          "localStartFrame": 341,
+          "localEndFrame": 362,
+          "startFrame": 778,
+          "endFrame": 799
+        },
+        {
+          "word": "pour",
+          "spoken": "pour",
+          "startMs": 5994.3,
+          "endMs": 6066.5,
+          "localStartFrame": 367,
+          "localEndFrame": 371,
+          "startFrame": 804,
+          "endFrame": 808
+        },
+        {
+          "word": "vendre.",
+          "spoken": "vendre.",
+          "startMs": 6138.8,
+          "endMs": 6716.5,
+          "localStartFrame": 375,
+          "localEndFrame": 410,
+          "startFrame": 812,
+          "endFrame": 847
+        }
+      ]
+    },
+    {
+      "id": "beat-3-pillars",
+      "index": 2,
+      "sceneNumber": 3,
+      "title": "Beat 3 — Vitesse < 1s, Design sur-mesure, SEO & Pixel Meta",
+      "startFrame": 852,
+      "durationFrames": 393,
+      "endFrame": 1245,
+      "voFile": "audio/tunisia-web/vo/beat-3.wav",
+      "voLeadInFrames": 7,
+      "voStartFrame": 859,
+      "voDurationSec": 6.293,
+      "voDurationFrames": 378,
+      "text": "Chargement en moins d'une seconde, design sur-mesure sur mobile, référencement Google et Pixel Meta déjà intégrés.",
+      "words": [
+        {
+          "word": "Chargement",
+          "spoken": "Chargement",
+          "startMs": 0.0,
+          "endMs": 505.5,
+          "localStartFrame": 7,
+          "localEndFrame": 37,
+          "startFrame": 859,
+          "endFrame": 889
+        },
+        {
+          "word": "en",
+          "spoken": "en",
+          "startMs": 577.8,
+          "endMs": 650.0,
+          "localStartFrame": 42,
+          "localEndFrame": 46,
+          "startFrame": 894,
+          "endFrame": 898
+        },
+        {
+          "word": "< 1 s,",
+          "spoken": "moins d'une seconde,",
+          "startMs": 722.2,
+          "endMs": 1733.3,
+          "localStartFrame": 50,
+          "localEndFrame": 111,
+          "startFrame": 902,
+          "endFrame": 963
+        },
+        {
+          "word": "design",
+          "spoken": "design",
+          "startMs": 1805.5,
+          "endMs": 2166.6,
+          "localStartFrame": 115,
+          "localEndFrame": 137,
+          "startFrame": 967,
+          "endFrame": 989
+        },
+        {
+          "word": "sur-mesure",
+          "spoken": "sur-mesure",
+          "startMs": 2238.8,
+          "endMs": 2672.2,
+          "localStartFrame": 141,
+          "localEndFrame": 167,
+          "startFrame": 993,
+          "endFrame": 1019
+        },
+        {
+          "word": "sur",
+          "spoken": "sur",
+          "startMs": 2744.4,
+          "endMs": 2816.6,
+          "localStartFrame": 172,
+          "localEndFrame": 176,
+          "startFrame": 1024,
+          "endFrame": 1028
+        },
+        {
+          "word": "mobile,",
+          "spoken": "mobile,",
+          "startMs": 2997.2,
+          "endMs": 3466.6,
+          "localStartFrame": 187,
+          "localEndFrame": 215,
+          "startFrame": 1039,
+          "endFrame": 1067
+        },
+        {
+          "word": "référencement",
+          "spoken": "référencement",
+          "startMs": 3538.8,
+          "endMs": 4044.4,
+          "localStartFrame": 219,
+          "localEndFrame": 250,
+          "startFrame": 1071,
+          "endFrame": 1102
+        },
+        {
+          "word": "Google",
+          "spoken": "Google",
+          "startMs": 4116.6,
+          "endMs": 4477.7,
+          "localStartFrame": 254,
+          "localEndFrame": 276,
+          "startFrame": 1106,
+          "endFrame": 1128
+        },
+        {
+          "word": "et",
+          "spoken": "et",
+          "startMs": 4513.8,
+          "endMs": 4549.9,
+          "localStartFrame": 278,
+          "localEndFrame": 282,
+          "startFrame": 1130,
+          "endFrame": 1134
+        },
+        {
+          "word": "Pixel",
+          "spoken": "Pixel",
+          "startMs": 4622.1,
+          "endMs": 4911.0,
+          "localStartFrame": 284,
+          "localEndFrame": 302,
+          "startFrame": 1136,
+          "endFrame": 1154
+        },
+        {
+          "word": "Meta",
+          "spoken": "Meta",
+          "startMs": 4983.2,
+          "endMs": 5344.3,
+          "localStartFrame": 306,
+          "localEndFrame": 328,
+          "startFrame": 1158,
+          "endFrame": 1180
+        },
+        {
+          "word": "déjà",
+          "spoken": "déjà",
+          "startMs": 5416.6,
+          "endMs": 5633.2,
+          "localStartFrame": 332,
+          "localEndFrame": 345,
+          "startFrame": 1184,
+          "endFrame": 1197
+        },
+        {
+          "word": "intégrés.",
+          "spoken": "intégrés.",
+          "startMs": 5813.8,
+          "endMs": 6355.4,
+          "localStartFrame": 356,
+          "localEndFrame": 388,
+          "startFrame": 1208,
+          "endFrame": 1240
+        }
+      ]
+    },
+    {
+      "id": "beat-4-focus",
+      "index": 3,
+      "sceneNumber": 4,
+      "title": "Beat 4 — Focus + Context : 1 prospect vers WhatsApp",
+      "startFrame": 1245,
+      "durationFrames": 359,
+      "endFrame": 1604,
+      "voFile": "audio/tunisia-web/vo/beat-4.wav",
+      "voLeadInFrames": 8,
+      "voStartFrame": 1253,
+      "voDurationSec": 5.712,
+      "voDurationFrames": 343,
+      "text": "Un prospect clique sur votre pub, comprend votre valeur en trois secondes, et vous contacte directement sur WhatsApp.",
+      "words": [
+        {
+          "word": "Un",
+          "spoken": "Un",
+          "startMs": 0.0,
+          "endMs": 144.4,
+          "localStartFrame": 8,
+          "localEndFrame": 17,
+          "startFrame": 1253,
+          "endFrame": 1262
+        },
+        {
+          "word": "prospect",
+          "spoken": "prospect",
+          "startMs": 216.7,
+          "endMs": 577.8,
+          "localStartFrame": 21,
+          "localEndFrame": 43,
+          "startFrame": 1266,
+          "endFrame": 1288
+        },
+        {
+          "word": "clique",
+          "spoken": "clique",
+          "startMs": 613.9,
+          "endMs": 794.4,
+          "localStartFrame": 45,
+          "localEndFrame": 56,
+          "startFrame": 1290,
+          "endFrame": 1301
+        },
+        {
+          "word": "sur",
+          "spoken": "sur",
+          "startMs": 866.6,
+          "endMs": 938.9,
+          "localStartFrame": 60,
+          "localEndFrame": 64,
+          "startFrame": 1305,
+          "endFrame": 1309
+        },
+        {
+          "word": "votre",
+          "spoken": "votre",
+          "startMs": 975.0,
+          "endMs": 1155.5,
+          "localStartFrame": 66,
+          "localEndFrame": 77,
+          "startFrame": 1311,
+          "endFrame": 1322
+        },
+        {
+          "word": "pub,",
+          "spoken": "pub,",
+          "startMs": 1300.0,
+          "endMs": 1805.5,
+          "localStartFrame": 86,
+          "localEndFrame": 116,
+          "startFrame": 1331,
+          "endFrame": 1361
+        },
+        {
+          "word": "comprend",
+          "spoken": "comprend",
+          "startMs": 1877.7,
+          "endMs": 2094.4,
+          "localStartFrame": 121,
+          "localEndFrame": 134,
+          "startFrame": 1366,
+          "endFrame": 1379
+        },
+        {
+          "word": "votre",
+          "spoken": "votre",
+          "startMs": 2130.5,
+          "endMs": 2311.1,
+          "localStartFrame": 136,
+          "localEndFrame": 147,
+          "startFrame": 1381,
+          "endFrame": 1392
+        },
+        {
+          "word": "valeur",
+          "spoken": "valeur",
+          "startMs": 2383.3,
+          "endMs": 2672.2,
+          "localStartFrame": 151,
+          "localEndFrame": 168,
+          "startFrame": 1396,
+          "endFrame": 1413
+        },
+        {
+          "word": "en",
+          "spoken": "en",
+          "startMs": 2744.4,
+          "endMs": 2816.6,
+          "localStartFrame": 173,
+          "localEndFrame": 177,
+          "startFrame": 1418,
+          "endFrame": 1422
+        },
+        {
+          "word": "3 secondes,",
+          "spoken": "trois secondes,",
+          "startMs": 2852.7,
+          "endMs": 3683.3,
+          "localStartFrame": 179,
+          "localEndFrame": 229,
+          "startFrame": 1424,
+          "endFrame": 1474
+        },
+        {
+          "word": "et",
+          "spoken": "et",
+          "startMs": 3719.4,
+          "endMs": 3755.5,
+          "localStartFrame": 231,
+          "localEndFrame": 235,
+          "startFrame": 1476,
+          "endFrame": 1480
+        },
+        {
+          "word": "vous",
+          "spoken": "vous",
+          "startMs": 3827.7,
+          "endMs": 3899.9,
+          "localStartFrame": 238,
+          "localEndFrame": 242,
+          "startFrame": 1483,
+          "endFrame": 1487
+        },
+        {
+          "word": "contacte",
+          "spoken": "contacte",
+          "startMs": 4080.5,
+          "endMs": 4405.5,
+          "localStartFrame": 253,
+          "localEndFrame": 272,
+          "startFrame": 1498,
+          "endFrame": 1517
+        },
+        {
+          "word": "directement",
+          "spoken": "directement",
+          "startMs": 4586.0,
+          "endMs": 4983.2,
+          "localStartFrame": 283,
+          "localEndFrame": 307,
+          "startFrame": 1528,
+          "endFrame": 1552
+        },
+        {
+          "word": "sur",
+          "spoken": "sur",
+          "startMs": 5055.5,
+          "endMs": 5127.7,
+          "localStartFrame": 311,
+          "localEndFrame": 316,
+          "startFrame": 1556,
+          "endFrame": 1561
+        },
+        {
+          "word": "WhatsApp.",
+          "spoken": "WhatsApp.",
+          "startMs": 5344.3,
+          "endMs": 5777.7,
+          "localStartFrame": 329,
+          "localEndFrame": 355,
+          "startFrame": 1574,
+          "endFrame": 1600
+        }
+      ]
+    },
+    {
+      "id": "beat-5-roi",
+      "index": 4,
+      "sceneNumber": 5,
+      "title": "Beat 5 — ROI : 2 à 3 clients rentabilisent le site",
+      "startFrame": 1604,
+      "durationFrames": 319,
+      "endFrame": 1923,
+      "voFile": "audio/tunisia-web/vo/beat-5.wav",
+      "voLeadInFrames": 7,
+      "voStartFrame": 1611,
+      "voDurationSec": 5.065,
+      "voDurationFrames": 304,
+      "text": "Deux ou trois nouveaux clients suffisent pour rentabiliser tout votre investissement, vingt-quatre heures sur vingt-quatre.",
+      "words": [
+        {
+          "word": "Deux",
+          "spoken": "Deux",
+          "startMs": 0.0,
+          "endMs": 180.6,
+          "localStartFrame": 7,
+          "localEndFrame": 18,
+          "startFrame": 1611,
+          "endFrame": 1622
+        },
+        {
+          "word": "ou",
+          "spoken": "ou",
+          "startMs": 216.7,
+          "endMs": 288.9,
+          "localStartFrame": 20,
+          "localEndFrame": 24,
+          "startFrame": 1624,
+          "endFrame": 1628
+        },
+        {
+          "word": "trois",
+          "spoken": "trois",
+          "startMs": 361.1,
+          "endMs": 505.5,
+          "localStartFrame": 29,
+          "localEndFrame": 37,
+          "startFrame": 1633,
+          "endFrame": 1641
+        },
+        {
+          "word": "nouveaux",
+          "spoken": "nouveaux",
+          "startMs": 541.7,
+          "endMs": 722.2,
+          "localStartFrame": 40,
+          "localEndFrame": 50,
+          "startFrame": 1644,
+          "endFrame": 1654
+        },
+        {
+          "word": "clients",
+          "spoken": "clients",
+          "startMs": 794.4,
+          "endMs": 1011.1,
+          "localStartFrame": 55,
+          "localEndFrame": 68,
+          "startFrame": 1659,
+          "endFrame": 1672
+        },
+        {
+          "word": "suffisent",
+          "spoken": "suffisent",
+          "startMs": 1083.3,
+          "endMs": 1516.6,
+          "localStartFrame": 72,
+          "localEndFrame": 98,
+          "startFrame": 1676,
+          "endFrame": 1702
+        },
+        {
+          "word": "pour",
+          "spoken": "pour",
+          "startMs": 1588.9,
+          "endMs": 1661.1,
+          "localStartFrame": 102,
+          "localEndFrame": 107,
+          "startFrame": 1706,
+          "endFrame": 1711
+        },
+        {
+          "word": "rentabiliser",
+          "spoken": "rentabiliser",
+          "startMs": 1769.4,
+          "endMs": 2311.1,
+          "localStartFrame": 113,
+          "localEndFrame": 146,
+          "startFrame": 1717,
+          "endFrame": 1750
+        },
+        {
+          "word": "tout",
+          "spoken": "tout",
+          "startMs": 2455.5,
+          "endMs": 2527.7,
+          "localStartFrame": 154,
+          "localEndFrame": 159,
+          "startFrame": 1758,
+          "endFrame": 1763
+        },
+        {
+          "word": "votre",
+          "spoken": "votre",
+          "startMs": 2599.9,
+          "endMs": 2744.4,
+          "localStartFrame": 163,
+          "localEndFrame": 172,
+          "startFrame": 1767,
+          "endFrame": 1776
+        },
+        {
+          "word": "investissement,",
+          "spoken": "investissement,",
+          "startMs": 2888.8,
+          "endMs": 3611.0,
+          "localStartFrame": 180,
+          "localEndFrame": 224,
+          "startFrame": 1784,
+          "endFrame": 1828
+        },
+        {
+          "word": "24h/24.",
+          "spoken": "vingt-quatre heures sur vingt-quatre.",
+          "startMs": 3755.5,
+          "endMs": 5127.7,
+          "localStartFrame": 232,
+          "localEndFrame": 315,
+          "startFrame": 1836,
+          "endFrame": 1919
+        }
+      ]
+    },
+    {
+      "id": "beat-6-cta",
+      "index": 5,
+      "sceneNumber": 6,
+      "title": "Beat 6 — Scale Reveal & Devis gratuit",
+      "startFrame": 1923,
+      "durationFrames": 378,
+      "endFrame": 2301,
+      "voFile": "audio/tunisia-web/vo/beat-6.wav",
+      "voLeadInFrames": 7,
+      "voStartFrame": 1930,
+      "voDurationSec": 5.07,
+      "voDurationFrames": 305,
+      "text": "Prêt à passer au niveau supérieur ? Cliquez sur le bouton et demandez votre devis gratuit dès aujourd'hui.",
+      "words": [
+        {
+          "word": "Prêt",
+          "spoken": "Prêt",
+          "startMs": 0.0,
+          "endMs": 180.6,
+          "localStartFrame": 7,
+          "localEndFrame": 18,
+          "startFrame": 1930,
+          "endFrame": 1941
+        },
+        {
+          "word": "à",
+          "spoken": "à",
+          "startMs": 216.7,
+          "endMs": 288.9,
+          "localStartFrame": 20,
+          "localEndFrame": 24,
+          "startFrame": 1943,
+          "endFrame": 1947
+        },
+        {
+          "word": "passer",
+          "spoken": "passer",
+          "startMs": 361.1,
+          "endMs": 505.5,
+          "localStartFrame": 29,
+          "localEndFrame": 37,
+          "startFrame": 1952,
+          "endFrame": 1960
+        },
+        {
+          "word": "au",
+          "spoken": "au",
+          "startMs": 577.8,
+          "endMs": 613.9,
+          "localStartFrame": 42,
+          "localEndFrame": 46,
+          "startFrame": 1965,
+          "endFrame": 1969
+        },
+        {
+          "word": "niveau",
+          "spoken": "niveau",
+          "startMs": 650.0,
+          "endMs": 794.4,
+          "localStartFrame": 46,
+          "localEndFrame": 55,
+          "startFrame": 1969,
+          "endFrame": 1978
+        },
+        {
+          "word": "supérieur",
+          "spoken": "supérieur",
+          "startMs": 866.6,
+          "endMs": 1372.2,
+          "localStartFrame": 59,
+          "localEndFrame": 89,
+          "startFrame": 1982,
+          "endFrame": 2012
+        },
+        {
+          "word": "?",
+          "spoken": "?",
+          "startMs": 1733.3,
+          "endMs": 1757.7,
+          "localStartFrame": 111,
+          "localEndFrame": 115,
+          "startFrame": 2034,
+          "endFrame": 2038
+        },
+        {
+          "word": "Cliquez",
+          "spoken": "Cliquez",
+          "startMs": 1781.1,
+          "endMs": 2094.4,
+          "localStartFrame": 114,
+          "localEndFrame": 133,
+          "startFrame": 2037,
+          "endFrame": 2056
+        },
+        {
+          "word": "sur",
+          "spoken": "sur",
+          "startMs": 2130.5,
+          "endMs": 2166.6,
+          "localStartFrame": 135,
+          "localEndFrame": 139,
+          "startFrame": 2058,
+          "endFrame": 2062
+        },
+        {
+          "word": "le",
+          "spoken": "le",
+          "startMs": 2202.7,
+          "endMs": 2238.8,
+          "localStartFrame": 139,
+          "localEndFrame": 143,
+          "startFrame": 2062,
+          "endFrame": 2066
+        },
+        {
+          "word": "bouton",
+          "spoken": "bouton",
+          "startMs": 2311.1,
+          "endMs": 2672.2,
+          "localStartFrame": 146,
+          "localEndFrame": 167,
+          "startFrame": 2069,
+          "endFrame": 2090
+        },
+        {
+          "word": "et",
+          "spoken": "et",
+          "startMs": 2744.4,
+          "endMs": 2888.8,
+          "localStartFrame": 172,
+          "localEndFrame": 180,
+          "startFrame": 2095,
+          "endFrame": 2103
+        },
+        {
+          "word": "demandez",
+          "spoken": "demandez",
+          "startMs": 3033.3,
+          "endMs": 3249.9,
+          "localStartFrame": 189,
+          "localEndFrame": 202,
+          "startFrame": 2112,
+          "endFrame": 2125
+        },
+        {
+          "word": "votre",
+          "spoken": "votre",
+          "startMs": 3322.2,
+          "endMs": 3466.6,
+          "localStartFrame": 206,
+          "localEndFrame": 215,
+          "startFrame": 2129,
+          "endFrame": 2138
+        },
+        {
+          "word": "devis",
+          "spoken": "devis",
+          "startMs": 3538.8,
+          "endMs": 3755.5,
+          "localStartFrame": 219,
+          "localEndFrame": 232,
+          "startFrame": 2142,
+          "endFrame": 2155
+        },
+        {
+          "word": "gratuit",
+          "spoken": "gratuit",
+          "startMs": 3827.7,
+          "endMs": 4261.0,
+          "localStartFrame": 237,
+          "localEndFrame": 263,
+          "startFrame": 2160,
+          "endFrame": 2186
+        },
+        {
+          "word": "dès",
+          "spoken": "dès",
+          "startMs": 4297.1,
+          "endMs": 4405.5,
+          "localStartFrame": 265,
+          "localEndFrame": 271,
+          "startFrame": 2188,
+          "endFrame": 2194
+        },
+        {
+          "word": "aujourd'hui.",
+          "spoken": "aujourd'hui.",
+          "startMs": 4477.7,
+          "endMs": 5127.7,
+          "localStartFrame": 276,
+          "localEndFrame": 315,
+          "startFrame": 2199,
+          "endFrame": 2238
+        }
+      ]
+    }
+  ],
+  "sfxCues": [
+    {
+      "file": "audio/tunisia-web/sfx/cut-slide.wav",
+      "frame": 18,
+      "volume": 0.48,
+      "label": "Cutaway 500 DT wall"
+    },
+    {
+      "file": "audio/tunisia-web/sfx/bounce-drop.wav",
+      "frame": 209,
+      "volume": 0.3,
+      "label": "Lead bounce drop #1"
+    },
+    {
+      "file": "audio/tunisia-web/sfx/bounce-drop.wav",
+      "frame": 257,
+      "volume": 0.3,
+      "label": "Lead bounce drop #2"
+    },
+    {
+      "file": "audio/tunisia-web/sfx/bounce-drop.wav",
+      "frame": 305,
+      "volume": 0.3,
+      "label": "Lead bounce drop #3"
+    },
+    {
+      "file": "audio/tunisia-web/sfx/bounce-drop.wav",
+      "frame": 353,
+      "volume": 0.3,
+      "label": "Lead bounce drop #4"
+    },
+    {
+      "file": "audio/tunisia-web/sfx/route-draw.wav",
+      "frame": 441,
+      "volume": 0.42,
+      "label": "Route trace to Board B"
+    },
+    {
+      "file": "audio/tunisia-web/sfx/whoosh-soft.wav",
+      "frame": 449,
+      "volume": 0.4,
+      "label": "Camera glide to 2000+ DT"
+    },
+    {
+      "file": "audio/tunisia-web/sfx/pop-icon.wav",
+      "frame": 627,
+      "volume": 0.44,
+      "label": "Extruded 2000+ DT lock"
+    },
+    {
+      "file": "audio/tunisia-web/sfx/inset-open.wav",
+      "frame": 914,
+      "volume": 0.45,
+      "label": "Circular < 1.2s inset open"
+    },
+    {
+      "file": "audio/tunisia-web/sfx/pop-icon.wav",
+      "frame": 1040,
+      "volume": 0.4,
+      "label": "Sur-mesure design unfold"
+    },
+    {
+      "file": "audio/tunisia-web/sfx/pop-icon.wav",
+      "frame": 1150,
+      "volume": 0.4,
+      "label": "SEO & Meta Pixel ping"
+    },
+    {
+      "file": "audio/tunisia-web/sfx/pop-icon.wav",
+      "frame": 1323,
+      "volume": 0.42,
+      "label": "Meta ad click"
+    },
+    {
+      "file": "audio/tunisia-web/sfx/confirm-chime.wav",
+      "frame": 1503,
+      "volume": 0.56,
+      "label": "WhatsApp / Devis confirmed"
+    },
+    {
+      "file": "audio/tunisia-web/sfx/whoosh-soft.wav",
+      "frame": 1608,
+      "volume": 0.36,
+      "label": "Pull out to side-by-side ROI"
+    },
+    {
+      "file": "audio/tunisia-web/sfx/pop-icon.wav",
+      "frame": 1667,
+      "volume": 0.28,
+      "label": "Isotype ROI block #1"
+    },
+    {
+      "file": "audio/tunisia-web/sfx/pop-icon.wav",
+      "frame": 1699,
+      "volume": 0.28,
+      "label": "Isotype ROI block #2"
+    },
+    {
+      "file": "audio/tunisia-web/sfx/pop-icon.wav",
+      "frame": 1731,
+      "volume": 0.28,
+      "label": "Isotype ROI block #3"
+    },
+    {
+      "file": "audio/tunisia-web/sfx/pop-icon.wav",
+      "frame": 1763,
+      "volume": 0.28,
+      "label": "Isotype ROI block #4"
+    },
+    {
+      "file": "audio/tunisia-web/sfx/pop-icon.wav",
+      "frame": 1795,
+      "volume": 0.28,
+      "label": "Isotype ROI block #5"
+    },
+    {
+      "file": "audio/tunisia-web/sfx/pop-icon.wav",
+      "frame": 1827,
+      "volume": 0.28,
+      "label": "Isotype ROI block #6"
+    },
+    {
+      "file": "audio/tunisia-web/sfx/whoosh-soft.wav",
+      "frame": 1927,
+      "volume": 0.4,
+      "label": "Full scale reveal pull-out"
+    },
+    {
+      "file": "audio/tunisia-web/sfx/confirm-chime.wav",
+      "frame": 2127,
+      "volume": 0.52,
+      "label": "CTA legend chime"
+    }
+  ]
+}

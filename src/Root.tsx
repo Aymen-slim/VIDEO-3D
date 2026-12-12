@@ -1,5 +1,5 @@
 import React from "react";
-import { Composition } from "remotion";
+import { Composition, Still } from "remotion";
 import { VurderBoligenPromo, TIMELINE } from "./VurderBoligenPromo";
 import { BoligskattPromo, TAX_TIMELINE } from "./tax/BoligskattPromo";
 import { ArvetBoligPromo, ARVET_TIMELINE } from "./arvet/ArvetBoligPromo";
@@ -22,12 +22,41 @@ import {
   SamlivsbruddPromo,
   SAMLIVSBRUDD14_TIMELINE,
 } from "./samlivsbrudd14/SamlivsbruddPromo";
+import {
+  Snittbolig09Promo,
+  SNITTBOLIG09_TIMELINE,
+} from "./snittbolig09/Snittbolig09Promo";
+import { Snittbolig09Cover } from "./snittbolig09/Snittbolig09Cover";
+import { ModelingShowcasePromo } from "./modeling10s/ModelingShowcasePromo";
+import { MODELING_TIMELINE } from "./modeling10s/modelingTimeline";
+import {
+  TunisiaWebPromo,
+  TUNISIA_WEB_TIMELINE,
+} from "./tunisiaWeb/TunisiaWebPromo";
+import { DEFAULT_TUNISIA_WEB_PROPS } from "./tunisiaWeb/tunisiaTheme";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
       <Composition
-        id="VurderBoligenPromo"
+        id="TunisiaWebIsoAd"
+        component={TunisiaWebPromo}
+        durationInFrames={TUNISIA_WEB_TIMELINE.totalFrames}
+        fps={TUNISIA_WEB_TIMELINE.fps}
+        width={TUNISIA_WEB_TIMELINE.width}
+        height={TUNISIA_WEB_TIMELINE.height}
+        defaultProps={DEFAULT_TUNISIA_WEB_PROPS}
+      />
+      <Composition
+        id="ModelingShowcase10s"
+        component={ModelingShowcasePromo}
+        durationInFrames={MODELING_TIMELINE.totalFrames}
+        fps={MODELING_TIMELINE.fps}
+        width={MODELING_TIMELINE.width}
+        height={MODELING_TIMELINE.height}
+      />
+      <Composition
+        id="VurderBoligenPromo-done"
         component={VurderBoligenPromo}
         durationInFrames={TIMELINE.totalFrames}
         fps={TIMELINE.fps}
@@ -98,6 +127,20 @@ export const RemotionRoot: React.FC = () => {
         fps={SAMLIVSBRUDD14_TIMELINE.fps}
         width={SAMLIVSBRUDD14_TIMELINE.width}
         height={SAMLIVSBRUDD14_TIMELINE.height}
+      />
+      <Composition
+        id="Snittboligen40s"
+        component={Snittbolig09Promo}
+        durationInFrames={SNITTBOLIG09_TIMELINE.totalFrames}
+        fps={SNITTBOLIG09_TIMELINE.fps}
+        width={SNITTBOLIG09_TIMELINE.width}
+        height={SNITTBOLIG09_TIMELINE.height}
+      />
+      <Still
+        id="Snittboligen40sCover"
+        component={Snittbolig09Cover}
+        width={1080}
+        height={1920}
       />
       <Composition
         id="Mellomfinansiering66sSite"

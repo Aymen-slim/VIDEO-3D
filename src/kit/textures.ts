@@ -132,14 +132,17 @@ export function getContactShadowMap(): THREE.CanvasTexture {
   const g = ctx.createRadialGradient(
     size / 2,
     size / 2,
-    size * 0.08,
+    size * 0.04,
     size / 2,
     size / 2,
     size / 2
   );
-  g.addColorStop(0, "rgba(17, 23, 20, 0.44)");
-  g.addColorStop(0.55, "rgba(17, 23, 20, 0.18)");
-  g.addColorStop(1, "rgba(17, 23, 20, 0.0)");
+  // Dual-stage ambient occlusion falloff: firm contact umbra easing cleanly into airy daylight penumbra
+  g.addColorStop(0, "rgba(18, 26, 22, 0.56)");
+  g.addColorStop(0.28, "rgba(18, 26, 22, 0.36)");
+  g.addColorStop(0.6, "rgba(18, 26, 22, 0.14)");
+  g.addColorStop(0.84, "rgba(18, 26, 22, 0.04)");
+  g.addColorStop(1, "rgba(18, 26, 22, 0.0)");
   ctx.fillStyle = g;
   ctx.fillRect(0, 0, size, size);
   cachedContactShadowMap = toCanvasTexture(c, true);
@@ -173,30 +176,33 @@ export function createEngravedPlaqueTexture(
   const h = 250;
   const [c, ctx] = makeCanvas(w, h);
 
-  ctx.fillStyle = bgTint;
-  ctx.fillRect(0, 0, w, h);
+  drawArchivalPaper(ctx, w, h, 701, bgTint);
 
+  // Outer frame + fine Swiss inner inset hairline rule for museum print hierarchy
   ctx.strokeStyle = accent;
-  ctx.lineWidth = 12;
-  ctx.strokeRect(8, 8, w - 16, h - 16);
+  ctx.lineWidth = 10;
+  ctx.strokeRect(7, 7, w - 14, h - 14);
+  ctx.strokeStyle = "rgba(17, 23, 20, 0.16)";
+  ctx.lineWidth = 2;
+  ctx.strokeRect(20, 34, w - 40, h - 54);
 
   ctx.fillStyle = accent;
-  ctx.fillRect(14, 14, w - 28, 14);
+  ctx.fillRect(12, 12, w - 24, 16);
 
   ctx.textAlign = "center";
-  ctx.fillStyle = SITE_PALETTE.inkBlack;
-  ctx.font = `800 25px ${SANS_FONT}, Arial, sans-serif`;
+  ctx.fillStyle = "#161D19";
+  ctx.font = `800 25px ${MONO_FONT}, monospace`;
   ctx.fillText(eyebrow, w / 2, 74);
 
   ctx.fillStyle = accent;
   ctx.font = `800 ${headlineSize}px ${SANS_FONT}, Arial, sans-serif`;
-  ctx.fillText(headline, w / 2, 160);
+  ctx.fillText(headline, w / 2, 158);
 
-  ctx.fillStyle = SITE_PALETTE.inkCharcoal;
+  ctx.fillStyle = "#222925";
   ctx.font = `700 23px ${SANS_FONT}, Arial, sans-serif`;
-  ctx.fillText(sub, w / 2, 214);
+  ctx.fillText(sub, w / 2, 212);
 
-  return toCanvasTexture(c, true);
+  return toCanvasTexture(c, true, 12);
 }
 
 export interface BrassSealOptions {
@@ -221,34 +227,73 @@ export function createBrassSealTexture(opts: BrassSealOptions): THREE.CanvasText
   const cx = size / 2;
   const cy = size / 2;
 
-  ctx.fillStyle = "#D4B67B";
+  // Radial satin spun-brass sunburst reflection sheen
+  const radGrad = ctx.createRadialGradient(cx - 56, cy - 64, 18, cx, cy, 260);
+  radGrad.addColorStop(0, "#E7CC92");
+  radGrad.addColorStop(0.55, "#CEAD6D");
+  radGrad.addColorStop(1, "#A8874A");
+  ctx.fillStyle = radGrad;
   ctx.fillRect(0, 0, size, size);
 
-  ctx.strokeStyle = "#5B441C";
+  const rng = mulberry32(5151);
+  for (let i = 0; i < 64; i++) {
+    const r = 24 + rng() * 224;
+    ctx.strokeStyle = i % 2 === 0 ? "rgba(255,248,225,0.11)" : "rgba(68,48,16,0.08)";
+    ctx.lineWidth = 1.2 + rng() * 1.4;
+    ctx.beginPath();
+    ctx.arc(cx, cy, r, 0, Math.PI * 2);
+    ctx.stroke();
+  }
+
+  // Deep engraved twin borders + precision chapter-ring guilloché dentils
+  ctx.strokeStyle = "#3E2D10";
   ctx.lineWidth = 14;
   ctx.beginPath();
   ctx.arc(cx, cy, 224, 0, Math.PI * 2);
   ctx.stroke();
 
+  ctx.strokeStyle = "rgba(62, 45, 16, 0.72)";
+  ctx.lineWidth = 2.6;
+  for (let i = 0; i < 72; i++) {
+    const a = (i / 72) * Math.PI * 2;
+    const r0 = i % 6 === 0 ? 199 : 205;
+    const r1 = 215;
+    ctx.beginPath();
+    ctx.moveTo(cx + Math.cos(a) * r0, cy + Math.sin(a) * r0);
+    ctx.lineTo(cx + Math.cos(a) * r1, cy + Math.sin(a) * r1);
+    ctx.stroke();
+  }
+
+  ctx.strokeStyle = "#3E2D10";
   ctx.lineWidth = 5;
   ctx.beginPath();
-  ctx.arc(cx, cy, 196, 0, Math.PI * 2);
+  ctx.arc(cx, cy, 193, 0, Math.PI * 2);
+  ctx.stroke();
+
+  // Horizontal engraved divider hairlines isolating center headline figure
+  ctx.strokeStyle = "rgba(62, 45, 16, 0.55)";
+  ctx.lineWidth = 3;
+  ctx.beginPath();
+  ctx.moveTo(cx - 134, 196);
+  ctx.lineTo(cx + 134, 196);
+  ctx.moveTo(cx - 134, 302);
+  ctx.lineTo(cx + 134, 302);
   ctx.stroke();
 
   ctx.textAlign = "center";
-  ctx.fillStyle = "#3E2D10";
-  ctx.font = `800 32px ${MONO_FONT}, monospace`;
-  ctx.fillText(topText, cx, 174);
+  ctx.fillStyle = "#2A1E09";
+  ctx.font = `800 29px ${MONO_FONT}, monospace`;
+  ctx.fillText(topText, cx, 170);
 
   ctx.fillStyle = centerColor;
-  ctx.font = `800 76px ${SANS_FONT}, Arial, sans-serif`;
+  ctx.font = `800 80px ${SANS_FONT}, Arial, sans-serif`;
   ctx.fillText(centerText, cx, 276);
 
-  ctx.fillStyle = "#3E2D10";
-  ctx.font = `800 28px ${MONO_FONT}, monospace`;
+  ctx.fillStyle = "#2A1E09";
+  ctx.font = `800 27px ${MONO_FONT}, monospace`;
   ctx.fillText(bottomText, cx, 344);
 
-  return toCanvasTexture(c, true);
+  return toCanvasTexture(c, true, 12);
 }
 
 export interface KeyTagOptions {
@@ -474,16 +519,16 @@ export function createDossierTexture(
 
   let ly = 668;
   for (const r of rows.slice(0, 4)) {
-    ctx.fillStyle = SITE_PALETTE.inkMuted;
-    ctx.font = `600 24px ${MONO_FONT}, monospace`;
+    ctx.fillStyle = "#38433E";
+    ctx.font = `700 23px ${MONO_FONT}, monospace`;
     ctx.fillText(r.label.toUpperCase(), 80, ly);
 
-    ctx.fillStyle = r.highlight ? "#9D361C" : INK_DEEP;
-    ctx.font = `700 31px ${SANS_FONT}, Arial, sans-serif`;
+    ctx.fillStyle = r.highlight ? "#8F2D14" : "#0B100E";
+    ctx.font = `800 32px ${SANS_FONT}, Arial, sans-serif`;
     ctx.fillText(r.value, 80, ly + 42);
 
-    ctx.strokeStyle = SITE_PALETTE.sageMid;
-    ctx.lineWidth = 2;
+    ctx.strokeStyle = "#B8C2AE";
+    ctx.lineWidth = 2.5;
     ctx.beginPath();
     ctx.moveTo(80, ly + 62);
     ctx.lineTo(w - 80, ly + 62);
@@ -492,10 +537,10 @@ export function createDossierTexture(
   }
 
   // Bottom-right seal target box
-  ctx.fillStyle = SITE_PALETTE.sageLight;
+  ctx.fillStyle = "#E4E9DC";
   ctx.fillRect(610, 1020, 320, 190);
   ctx.strokeStyle = accent;
-  ctx.lineWidth = 3;
+  ctx.lineWidth = 3.5;
   ctx.setLineDash([10, 8]);
   ctx.strokeRect(610, 1020, 320, 190);
   ctx.setLineDash([]);
@@ -507,5 +552,5 @@ export function createDossierTexture(
   ctx.font = `800 30px ${SANS_FONT}, Arial, sans-serif`;
   ctx.fillText(stampBottom, 770, 1148);
 
-  return toCanvasTexture(c, true);
+  return toCanvasTexture(c, true, 12);
 }
